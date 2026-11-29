@@ -2,6 +2,242 @@
     "date": "2026-11-29",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001836",
+            "title": "【競輪】オールドルーキー山本真が連勝で決勝進出　新シューズの感触にも手応え／小倉",
+            "url": "https://www.nikkansports.com/public_race/news/202611290001836.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-29T19:36:19+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営玉野競輪　西日本カップ　日本名輪会カップ　第３２回　吉田実記念杯（ＦⅠ）２日目予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-11-29T18:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50294",
+            "title": "【玉野競輪】12R・S級準決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50294",
+            "categories": [],
+            "publishedAt": "2026-11-29T18:11:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001536",
+            "title": "【競輪】久保田智之が思い出の地で17走連続２連対達成へ「先行で自分のレースしたい」熊本ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611290001536.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-29T18:10:56+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001547",
+            "title": "【競輪】特昇かかる松本悠平は自然体、中３日の過密日程でも練習がっつり／広島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611290001547.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-29T18:07:44+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50293",
+            "title": "【玉野競輪】11R・S級準決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50293",
+            "categories": [],
+            "publishedAt": "2026-11-29T18:05:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50291",
+            "title": "【玉野競輪】10R・S級準決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50291",
+            "categories": [],
+            "publishedAt": "2026-11-29T18:01:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001507",
+            "title": "【競輪】伊藤優里は積極性発揮し上昇ムード「最近は落ち着いて走れるようになった」／熊本ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611290001507.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-29T18:00:57+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50282",
+            "title": "【KEIRINグランプリ2026】四国にニュースター誕生！ 異次元のスピード誇る石原颯/出場選手紹介",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50282",
+            "categories": [],
+            "publishedAt": "2026-11-29T18:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001493",
+            "title": "【競輪】紫原政文が２月以来の予選１着、ファンの声援に「うれしくてつい手を上げた」／奈良",
+            "url": "https://www.nikkansports.com/public_race/news/202611290001493.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-29T17:55:14+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001476",
+            "title": "【競輪】阿部凪汰に完全Ｖの勢い、遠征懸念も「前回より足の調子はいいです」／広島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611290001476.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-29T17:53:23+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50290",
+            "title": "【玉野競輪】中村嶺央がS級デビュー戦で白星！「自分がどこまでやれるのか楽しみ」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50290",
+            "categories": [],
+            "publishedAt": "2026-11-29T17:49:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001243",
+            "title": "【競輪】真木寛斗は競走得点90点台に乗せ上昇中「自分のレースはできてます」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611290001243.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-29T17:47:59+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001228",
+            "title": "【競輪】前回連対なしの大塚英伸が巻き返しへ、鈴木小次廊との連係に気合／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611290001228.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-29T17:47:19+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "14434-20261129",
+            "title": "選手コメント（最終日）を更新しました",
+            "url": "https://www.shonanbank.com/news/comment/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-11-29T17:44:12+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14052-20261129",
+            "title": "佐々木悠葵選手 共同通信社杯優勝報告会のお知らせ",
+            "url": "https://www.maebashi-keirin.jp/news/news-14052/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-11-29T17:30:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611290001148",
+            "title": "【競輪】柳沼鼓太朗が特昇懸けて参戦「今シリーズは勝つことを考えて走る」／豊橋",
+            "url": "https://www.nikkansports.com/public_race/news/202611290001148.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-29T16:40:32+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50286",
+            "title": "【岐阜競輪・ミッドナイト】同期のスターから刺激をもらった引地正人「活き活きとしていましたよ」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50286",
+            "categories": [],
+            "publishedAt": "2026-11-29T16:25:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50285",
+            "title": "【岐阜競輪・ミッドナイト】料理にハマっている北野良栄「目指せフォロワー100万人です！(笑)」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50285",
+            "categories": [],
+            "publishedAt": "2026-11-29T16:21:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50283",
+            "title": "【KEIRINグランプリ2026】石原颯が地元・高松で壮行会 注目の中四国の連係についても語る",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50283",
+            "categories": [],
+            "publishedAt": "2026-11-29T15:10:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "257752-20261129",
+            "title": "【競輪】2027年GP・G1・G2カレンダー 開催日程と開催地一覧",
+            "url": "https://morecadence.jp/keirin/257752",
+            "categories": [
+                "競輪",
+                "road toGP2027"
+            ],
+            "publishedAt": "2026-11-29T13:26:21+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50279",
+            "title": "【別府G3】南修二が負傷欠場/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50279",
+            "categories": [],
+            "publishedAt": "2026-11-29T13:25:00+09:00"
+        },
+        {
+            "source": "sasebo",
+            "sourceName": "佐世保競輪",
+            "id": "110478-20261129",
+            "title": "★☆11月27日～11月29日　佐世保 ＦⅡモーニング 優勝者☆★",
+            "url": "https://www.sasebokeirin.jp/110478",
+            "categories": [
+                "TOPICS"
+            ],
+            "publishedAt": "2026-11-29T12:41:02+09:00"
+        },
+        {
             "source": "aomori",
             "sourceName": "青森競輪",
             "id": "12590-20261129",
@@ -23,7 +259,7 @@
             "source": "hiratsuka",
             "sourceName": "平塚競輪",
             "id": "21977-20261129",
-            "title": "12/5～11/6・12/12～11/13 場外開催！未確定車券ガラポン抽選会！",
+            "title": "12/5～12/6・12/12～12/13 場外開催！未確定車券ガラポン抽選会！",
             "url": "https://www.shonanbank.com/event/20261205/",
             "categories": [
                 "イベント"
@@ -98,6 +334,15 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e7%ac%ac53%e5%9b%9e%e4%b9%9d%e5%b7%9e%e5%9c%b0%e5%8c%ba%e3%83%97%e3%83%ad%e8%87%aa%e8%bb%a2%e8%bb%8a%e7%ab%b6%e6%8a%80%e5%a4%a7%e4%bc%9a%e3%80%91%e4%b8%ad%e5%b7%9d%e3%80%80%e3%82%b9%e3%83%97/",
             "categories": [],
             "publishedAt": "2026-11-29T00:01:56+09:00"
+        },
+        {
+            "source": "ito",
+            "sourceName": "伊東温泉競輪",
+            "id": "/news/news26112901.html",
+            "title": "ロイヤルルームご利用可能日変更のお知らせ",
+            "url": "https://www.itokeirin.com/news/news26112901.html",
+            "categories": [],
+            "publishedAt": "2026-11-29T00:00:00+09:00"
         }
     ]
 }
