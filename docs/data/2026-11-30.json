@@ -1,0 +1,86 @@
+{
+    "date": "2026-11-30",
+    "articles": [
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260113-20261130",
+            "title": "小倉で生まれた競輪を楽しみながら、トラック競技を応援！『スポーツ報知杯×HPCJC』／2026年12月7日～9日・小倉",
+            "url": "https://morecadence.jp/keirin/260113",
+            "categories": [
+                "競輪",
+                "HPCJC支援競輪",
+                "熊本競輪場"
+            ],
+            "publishedAt": "2026-11-30T11:31:38+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260225-20261130",
+            "title": "埼玉西武ライオンズの奥村光一が競輪選手への転向を表明",
+            "url": "https://morecadence.jp/keirin/260225",
+            "categories": [
+                "競輪",
+                "日本競輪選手養成所"
+            ],
+            "publishedAt": "2026-11-30T11:27:52+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50302",
+            "title": "【出場あっせん停止】菅谷隆司は1月31日まで 9月に先頭員早期追い抜きで失格",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50302",
+            "categories": [],
+            "publishedAt": "2026-11-30T11:25:00+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "21894-20261130",
+            "title": "12/25～12/27　お酒とグルメでつながる特別な3日間！「乾杯フェス」開催！",
+            "url": "https://www.shonanbank.com/event/20261225/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-11-30T09:00:15+09:00"
+        },
+        {
+            "source": "hakodate",
+            "sourceName": "函館競輪",
+            "id": "/event/2026/11/202612-f3ad.html",
+            "title": "2026年12月函館競輪「イベント一覧」",
+            "url": "https://blog-hakodate-keirin.lekumo.biz/event/2026/11/202612-f3ad.html",
+            "categories": [
+                "場内イベント"
+            ],
+            "publishedAt": "2026-11-30T09:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50301",
+            "title": "【競輪予想】玉野競輪で中村嶺央がS級初戦勝利から決勝進出狙う 本日のイチオシは本命党におススメの奈良12R",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50301",
+            "categories": [],
+            "publishedAt": "2026-11-30T09:00:00+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "6383-20261130",
+            "title": "【お知らせ】熊本競輪場内「かど屋食堂」【店休日】",
+            "url": "https://www.kumamotokeirin.jp/news/kadoya/",
+            "categories": [
+                "お知らせ",
+                "定食",
+                "熊本けいりん",
+                "熊本競輪",
+                "競輪飯",
+                "食堂"
+            ],
+            "publishedAt": "2026-11-30T08:00:00+09:00"
+        }
+    ]
+}
