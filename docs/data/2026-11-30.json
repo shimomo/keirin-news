@@ -2,6 +2,327 @@
     "date": "2026-11-30",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50320",
+            "title": "【岐阜競輪・ミッドナイト】真木寛斗は恩人との直接対決に勝利も…",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50320",
+            "categories": [],
+            "publishedAt": "2026-11-30T23:07:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300002081",
+            "title": "【競輪】柳原真緒が貫禄十分の1着発進「明日から軽くなると思います」／広島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611300002081.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-30T22:22:26+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300002078",
+            "title": "【競輪】増茂るるこが予１で２着、腰痛不安にも対処して「冷静に走れました」／広島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611300002078.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-30T22:15:34+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50319",
+            "title": "【岐阜競輪・ミッドナイト】三住博昭が500勝達成「いつかはできるかなって思っていたけど」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50319",
+            "categories": [],
+            "publishedAt": "2026-11-30T22:13:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300002057",
+            "title": "【競輪】2場所連続決勝進出中の松田優一白星発進「全部、前が頑張ってくれるから」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611300002057.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-30T21:47:47+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300002051",
+            "title": "【競輪】三住博昭が500勝達成「ずっと期待されてたから達成できて良かった」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202611300002051.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-11-30T21:46:21+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300001849",
+            "title": "【競輪】岡崎陸登が準決を１着でクリアして好感触「これから状態を戻していきたい」／奈良",
+            "url": "https://www.nikkansports.com/public_race/news/202611300001849.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-30T20:05:53+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300001612",
+            "title": "【競輪】小倉竜二は親交あるボートレーサー宮之原輝紀のSG初制覇を喜ぶ／四日市",
+            "url": "https://www.nikkansports.com/public_race/news/202611300001612.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-30T19:17:30+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7044-20261130",
+            "title": "【CS放送視聴者プレゼント】令和8年熊本地震復興事業「競輪データならBetimo杯」（ＦⅡ・ミッドナイト）",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90cs%e6%94%be%e9%80%81%e8%a6%96%e8%81%b4%e8%80%85%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%80%91%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e5%be%a9%e8%88%88-3/",
+            "categories": [
+                "イベント情報",
+                "CS",
+                "ＳＰＥＥＤチャンネル",
+                "クオカード",
+                "スピードチャンネル",
+                "プレゼント",
+                "熊本",
+                "熊本けいりん",
+                "熊本競輪",
+                "視聴者"
+            ],
+            "publishedAt": "2026-11-30T19:00:00+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7047-20261130",
+            "title": "【YouTube視聴者プレゼント】令和8年熊本地震復興事業「競輪データならBetimo杯」（ＦⅡ・ミッドナイト）",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90youtube%e8%a6%96%e8%81%b4%e8%80%85%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%80%91%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e5%be%a9%e8%88%88%e4%ba%8b%e6%a5%ad-4/",
+            "categories": [
+                "イベント情報",
+                "CS",
+                "ＳＰＥＥＤチャンネル",
+                "クオカード",
+                "スピードチャンネル",
+                "プレゼント",
+                "熊本",
+                "熊本けいりん",
+                "熊本競輪",
+                "視聴者"
+            ],
+            "publishedAt": "2026-11-30T19:00:00+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "62098-20261130",
+            "title": "【お詫び】本日（11月30日）のYouTubeライブ配信映像の視聴不具合について",
+            "url": "https://www.tamano-keirin.jp/2026/11/30/%e3%80%90%e3%81%8a%e8%a9%ab%e3%81%b3%e3%80%91%e6%9c%ac%e6%97%a5%ef%bc%8811%e6%9c%8830%e6%97%a5%ef%bc%89%e3%81%aeyoutube%e3%83%a9%e3%82%a4%e3%83%96%e9%85%8d%e4%bf%a1%e6%98%a0%e5%83%8f%e3%81%ae%e8%a6%96/",
+            "categories": [
+                "NEWS"
+            ],
+            "publishedAt": "2026-11-30T18:21:30+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "20901-20261130",
+            "title": "湘南バンクレポート『メモれ！ＤＭＭ競輪杯［FⅠ］』を終えてを更新しました",
+            "url": "https://www.shonanbank.com/news/20260606/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-11-30T18:15:11+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "21981-20261130",
+            "title": "『メモれ！ＤＭＭ競輪杯［FⅠ］』を終えて",
+            "url": "https://www.shonanbank.com/blog/20261130/",
+            "categories": [
+                "バンクレポート"
+            ],
+            "publishedAt": "2026-11-30T18:14:05+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "21991-20261130",
+            "title": "２０２７年版　ガールズ競輪カレンダー配布！",
+            "url": "https://www.shonanbank.com/event/20261203/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-11-30T18:05:26+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50315",
+            "title": "【玉野競輪】300勝達成の伊早坂駿一「もう一度S級に戻りたい」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50315",
+            "categories": [],
+            "publishedAt": "2026-11-30T18:03:00+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営玉野競輪　西日本カップ　日本名輪会カップ　第３２回　吉田実記念杯（ＦⅠ）最終日予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-11-30T18:01:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50305",
+            "title": "【KEIRINグランプリ2026】“最速”奪還へ！ 大怪我からの復活目指す脇本雄太/出場選手紹介",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50305",
+            "categories": [],
+            "publishedAt": "2026-11-30T18:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50313",
+            "title": "【別府G3】今節のレース展望！/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50313",
+            "categories": [],
+            "publishedAt": "2026-11-30T17:55:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50312",
+            "title": "【玉野競輪】S級決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50312",
+            "categories": [],
+            "publishedAt": "2026-11-30T17:40:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50311",
+            "title": "【玉野競輪】A級決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50311",
+            "categories": [],
+            "publishedAt": "2026-11-30T17:27:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300001242",
+            "title": "【競輪】神山拓弥が２カ月のあっせん停止　ドーピング違反と認定されたため",
+            "url": "https://www.nikkansports.com/public_race/news/202611300001242.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-30T16:59:59+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300001211",
+            "title": "【競輪】福田海響が初の地元戦「緊張はすると思うけどしっかりと自分のレースがしたい」／立川",
+            "url": "https://www.nikkansports.com/public_race/news/202611300001211.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-30T16:40:24+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "49602-20261130",
+            "title": "どえりゃー金シャチナイター　スポーツニッポン杯・サテライト岡崎カップ・競輪データならBetimo杯(12/30-1/1)",
+            "url": "https://nagoyakeirin.com/49602/?utm_source=rss&utm_medium=rss&utm_campaign=49602",
+            "categories": [
+                "最新情報",
+                "レース情報"
+            ],
+            "publishedAt": "2026-11-30T15:58:18+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "49600-20261130",
+            "title": "前検日コメントならウィンチケット杯・サンボルトカップ　太閤秀吉モーニング(12/21-23)",
+            "url": "https://nagoyakeirin.com/49600/?utm_source=rss&utm_medium=rss&utm_campaign=49600",
+            "categories": [
+                "最新情報",
+                "レース情報"
+            ],
+            "publishedAt": "2026-11-30T15:50:36+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300001058",
+            "title": "【競輪】追加参戦の緒方将樹が特選回りのツキを生かす／小田原",
+            "url": "https://www.nikkansports.com/public_race/news/202611300001058.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-30T15:50:19+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50255",
+            "title": "S級1班の神山拓弥がドーピング違反",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50255",
+            "categories": [],
+            "publishedAt": "2026-11-30T15:42:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50306",
+            "title": "【立川競輪・モーニング】勝負駆けの小林高志が燃えている「これが最後のチャンス」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50306",
+            "categories": [],
+            "publishedAt": "2026-11-30T14:42:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202611300000577",
+            "title": "【競輪】児玉東次郎がＡ級２班得点確保へ連日の勝負駆け「１カ月で上げるだけ上げないと」／豊橋",
+            "url": "https://www.nikkansports.com/public_race/news/202611300000577.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-11-30T12:35:47+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "11679-20261130",
+            "title": "【第7弾】シズオカケイリンフェスタ2026-2027",
+            "url": "https://www.shizuoka38.jp/eventinfo/11679",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-11-30T11:39:15+09:00"
+        },
+        {
             "source": "morecadence",
             "sourceName": "More CADENCE",
             "id": "260113-20261130",
@@ -81,6 +402,28 @@
                 "食堂"
             ],
             "publishedAt": "2026-11-30T08:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19650-20261130",
+            "title": "中野　楚樂選手が12/2～12/4静岡競輪で特別昇班に挑戦！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19650",
+            "categories": [
+                "選手"
+            ],
+            "publishedAt": "2026-11-30T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19651-20261130",
+            "title": "古賀　勝大選手が12/2～4静岡競輪で特別昇級に挑戦！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19651",
+            "categories": [
+                "選手"
+            ],
+            "publishedAt": "2026-11-30T00:00:00+09:00"
         }
     ]
 }
