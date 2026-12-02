@@ -2,6 +2,201 @@
     "date": "2026-12-01",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002394",
+            "title": "【競輪】高本美穂は地元で初の決勝「師匠や応援してくれるファンのおかげ」／熊本ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612010002394.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-01T23:37:29+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50338",
+            "title": "【岐阜競輪・ミッドナイト】鈴木小次廊が最終日こそ！「全部が弱かった…」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50338",
+            "categories": [],
+            "publishedAt": "2026-12-01T23:24:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50337",
+            "title": "【岐阜競輪・ミッドナイト】点数上げたい小川達也「なんとか(チャレンジは)半年でとどめたいので」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50337",
+            "categories": [],
+            "publishedAt": "2026-12-01T23:19:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002371",
+            "title": "【競輪】河内桜雪は練習不足を補う攻めのレースで３着２本　決勝は柔軟に／熊本ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612010002371.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-01T22:51:52+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002364",
+            "title": "【競輪】飯田風音が大本命の柳原真緒を差し切り1着「展開がすごく向きました」／広島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612010002364.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-01T22:50:51+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002359",
+            "title": "【競輪】加藤恵は内容ある３着で決勝進出「勝負に行けたのはいいと思います」／広島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612010002359.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-01T22:46:21+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002353",
+            "title": "【競輪】山田久徳は特選制すも冷静　準決は南部翔大と近畿ワンツーへ「頑張る」／四日市",
+            "url": "https://www.nikkansports.com/public_race/news/202612010002353.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-01T22:42:30+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002306",
+            "title": "【競輪】堀僚介は先行１車ながら逃げ切れず２着「逃げイチはむずいですわ」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612010002306.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-01T22:39:57+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010002311",
+            "title": "【競輪】石口慶多が来期につなげるまくりで１勝「並べば何とかなると思った」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612010002311.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-01T22:33:57+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "61840-20261201",
+            "title": "令和8年度　第7回前節　玉野市営玉野競輪（FⅡナイター）「車券投票はネットケイリン杯」",
+            "url": "https://www.tamano-keirin.jp/holding/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e3%80%80%e7%ac%ac7%e5%9b%9e%e5%89%8d%e7%af%80%e3%80%80%e7%8e%89%e9%87%8e%e5%b8%82%e5%96%b6%e7%8e%89%e9%87%8e%e7%ab%b6%e8%bc%aa%ef%bc%88f%e2%85%b1%e3%83%8a/",
+            "categories": [
+                "開催情報"
+            ],
+            "publishedAt": "2026-12-01T21:00:14+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "49936",
+            "title": "令和の『KEIRINグランプリ』を一気見！ 輪界最強決定戦7レースを振り返るスペシャル動画を公開",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=49936",
+            "categories": [],
+            "publishedAt": "2026-12-01T19:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010001788",
+            "title": "【競輪】吉川敬介は初日を修正し準決も果敢に攻める「風とかを考えていきたい」／小田原",
+            "url": "https://www.nikkansports.com/public_race/news/202612010001788.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-01T18:16:20+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50310",
+            "title": "【動画公開】G1だけじゃない競輪の魅力！ 競輪ファンがA級戦にハマる理由とは？",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50310",
+            "categories": [],
+            "publishedAt": "2026-12-01T18:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50324",
+            "title": "【KEIRINグランプリ2026】“平成の怪物“が令和で躍動！ 深谷知広が掴む「最後のチャンス」/出場選手紹介",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50324",
+            "categories": [],
+            "publishedAt": "2026-12-01T18:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50325",
+            "title": "【大喜利グランプリ2026】人気競輪漫画『Odds』の吹き出しに入るセリフを大募集！ あなたの一言で名シーンが迷シーンに!?",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50325",
+            "categories": [],
+            "publishedAt": "2026-12-01T18:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010001368",
+            "title": "【競輪】ルーキー中野楚楽は今節で特昇挑戦「落ち着いて自分のレースをするだけ」／静岡",
+            "url": "https://www.nikkansports.com/public_race/news/202612010001368.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-01T17:11:32+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50330",
+            "title": "出場あっせんをしない処置に係る違反点数累積状況",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50330",
+            "categories": [],
+            "publishedAt": "2026-12-01T16:20:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "4211-20261201",
+            "title": "１２月２日（水）～１２月４日（金）静岡競輪ＦⅡ旨い！日本盛生原酒ボトル缶杯 インタビュー公開！！",
+            "url": "https://www.shizuoka38.jp/information/4211",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-01T16:00:42+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612010001137",
+            "title": "【競輪】新人佐藤魁皇が緊張を克服し１着　現状の課題は「足よりも精神面」／豊橋",
+            "url": "https://www.nikkansports.com/public_race/news/202612010001137.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-01T15:51:17+09:00"
+        },
+        {
             "source": "tamano",
             "sourceName": "玉野競輪",
             "id": "62342-20261201",
@@ -186,6 +381,28 @@
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19655",
             "categories": [
                 "レース情報"
+            ],
+            "publishedAt": "2026-12-01T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19657-20261201",
+            "title": "出場あっせんをしない処置に係る違反点数累積状況",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19657",
+            "categories": [
+                "制度"
+            ],
+            "publishedAt": "2026-12-01T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19658-20261201",
+            "title": "三住　博昭選手が通算500勝を達成！！！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19658",
+            "categories": [
+                "選手"
             ],
             "publishedAt": "2026-12-01T00:00:00+09:00"
         }
