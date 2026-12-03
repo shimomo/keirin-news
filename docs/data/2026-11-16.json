@@ -135,17 +135,6 @@
             "publishedAt": "2026-11-16T16:35:32+09:00"
         },
         {
-            "source": "takeo",
-            "sourceName": "武雄競輪",
-            "id": "359",
-            "title": "【11/21（土）】2027KEIRINカレンダー プレゼント！",
-            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/359",
-            "categories": [
-                "INFO"
-            ],
-            "publishedAt": "2026-11-16T16:34:20+09:00"
-        },
-        {
             "source": "shizuoka",
             "sourceName": "静岡競輪",
             "id": "4211-20261116",
@@ -201,17 +190,6 @@
                 "EVENT"
             ],
             "publishedAt": "2026-11-16T15:05:00+09:00"
-        },
-        {
-            "source": "takeo",
-            "sourceName": "武雄競輪",
-            "id": "327",
-            "title": "【12/6（日）イベント情報】2026GO!BANK!開催（バンク体験）",
-            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/327",
-            "categories": [
-                "EVENT"
-            ],
-            "publishedAt": "2026-11-16T15:00:00+09:00"
         },
         {
             "source": "netkeirin",

@@ -1,0 +1,70 @@
+{
+    "date": "2026-12-04",
+    "articles": [
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50363",
+            "title": "第131・132回選手候補生の卒業記念レース開催決定！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50363",
+            "categories": [],
+            "publishedAt": "2026-12-04T06:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040000022",
+            "title": "【競輪】松田昂己が３場所連続の予選突破「今回こそ頑張りたい」と決勝狙う／川崎ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612040000022.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-04T01:15:05+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50378",
+            "title": "【川崎競輪・ミッドナイト】松田昂己 \"旬\"の季節で捲り完勝",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50378",
+            "categories": [],
+            "publishedAt": "2026-12-04T00:07:00+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "805802-20261204",
+            "title": "【岡崎兼治・打鐘日記】別府ＧⅢ２日目　森田　豪快弾放つ",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%b2%a1%e5%b4%8e%e5%85%bc%e6%b2%bb%e3%83%bb%e6%89%93%e9%90%98%e6%97%a5%e8%a8%98%e3%80%91%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%92%e6%97%a5%e7%9b%ae%e3%80%80%e6%a3%ae%e7%94%b0%e3%80%80/",
+            "categories": [],
+            "publishedAt": "2026-12-04T00:04:45+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "805801-20261204",
+            "title": "【本間正則・ホンマでっか⁉】別府ＧⅢ２日目　金子　鋭く伸ばす（７Ｒ）",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e6%9c%ac%e9%96%93%e6%ad%a3%e5%89%87%e3%83%bb%e3%83%9b%e3%83%b3%e3%83%9e%e3%81%a7%e3%81%a3%e3%81%8b%e2%81%89%e3%80%91%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%92%e6%97%a5%e7%9b%ae%e3%80%80/",
+            "categories": [],
+            "publishedAt": "2026-12-04T00:03:01+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "805800-20261204",
+            "title": "【別府ＧⅢ２日目・稔真チェック】桜井の番手で阿部拓がさばく（11Ｒ）",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%92%e6%97%a5%e7%9b%ae%e3%83%bb%e7%a8%94%e7%9c%9f%e3%83%81%e3%82%a7%e3%83%83%e3%82%af%e3%80%91%e6%a1%9c%e4%ba%95%e3%81%ae%e7%95%aa%e6%89%8b%e3%81%a7/",
+            "categories": [],
+            "publishedAt": "2026-12-04T00:02:00+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "805826-20261204",
+            "title": "【別府ＧⅢ２日目９Ｒ】木村皆　白星重ね",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%92%e6%97%a5%e7%9b%ae%ef%bc%99%ef%bd%92%e3%80%91%e6%9c%a8%e6%9d%91%e7%9a%86%e3%80%80%e7%99%bd%e6%98%9f%e9%87%8d%e3%81%ad/",
+            "categories": [],
+            "publishedAt": "2026-12-04T00:01:52+09:00"
+        }
+    ]
+}
