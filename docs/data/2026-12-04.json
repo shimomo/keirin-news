@@ -2,6 +2,83 @@
     "date": "2026-12-04",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040001981",
+            "title": "【競輪】北津留千羽「行っちゃえ！」と２着に粘る　決勝も臆することなく／松山ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612040001981.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-04T23:18:52+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040002000",
+            "title": "【競輪】藤原春陽、作戦通りの走りで決勝切符　父のセッティングで好調実感／松山ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612040002000.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-04T23:18:01+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040001968",
+            "title": "【競輪】中川諒子が３カ月ぶり決勝進出　頑張るママは１つでも上位を目指す／川崎ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612040001968.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-04T23:05:45+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040001945",
+            "title": "【競輪】神戸暖稀羽は悲願の初Vへ気合「行けるときには積極的に行きたい」／川崎ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612040001945.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-04T22:54:19+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040001935",
+            "title": "【競輪】山元大夢は逃げ切り勝ちにも浮かぬ顔「このままでは全然駄目」／前橋ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612040001935.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-04T22:47:07+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040001779",
+            "title": "【競輪】上杉嘉槻が十八番の積極先行で大波乱演出「行ったれという感じでした」／西武園",
+            "url": "https://www.nikkansports.com/public_race/news/202612040001779.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-04T20:42:28+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "11927-20261204",
+            "title": "１２月２日（水）～１２月４日（金）静岡競輪ＦⅡ　旨い！日本盛生原酒ボトル缶杯 視聴者プレゼントのお知らせ♪",
+            "url": "https://www.shizuoka38.jp/information/11927",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-04T20:20:24+09:00"
+        },
+        {
             "source": "hiroshima",
             "sourceName": "広島競輪",
             "id": "20788-20261204",
@@ -245,6 +322,17 @@
                 "EVENT"
             ],
             "publishedAt": "2026-12-04T15:00:00+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "599",
+            "title": "12月11日（金）FM香川「競輪にい講座！」のゲストは船曳義之選手です",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-599.html",
+            "categories": [
+                "FM香川"
+            ],
+            "publishedAt": "2026-12-04T14:25:08+09:00"
         },
         {
             "source": "shizuoka",

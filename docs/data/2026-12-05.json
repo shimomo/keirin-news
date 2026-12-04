@@ -1,0 +1,70 @@
+{
+    "date": "2026-12-05",
+    "articles": [
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612050000021",
+            "title": "【競輪】田沼龍弥は冷や汗かきながらも５連続決勝進出　今度は自力でV宣言／前橋ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612050000021.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-05T01:42:45+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "806006-20261205",
+            "title": "【別府ＧⅢ３日目・稔真チェック】阿部英が難関突破（10Ｒ）",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%93%e6%97%a5%e7%9b%ae%e3%83%bb%e7%a8%94%e7%9c%9f%e3%83%81%e3%82%a7%e3%83%83%e3%82%af%e3%80%91%e9%98%bf%e9%83%a8%e8%8b%b1%e3%81%8c%e9%9b%a3%e9%96%a2/",
+            "categories": [],
+            "publishedAt": "2026-12-05T00:07:06+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "806022-20261205",
+            "title": "【岡崎兼治・打鐘日記】別府ＧⅢ３日目　阿部拓ＳＳの意地",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%b2%a1%e5%b4%8e%e5%85%bc%e6%b2%bb%e3%83%bb%e6%89%93%e9%90%98%e6%97%a5%e8%a8%98%e3%80%91%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%93%e6%97%a5%e7%9b%ae%e3%80%80%e6%a3%ae%e7%94%b0%e3%80%80/",
+            "categories": [],
+            "publishedAt": "2026-12-05T00:06:11+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "806020-20261205",
+            "title": "【本間正則・ホンマでっか⁉】別府ＧⅢ３日目　渡口　一発あるぞ（7Ｒ）",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e6%9c%ac%e9%96%93%e6%ad%a3%e5%89%87%e3%83%bb%e3%83%9b%e3%83%b3%e3%83%9e%e3%81%a7%e3%81%a3%e3%81%8b%e2%81%89%e3%80%91%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%93%e6%97%a5%e7%9b%ae%e3%80%80/",
+            "categories": [],
+            "publishedAt": "2026-12-05T00:05:34+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "806016-20261205",
+            "title": "【別府ＧⅢ３日目10Ｒ】橋本　デキは抜群",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%93%e6%97%a5%e7%9b%ae10%ef%bd%92%e3%80%91%e6%a9%8b%e6%9c%ac%e3%80%80%e3%83%87%e3%82%ad%e3%81%af%e6%8a%9c%e7%be%a4/",
+            "categories": [],
+            "publishedAt": "2026-12-05T00:03:45+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "805987-20261205",
+            "title": "【和歌山ＦⅠ初日10Ｒ】猿楽　決意の丸刈り",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%92%8c%e6%ad%8c%e5%b1%b1%ef%bd%86%e2%85%b0%e5%88%9d%e6%97%a510%ef%bd%92%e3%80%91%e7%8c%bf%e6%a5%bd%e3%80%80%e6%b1%ba%e6%84%8f%e3%81%ae%e4%b8%b8%e5%88%88%e3%82%8a/",
+            "categories": [],
+            "publishedAt": "2026-12-05T00:02:47+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "806017-20261205",
+            "title": "中野楚楽が特別昇班",
+            "url": "https://keirinsponichi.jp/keirin_news/%e4%b8%ad%e9%87%8e%e6%a5%9a%e6%a5%bd%e3%81%8c%e7%89%b9%e5%88%a5%e6%98%87%e7%8f%ad/",
+            "categories": [],
+            "publishedAt": "2026-12-05T00:01:32+09:00"
+        }
+    ]
+}
