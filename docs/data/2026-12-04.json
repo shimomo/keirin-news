@@ -2,6 +2,403 @@
     "date": "2026-12-04",
     "articles": [
         {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20788-20261204",
+            "title": "12月12日（土）～14日（月）広島競輪 場内イベントのご案内",
+            "url": "https://hiroshima-keirin.com/2026/12/04/event_1212/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-04T19:53:43+09:00"
+        },
+        {
+            "source": "matsudo",
+            "sourceName": "松戸競輪",
+            "id": "26121-20261204",
+            "title": "１２月１４日～１２月１６日　松戸FIIナイターイベント情報！！",
+            "url": "https://www.matsudokeirin.jp/news-cat/%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%91%ef%bc%94%e6%97%a5%ef%bd%9e%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%91%ef%bc%96%e6%97%a5%e3%80%80%e6%9d%be%e6%88%b8fii%e3%83%8a%e3%82%a4%e3%82%bf%e3%83%bc%e3%82%a4",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-04T19:50:21+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50411",
+            "title": "【西武園競輪・ナイター】噂のルーキー伊藤京介が西武園初出走！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50411",
+            "categories": [],
+            "publishedAt": "2026-12-04T19:39:00+09:00"
+        },
+        {
+            "source": "keirin-marche",
+            "sourceName": "けいりんマルシェ",
+            "id": "116087-20261204",
+            "title": "【東大×お笑い】M-1 3回戦コンビが競輪ネタを作ってみた！初披露の「競輪漫才」",
+            "url": "https://keirin-marche.jp/enjoy/movievariety/movie-variety96/",
+            "categories": [],
+            "publishedAt": "2026-12-04T19:23:30+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50410",
+            "title": "【西武園競輪・ナイター】真崎新太郎が3番手から強襲「ただ真っすぐ走っただけ」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50410",
+            "categories": [],
+            "publishedAt": "2026-12-04T19:18:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50409",
+            "title": "【西武園競輪・ナイター】先を見すえる木暮安由「G1に出られるように」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50409",
+            "categories": [],
+            "publishedAt": "2026-12-04T19:14:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50408",
+            "title": "【別府G3】二予4着の小岩大介が“最後の枠”ゲットで準決勝へ「権利は権利。取れた以上は頑張ります」/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50408",
+            "categories": [],
+            "publishedAt": "2026-12-04T19:08:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50407",
+            "title": "【別府G3】浅井康太を振り切って1着奪取の橋本優己「抜かれなかったのは初めてかも」/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50407",
+            "categories": [],
+            "publishedAt": "2026-12-04T19:04:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50402",
+            "title": "【別府G3】12R・S級準決勝インタビュー！/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50402",
+            "categories": [],
+            "publishedAt": "2026-12-04T18:35:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50400",
+            "title": "【別府G3】11R・S級準決勝インタビュー！/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50400",
+            "categories": [],
+            "publishedAt": "2026-12-04T18:24:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50399",
+            "title": "【別府G3】10R・S級準決勝インタビュー！/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50399",
+            "categories": [],
+            "publishedAt": "2026-12-04T18:16:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040001230",
+            "title": "【競輪】橋本優己が会心の2角3番手まくり「この波に乗っていきたい」／別府G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612040001230.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-04T17:54:59+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50359",
+            "title": "【別府G3】欠場(不参加)、追加、補充選手一覧　※4日17時45分更新",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50359",
+            "categories": [],
+            "publishedAt": "2026-12-04T17:45:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50395",
+            "title": "【別府G3 予想】S班の阿部拓真、寺崎浩平ら27名が準決勝へ 後藤大輝は敗退/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50395",
+            "categories": [],
+            "publishedAt": "2026-12-04T17:42:00+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8529-20261204",
+            "title": "KEIRINグランプリ2026展望",
+            "url": "https://keirin-web.com/race-prospects/great-race/8529/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-04T17:37:00+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8528-20261204",
+            "title": "ガールズグランプリ2026展望",
+            "url": "https://keirin-web.com/race-prospects/great-race/8528/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-04T17:36:00+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8545-20261204",
+            "title": "ガールズグランプリ2026への道 第4回競輪祭女子王座戦",
+            "url": "https://keirin-web.com/movie/8545/",
+            "categories": [
+                "動画"
+            ],
+            "publishedAt": "2026-12-04T17:35:41+09:00"
+        },
+        {
+            "source": "jik",
+            "sourceName": "日本競輪選手養成所",
+            "id": "12701-20261204",
+            "title": "第131回生・第132回生卒業記念レース及び卒業式の日程等について",
+            "url": "https://keirin-jik.jp/article/12701/",
+            "categories": [],
+            "publishedAt": "2026-12-04T17:26:51+09:00"
+        },
+        {
+            "source": "tachikawa",
+            "sourceName": "立川競輪",
+            "id": "/info/2026/12/post-5db8.html",
+            "title": "鳳凰賞典レース特設サイトを公開しました",
+            "url": "https://blog.tachikawakeirin.jp/info/2026/12/post-5db8.html",
+            "categories": [],
+            "publishedAt": "2026-12-04T17:10:17+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50392",
+            "title": "【玉野競輪・ナイター】A級初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50392",
+            "categories": [],
+            "publishedAt": "2026-12-04T16:50:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50390",
+            "title": "【別府G3結果】寺崎浩平が1着 3連単は2番⼈気の1,080円/オランダ王国友好杯二次予選(12R)",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50390",
+            "categories": [],
+            "publishedAt": "2026-12-04T16:36:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50389",
+            "title": "【取手競輪・モーニング】初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50389",
+            "categories": [],
+            "publishedAt": "2026-12-04T16:04:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040000993",
+            "title": "【競輪】主役の藤田周磨は過密日程でも本領発揮へ「状態は悪くない」／取手",
+            "url": "https://www.nikkansports.com/public_race/news/202612040000993.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-04T15:33:22+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612040000944",
+            "title": "【競輪】野口裕史がロングまくりで６車身差の圧勝「出し切れるよう頑張りたい」／別府G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612040000944.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-04T15:17:21+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "7",
+            "title": "12月6日（日）キックバイクレース・バンク体験 中止のお知らせ",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/7",
+            "categories": [
+                "EVENT"
+            ],
+            "publishedAt": "2026-12-04T15:00:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "11559-20261204",
+            "title": "【12月13日】未確定車券抽選会のお知らせ",
+            "url": "https://www.shizuoka38.jp/eventinfo/11559",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-04T14:14:19+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "4211-20261204",
+            "title": "１２月２日（水）～１２月４日（金）静岡競輪ＦⅡ旨い！日本盛生原酒ボトル缶杯 インタビュー公開！！",
+            "url": "https://www.shizuoka38.jp/information/4211",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-04T13:00:42+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50388",
+            "title": "【厳選ナイター&ミッド】西武園4Rは強力ルーキー伊藤京介がダンゼン(17:07発走)！/「車券の軸しっかり」の4戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50388",
+            "categories": [],
+            "publishedAt": "2026-12-04T12:40:00+09:00"
+        },
+        {
+            "source": "seibuen",
+            "sourceName": "西武園競輪",
+            "id": "17012-20261204",
+            "title": "＜12月30日＞いわき平競輪「KEIRINグランプリ2026」場外開催 ｲﾍﾞﾝﾄ情報",
+            "url": "https://www.keirin-saitama.jp/seibuen/topics/20261230/",
+            "categories": [],
+            "publishedAt": "2026-12-04T12:35:48+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "62913-20261204",
+            "title": "テスト",
+            "url": "https://www.tamano-keirin.jp/event/%e3%83%86%e3%82%b9%e3%83%88/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-04T11:33:31+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7116-20261204",
+            "title": "【配布終了】2027競輪カレンダーの配布",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e9%85%8d%e5%b8%83%e7%b5%82%e4%ba%86%e3%80%912027%e7%ab%b6%e8%bc%aa%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc%e3%81%ae%e9%85%8d%e5%b8%83/",
+            "categories": [
+                "イベント情報",
+                "イベント",
+                "カレンダー",
+                "プレゼント",
+                "熊本けいりん",
+                "熊本競輪"
+            ],
+            "publishedAt": "2026-12-04T11:31:19+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50383",
+            "title": "【選手県外移動】三木健治が沖縄から岡山へ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50383",
+            "categories": [],
+            "publishedAt": "2026-12-04T11:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50385",
+            "title": "【玉野競輪・ナイター】今節のレース展望！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50385",
+            "categories": [],
+            "publishedAt": "2026-12-04T11:14:00+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7112-20261204",
+            "title": "【場内イベント】場内イベントカレンダー【2026年12月】",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e5%a0%b4%e5%86%85%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%80%91%e5%a0%b4%e5%86%85%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc%e3%80%902026%e5%b9%b412/",
+            "categories": [
+                "イベント情報",
+                "イベント",
+                "プレゼント",
+                "熊本けいりん",
+                "熊本競輪"
+            ],
+            "publishedAt": "2026-12-04T10:45:43+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "258780-20261204",
+            "title": "【競輪】『ガールズグランプリ2026』出場、佐藤水菜のプロフィール",
+            "url": "https://morecadence.jp/keirin/258780",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "佐藤水菜"
+            ],
+            "publishedAt": "2026-12-04T10:25:15+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "528-20261204",
+            "title": "マル得情報更新♪",
+            "url": "https://www.kochi-keirin.jp/news/528",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-04T09:10:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50381",
+            "title": "【別府G3】何年経っても地元記念は特別な牧剛央/オランダ王国友好杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50381",
+            "categories": [],
+            "publishedAt": "2026-12-04T09:03:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50380",
+            "title": "【前橋競輪・ミッドナイト】先行基本の高橋聖太「しっかり組み立ても考えて」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50380",
+            "categories": [],
+            "publishedAt": "2026-12-04T08:59:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50379",
+            "title": "【川崎競輪・ミッドナイト】谷本奨輝 番手戦でS取りから役割を果たし1着",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50379",
+            "categories": [],
+            "publishedAt": "2026-12-04T08:53:00+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50363",
@@ -65,6 +462,17 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%88%a5%e5%ba%9c%ef%bd%87%e2%85%b2%ef%bc%92%e6%97%a5%e7%9b%ae%ef%bc%99%ef%bd%92%e3%80%91%e6%9c%a8%e6%9d%91%e7%9a%86%e3%80%80%e7%99%bd%e6%98%9f%e9%87%8d%e3%81%ad/",
             "categories": [],
             "publishedAt": "2026-12-04T00:01:52+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19669-20261204",
+            "title": "『別府競輪開設76周年記念（GIII）レポート』　2日目編",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/86beppu/2026/report_2.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-04T00:00:00+09:00"
         }
     ]
 }

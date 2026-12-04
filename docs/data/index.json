@@ -870,6 +870,17 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-04T06:49:27+09:00",
-    "failures": []
+    "checkedAt": "2026-12-04T20:16:54+09:00",
+    "failures": [
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
+        },
+        {
+            "source": "komatsushima",
+            "sourceName": "小松島競輪",
+            "message": "GET https://www.komatsushimakeirin.com/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-02T11%3A16%3A53%2B00%3A00 failed: Recv failure: Connection reset by peer for \"https://www.komatsushimakeirin.com/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-02T11%3A16%3A53%2B00%3A00\"."
+        }
+    ]
 }
