@@ -4,6 +4,78 @@
         {
             "source": "nikkansports",
             "sourceName": "日刊スポーツ",
+            "id": "202612050000345",
+            "title": "【競輪】小岩大介が病気のため当日欠場／別府G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612050000345.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-05T10:32:55+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "258995-20261205",
+            "title": "【競輪】『ガールズグランプリ2026』出場、太田りゆのプロフィール",
+            "url": "https://morecadence.jp/keirin/258995",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "太田りゆ"
+            ],
+            "publishedAt": "2026-12-05T10:26:41+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50414",
+            "title": "【別府G3予想】\"あべあべ\"の初連係に注目の10R！ 本大会の相性が良い守澤太志は今年も決勝進出なるか!? ミープロ香澄明希の準決勝展望 / 競輪予想・ウマい車券",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50414",
+            "categories": [],
+            "publishedAt": "2026-12-05T10:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50417",
+            "title": "【前橋競輪・ミッドナイト】A級チャレンジ決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50417",
+            "categories": [],
+            "publishedAt": "2026-12-05T07:31:00+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "528-20261205",
+            "title": "マル得情報更新♪",
+            "url": "https://www.kochi-keirin.jp/news/528",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-05T07:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50416",
+            "title": "【川崎競輪・ミッドナイト】A級決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50416",
+            "categories": [],
+            "publishedAt": "2026-12-05T07:23:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50415",
+            "title": "【川崎競輪・ガールズ】ガールズ決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50415",
+            "categories": [],
+            "publishedAt": "2026-12-05T07:17:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
             "id": "202612050000021",
             "title": "【競輪】田沼龍弥は冷や汗かきながらも５連続決勝進出　今度は自力でV宣言／前橋ミッド",
             "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612050000021.html",
@@ -65,6 +137,28 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e4%b8%ad%e9%87%8e%e6%a5%9a%e6%a5%bd%e3%81%8c%e7%89%b9%e5%88%a5%e6%98%87%e7%8f%ad/",
             "categories": [],
             "publishedAt": "2026-12-05T00:01:32+09:00"
+        },
+        {
+            "source": "kawasaki",
+            "sourceName": "川崎競輪",
+            "id": "/info/info_2026120501.html",
+            "title": "開設77周年記念 桜花賞・海老澤清杯 GIII　特設サイトオープンのお知らせ",
+            "url": "https://www.kawasakikeirin.com/info/info_2026120501.html",
+            "categories": [
+                "info"
+            ],
+            "publishedAt": "2026-12-05T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19687-20261205",
+            "title": "【プロスポーツ号外版】佐世保競輪「九十九島賞争奪戦」GIIIの主力・注目選手",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19687",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-05T00:00:00+09:00"
         }
     ]
 }

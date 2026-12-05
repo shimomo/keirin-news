@@ -375,6 +375,18 @@
             "publishedAt": "2026-12-04T12:35:48+09:00"
         },
         {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "176006-20261204",
+            "title": "12月31日(木)【年末大抽選会】",
+            "url": "https://www.kochi-keirin.jp/news/176006",
+            "categories": [
+                "イベント情報",
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-04T12:00:42+09:00"
+        },
+        {
             "source": "tamano",
             "sourceName": "玉野競輪",
             "id": "62913-20261204",
