@@ -1,0 +1,36 @@
+{
+    "date": "2026-12-07",
+    "articles": [
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612060002188",
+            "title": "【競輪】臼井昌巨が開幕戦を勝利「楽な展開で良かった　余裕もあった」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612060002188.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-07T00:16:21+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612060002189",
+            "title": "【競輪】森川康輔が初戦を逃げ切り勝ち　準決は同県ルーキーの番手回り／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612060002189.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-07T00:01:21+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "806414-20261207",
+            "title": "阿部英　涙のＧⅢ初優勝　別府競輪「オランダ王国友好杯（ＧⅢ）」",
+            "url": "https://keirinsponichi.jp/keirin_news/%e9%98%bf%e9%83%a8%e8%8b%b1%e3%80%80%e6%b6%99%e3%81%ae%ef%bd%87%e2%85%b2%e5%88%9d%e5%84%aa%e5%8b%9d%e3%80%80%e5%88%a5%e5%ba%9c%e7%ab%b6%e8%bc%aa%e3%80%8c%e3%82%aa%e3%83%a9%e3%83%b3%e3%83%80%e7%8e%8b/",
+            "categories": [],
+            "publishedAt": "2026-12-07T00:00:12+09:00"
+        }
+    ]
+}
