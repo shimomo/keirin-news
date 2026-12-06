@@ -2,6 +2,60 @@
     "date": "2026-12-06",
     "articles": [
         {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260127-20261206",
+            "title": "【競輪】『ガールズグランプリ2026』出場、児玉碧衣のプロフィール",
+            "url": "https://morecadence.jp/keirin/260127",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "児玉碧衣"
+            ],
+            "publishedAt": "2026-12-06T10:13:25+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14098-20261206",
+            "title": "12月13日(日) 『佐世保競輪ご当地』未確定車券抽選会のお知らせ！",
+            "url": "https://www.maebashi-keirin.jp/news/news-14098/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-06T10:00:00+09:00"
+        },
+        {
+            "source": "seibuen",
+            "sourceName": "西武園競輪",
+            "id": "17020-20261206",
+            "title": "＜12月4日～6日＞西武園ﾅｲﾀｰ競輪 第18回東京ｽﾎﾟｰﾂ杯 F1「ｼﾘｰｽﾞ展望」",
+            "url": "https://www.keirin-saitama.jp/seibuen/topics/receinfo1204-06/",
+            "categories": [],
+            "publishedAt": "2026-12-06T09:29:56+09:00"
+        },
+        {
+            "source": "seibuen",
+            "sourceName": "西武園競輪",
+            "id": "17035-20261206",
+            "title": "＜12月4日～6日＞西武園ﾅｲﾀｰ競輪 第18回東京ｽﾎﾟｰﾂ杯 F1「決勝出場選手」",
+            "url": "https://www.keirin-saitama.jp/seibuen/topics/1206_finalist/",
+            "categories": [],
+            "publishedAt": "2026-12-06T09:02:49+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "528-20261206",
+            "title": "マル得情報更新♪",
+            "url": "https://www.kochi-keirin.jp/news/528",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-06T07:30:00+09:00"
+        },
+        {
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "806228-20261206",
