@@ -2,6 +2,48 @@
     "date": "2026-12-07",
     "articles": [
         {
+            "source": "hakodate",
+            "sourceName": "函館競輪",
+            "id": "/event/2026/12/1220125-5ff3.html",
+            "title": "12月20日「北海道／125期 中石　湊選手 ヤンググランプリ出場 壮行会トークショー」実施について",
+            "url": "https://blog-hakodate-keirin.lekumo.biz/event/2026/12/1220125-5ff3.html",
+            "categories": [
+                "場内イベント"
+            ],
+            "publishedAt": "2026-12-07T09:02:00+09:00"
+        },
+        {
+            "source": "hakodate",
+            "sourceName": "函館競輪",
+            "id": "/event/2026/12/1213125-c541.html",
+            "title": "12月13日「北海道／125期 小堀　敢太選手 ヤンググランプリ出場 壮行会トークショー」実施について",
+            "url": "https://blog-hakodate-keirin.lekumo.biz/event/2026/12/1213125-c541.html",
+            "categories": [
+                "場内イベント"
+            ],
+            "publishedAt": "2026-12-07T09:01:00+09:00"
+        },
+        {
+            "source": "hakodate",
+            "sourceName": "函館競輪",
+            "id": "/event/2026/12/12121312-new-13fd.html",
+            "title": "【12月12日・13日】12月『ＧⅢ準決勝・決勝の日』は NEWミニガラポン抽選会イベントのお知らせ",
+            "url": "https://blog-hakodate-keirin.lekumo.biz/event/2026/12/12121312-new-13fd.html",
+            "categories": [
+                "場内イベント"
+            ],
+            "publishedAt": "2026-12-07T09:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50463",
+            "title": "【競輪予想】和歌山競輪で新田祐大が完全優勝狙う 本日のイチオシは本命党におススメの小倉11R",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50463",
+            "categories": [],
+            "publishedAt": "2026-12-07T09:00:00+09:00"
+        },
+        {
             "source": "nikkansports",
             "sourceName": "日刊スポーツ",
             "id": "202612060002188",
