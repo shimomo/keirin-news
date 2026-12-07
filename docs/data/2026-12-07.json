@@ -2,6 +2,88 @@
     "date": "2026-12-07",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612070002148",
+            "title": "【競輪】下山聖斗が自力対決を制して準決突破「がむしゃらでした」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612070002148.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-07T23:37:43+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612070002120",
+            "title": "【競輪】戸田康平が貫禄勝ちもトーン上がらず「踏んだ感じはあまり良くなかった」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612070002120.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-07T23:11:01+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612070002119",
+            "title": "【競輪】松木一将が初の決勝進出「結果はうれしいけど内容は良くなかった」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612070002119.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-07T23:08:13+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612070002114",
+            "title": "【競輪】補充参戦の林洋二が勝利「点数が高い選抜戦を走れるのは大きい」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612070002114.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-07T23:03:41+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50476",
+            "title": "【小倉競輪・ナイター】準決勝へ意気込む西岡利起「一発見せ場を作れるように」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50476",
+            "categories": [],
+            "publishedAt": "2026-12-07T22:14:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612070001760",
+            "title": "【競輪】地元の長野和弘が直線強襲で白星奪取「この１着で流れが変わってくれたら」／小倉",
+            "url": "https://www.nikkansports.com/public_race/news/202612070001760.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-07T19:58:10+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50475",
+            "title": "【宇都宮競輪】初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50475",
+            "categories": [],
+            "publishedAt": "2026-12-07T18:47:00+09:00"
+        },
+        {
+            "source": "aomori",
+            "sourceName": "青森競輪",
+            "id": "12678-20261207",
+            "title": "【先着プレゼント】いわき平けいりん　来場者限定先着プレゼントのお知らせ",
+            "url": "https://aomorikeirin.com/event/uncategorized/20261230prezent/",
+            "categories": [],
+            "publishedAt": "2026-12-07T18:08:28+09:00"
+        },
+        {
             "source": "komatsushima",
             "sourceName": "小松島競輪",
             "id": "62087-20261207",
