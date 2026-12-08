@@ -2,6 +2,119 @@
     "date": "2026-12-08",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612080001704",
+            "title": "【競輪】来期Ｓ級復帰のベテラン小林圭介が連勝で決勝進出「流れが来ていますね」／小倉",
+            "url": "https://www.nikkansports.com/public_race/news/202612080001704.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-08T20:55:03+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612080001660",
+            "title": "【競輪】福地晶はデビュー初Ｖきっかけに上昇気流「レースにも慣れてきた」／高知ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612080001660.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-08T20:46:10+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612080001655",
+            "title": "【競輪】休まない吉川美穂は３年ぶりのガールズGPへ勝利と調整を求める／高知ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612080001655.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-08T20:45:02+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50485",
+            "title": "【小倉競輪・ナイター】A級決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50485",
+            "categories": [],
+            "publishedAt": "2026-12-08T20:06:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20890-20261208",
+            "title": "【広島競輪】12月12日～12月14日　『サテライト山陽カップ/スポーツニッポン杯争奪戦/CTC杯』開催！←キャンペーン情報はこちら",
+            "url": "https://hiroshima-keirin.com/2026/12/08/%e3%80%90%e5%ba%83%e5%b3%b6%e7%ab%b6%e8%bc%aa%e3%80%9112%e6%9c%8812%e6%97%a5%ef%bd%9e12%e6%9c%8814%e6%97%a5%e3%80%80%e3%80%8e%e3%82%b5%e3%83%86%e3%83%a9%e3%82%a4%e3%83%88%e5%b1%b1%e9%99%bd%e3%82%ab/",
+            "categories": [
+                "レース"
+            ],
+            "publishedAt": "2026-12-08T19:39:25+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612080001549",
+            "title": "【競輪】佐々木綾「ラッキーなバンク」に勢い乗って参戦　初戦から上位狙う／豊橋ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612080001549.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-08T19:13:38+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612080001459",
+            "title": "【競輪】佐々木祐太「ひどい１年」も徐々に手応え　予選5Rは単騎で一発も／豊橋ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612080001459.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-08T19:00:02+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50473",
+            "title": "【動画公開】なぜ選手は番手を譲れないのか!? 競輪ならではの駆け引き「競り」の奥深さとは？",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50473",
+            "categories": [],
+            "publishedAt": "2026-12-08T19:00:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20872-20261208",
+            "title": "【イベント】12/27(日)開催アーバンスポーツフェスティバル2026 Winter！いろいろなスポーツを体験しよう！",
+            "url": "https://hiroshima-keirin.com/2026/12/08/urban-sports-fes-2026/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-08T18:24:20+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "49925",
+            "title": "【密着ドキュメンタリー】謎多き予想家・Mr.Tの頭の中に迫る！ オッズ妙味を見極める独自の予想哲学とは？",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=49925",
+            "categories": [],
+            "publishedAt": "2026-12-08T18:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50482",
+            "title": "【宇都宮競輪】準決に進出を決めた大澤雄大「ようやく戻ってきた感じがする」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50482",
+            "categories": [],
+            "publishedAt": "2026-12-08T17:47:00+09:00"
+        },
+        {
             "source": "jik",
             "sourceName": "日本競輪選手養成所",
             "id": "12705-20261208",
