@@ -2,6 +2,241 @@
     "date": "2026-12-09",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612090002149",
+            "title": "【競輪】加藤舞が積極策でアピール「調子が良くなくてもやることに変わりはない」／高知ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612090002149.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-09T23:56:14+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612090002138",
+            "title": "【競輪】藤原春陽は父の義浩と同時参戦「自転車は父がセッティングしてくれた」／高知ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612090002138.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-09T23:30:12+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612090002058",
+            "title": "【競輪】鎖骨骨折から復帰の大高彰馬が逃げ切り１勝、ペダリングに好感触／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612090002058.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-09T22:09:44+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50527",
+            "title": "【松戸競輪・ナイター】初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50527",
+            "categories": [],
+            "publishedAt": "2026-12-09T21:48:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50526",
+            "title": "【佐世保G3】2年越しの思いをぶつける瀬戸晋作/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50526",
+            "categories": [],
+            "publishedAt": "2026-12-09T21:40:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612090001736",
+            "title": "【競輪】荒井崇博が3年ぶり地元G3制覇へ好気合「地元なので1着を取りに来た」／佐世保G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612090001736.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-09T19:24:35+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612090001708",
+            "title": "【競輪】中村嶺央がＳ級特昇後初の地元戦「直前もここで練習したし印象も悪くない」／松戸",
+            "url": "https://www.nikkansports.com/public_race/news/202612090001708.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-09T18:46:40+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "528-20261209",
+            "title": "マル得情報更新♪",
+            "url": "https://www.kochi-keirin.jp/news/528",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-09T18:21:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50520",
+            "title": "【宇都宮競輪】S級決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50520",
+            "categories": [],
+            "publishedAt": "2026-12-09T18:17:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20924-20261209",
+            "title": "松浦 悠士選手 KEIRINグランプリ2026出場 壮行会　12月18日（金）開催！",
+            "url": "https://hiroshima-keirin.com/2026/12/09/%e6%9d%be%e6%b5%a6-%e6%82%a0%e5%a3%ab%e9%81%b8%e6%89%8b-keirin%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97%e3%83%aa2026%e5%87%ba%e5%a0%b4-%e5%a3%ae%e8%a1%8c%e4%bc%9a%e3%80%8012%e6%9c%8818%e6%97%a5%ef%bc%88/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-09T18:10:03+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50519",
+            "title": "【佐世保G3】悪い流れを止めたい大槻寛徳/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50519",
+            "categories": [],
+            "publishedAt": "2026-12-09T18:00:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20921-20261209",
+            "title": "12月12日（土）3階特別観覧席販売中止のお知らせ",
+            "url": "https://hiroshima-keirin.com/2026/12/09/12%e6%9c%8812%e6%97%a5%ef%bc%88%e5%9c%9f%ef%bc%893%e9%9a%8e%e7%89%b9%e5%88%a5%e8%a6%b3%e8%a6%a7%e5%b8%ad%e8%b2%a9%e5%a3%b2%e4%b8%ad%e6%ad%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "categories": [
+                "その他",
+                "レース"
+            ],
+            "publishedAt": "2026-12-09T17:59:49+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50518",
+            "title": "【佐世保G3】三澤優樹が2度目のG3参戦/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50518",
+            "categories": [],
+            "publishedAt": "2026-12-09T17:34:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612090001362",
+            "title": "【競輪】窓場千加頼、G3初制覇の地に戻ってきた「９車立ては苦手じゃない」／佐世保G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612090001362.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-09T17:13:39+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50517",
+            "title": "【佐世保G3】目先の出走よりも地元記念への準備を優先した井上昌己/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50517",
+            "categories": [],
+            "publishedAt": "2026-12-09T16:40:00+09:00"
+        },
+        {
+            "source": "utsunomiya",
+            "sourceName": "宇都宮競輪",
+            "id": "/notification/2026/12/post-9db7.html",
+            "title": "１月１日（金・祝）～３日（日）宇都宮競輪 お正月ファンサービスのご案内",
+            "url": "https://blog.utsunomiya-keirin.jp/notification/2026/12/post-9db7.html",
+            "categories": [
+                "イベント・サービス"
+            ],
+            "publishedAt": "2026-12-09T16:35:38+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50516",
+            "title": "【佐世保G3】山田久徳「佐世保は成績もいいし相性がいい」/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50516",
+            "categories": [],
+            "publishedAt": "2026-12-09T16:35:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50515",
+            "title": "【佐世保G3】地元の総大将として期待を集める荒井崇博/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50515",
+            "categories": [],
+            "publishedAt": "2026-12-09T16:25:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50514",
+            "title": "【佐世保G3】初日特選インタビュー/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50514",
+            "categories": [],
+            "publishedAt": "2026-12-09T16:20:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612090001160",
+            "title": "【競輪】大村涼兼、前回完全Ｖの勢いで参戦「力出し切って勝ち切るレースを意識」／名古屋",
+            "url": "https://www.nikkansports.com/public_race/news/202612090001160.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-09T15:58:09+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7135-20261209",
+            "title": "【お知らせ】年末年始における場内駐車場および前売発売所の運用変更について【12/30㊌～1/1㊎】",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e5%a0%b4%e5%86%85%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%81%8a%e3%82%88%e3%81%b3/",
+            "categories": [
+                "お知らせ",
+                "ＦⅠ",
+                "グループ",
+                "ロイヤル",
+                "ロイヤルシート",
+                "ロイヤルボックス",
+                "整理券",
+                "有料席",
+                "熊本けいりん",
+                "熊本競輪",
+                "特別観覧席"
+            ],
+            "publishedAt": "2026-12-09T15:47:55+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13506-20261209",
+            "title": "開催展望を更新しました",
+            "url": "https://www.shonanbank.com/news/kaisaitenbou/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-09T15:37:01+09:00"
+        },
+        {
             "source": "tamano",
             "sourceName": "玉野競輪",
             "id": "63702-20261209",
@@ -102,7 +337,7 @@
             "source": "morecadence",
             "sourceName": "More CADENCE",
             "id": "260115-20261209",
-            "title": "久留米でHPCJC支援競輪開催『スポーツ報知杯×HPCJC』／2026年12月16日～19日・久留米",
+            "title": "久留米でHPCJC支援競輪開催『スポーツ報知杯×HPCJC』／2026年12月16日～18日・久留米",
             "url": "https://morecadence.jp/keirin/260115",
             "categories": [
                 "競輪",
@@ -152,6 +387,17 @@
                 "スペシャルインタビュー"
             ],
             "publishedAt": "2026-12-09T02:18:20+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8572-20261209",
+            "title": "KEIRINグランプリ2026への道 第68回朝日新聞社杯競輪祭",
+            "url": "https://keirin-web.com/movie/8572/",
+            "categories": [
+                "動画"
+            ],
+            "publishedAt": "2026-12-09T02:15:00+09:00"
         },
         {
             "source": "keirin-web",
@@ -236,6 +482,28 @@
                 "立川吉幸コラム"
             ],
             "publishedAt": "2026-12-09T01:20:21+09:00"
+        },
+        {
+            "source": "kawasaki",
+            "sourceName": "川崎競輪",
+            "id": "/info/39_2026.html",
+            "title": "CTC投票で当たる！！「桜花賞３ ・ ９キャンペーン！」",
+            "url": "https://www.kawasakikeirin.com/info/39_2026.html",
+            "categories": [
+                "info"
+            ],
+            "publishedAt": "2026-12-09T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19669-20261209",
+            "title": "『佐世保競輪開設76周年記念（GIII）レポート』　前検日編",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/85sasebo/2026/report_0.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-09T00:00:00+09:00"
         },
         {
             "source": "keirin.jp",
