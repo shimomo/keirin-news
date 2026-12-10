@@ -2,6 +2,298 @@
     "date": "2026-12-10",
     "articles": [
         {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "528-20261210",
+            "title": "マル得情報更新♪",
+            "url": "https://www.kochi-keirin.jp/news/528",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-10T18:18:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50546",
+            "title": "【前橋競輪・ナイター】齋藤一茂「競輪が競輪でなくなる…」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50546",
+            "categories": [],
+            "publishedAt": "2026-12-10T18:13:00+09:00"
+        },
+        {
+            "source": "utsunomiya",
+            "sourceName": "宇都宮競輪",
+            "id": "/notification/2026/12/post-26ec.html",
+            "title": "祝！長島大介選手　優勝！！",
+            "url": "https://blog.utsunomiya-keirin.jp/notification/2026/12/post-26ec.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-10T18:10:05+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "169662-20261210",
+            "title": "高知競輪実況アナウンサーブログ更新♩",
+            "url": "https://www.kochi-keirin.jp/news/169662",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-10T17:49:00+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "176593-20261210",
+            "title": "チャンスを掴め",
+            "url": "https://www.kochi-keirin.jp/column/176593",
+            "categories": [
+                "くっさんの切磋琢磨　～高知競輪アナウンサーブログ～"
+            ],
+            "publishedAt": "2026-12-10T17:45:57+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50531",
+            "title": "【佐世保G3】欠場(不参加)、追加、補充選手一覧　※10日17時34分更新",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50531",
+            "categories": [],
+            "publishedAt": "2026-12-10T17:34:00+09:00"
+        },
+        {
+            "source": "beppu",
+            "sourceName": "別府競輪",
+            "id": "/info/2026/12/11iii81236-b26f.html",
+            "title": "第11回ＧIII「開設７６周年記念別府競輪オランダ王国友好杯」（令和8年12月3日～6日）の優勝者はコチラ！",
+            "url": "https://beppu-keirin.lekumo.biz/info/2026/12/11iii81236-b26f.html",
+            "categories": [],
+            "publishedAt": "2026-12-10T17:28:50+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "13674-20261210",
+            "title": "前橋競輪 関東プロスポーツ杯 (ＦⅡ ナイター ♥) Ａ級初日特選出場選手前検日インタビュー",
+            "url": "https://www.maebashi-keirin.jp/news/news-13674/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-10T17:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50542",
+            "title": "【佐世保G3結果】山崎賢人が1着 3連単は7番⼈気の3,060円/九十九島賞争奪戦初日特別選抜",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50542",
+            "categories": [],
+            "publishedAt": "2026-12-10T16:55:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50543",
+            "title": "【佐世保G3】親子でともに好調の北津留翼/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50543",
+            "categories": [],
+            "publishedAt": "2026-12-10T16:55:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50541",
+            "title": "【前橋競輪・ガールズ】太田りゆ「競輪祭はかっこいいと言ってもらえた！」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50541",
+            "categories": [],
+            "publishedAt": "2026-12-10T16:46:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50539",
+            "title": "小玉拓真がS級2班へ特別昇級！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50539",
+            "categories": [],
+            "publishedAt": "2026-12-10T16:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50540",
+            "title": "【前橋競輪・ナイター】A級特選インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50540",
+            "categories": [],
+            "publishedAt": "2026-12-10T16:20:00+09:00"
+        },
+        {
+            "source": "matsusaka",
+            "sourceName": "松阪競輪",
+            "id": "5943-20261210",
+            "title": "12月15日（火）～17日（木）松阪FI「西日本カップ×ＨＰＣＪＣ杯 霜ふり本舗杯　ウィンチケット杯 中日スポーツ賞」開催のお知らせ",
+            "url": "https://matsusaka-keirin.jp/new-post/12-15fid/",
+            "categories": [
+                "新着情報"
+            ],
+            "publishedAt": "2026-12-10T16:04:31+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100000905",
+            "title": "【競輪】白浜蓮が予選で才迫勇馬を破る金星「落ち着いて走れたし、自信になります」／名古屋",
+            "url": "https://www.nikkansports.com/public_race/news/202612100000905.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-10T15:17:17+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612070000392",
+            "title": "【直筆サイン入り】守屋美穂　常滑G2連覇記念フォト額装を販売【12/31まで】",
+            "url": "https://www.nikkansports.com/public_race/info/news/202612070000392.html",
+            "categories": [
+                "ボート競輪オートライブ速報"
+            ],
+            "publishedAt": "2026-12-10T14:58:02+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50538",
+            "title": "【佐世保G3】本来の動きを取り戻しつつある伊藤颯馬/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50538",
+            "categories": [],
+            "publishedAt": "2026-12-10T14:55:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50537",
+            "title": "【防府競輪・ガールズ】完全Vの児玉碧衣「今開催が刺激になった。できることをやってグランプリを勝ちたい」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50537",
+            "categories": [],
+            "publishedAt": "2026-12-10T14:35:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100000822",
+            "title": "【競輪】林真奈美は反省だけでなく収穫もあり「外に持ち出してからの伸びは思った以上」／小田原",
+            "url": "https://www.nikkansports.com/public_race/news/202612100000822.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-10T14:31:46+09:00"
+        },
+        {
+            "source": "hofu",
+            "sourceName": "防府競輪",
+            "id": "33367-20261210",
+            "title": "コダマ選手のW優勝🏆🎊FⅡ モーニング競輪 山口新聞社杯／第５５回 幸せますカップ☀",
+            "url": "https://www.hofukeirin.jp/blog/20261210/",
+            "categories": [
+                "ホープくん日記"
+            ],
+            "publishedAt": "2026-12-10T13:27:16+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50536",
+            "title": "【厳選ナイター&ミッド】松阪8Rは来期S級復帰の蕗澤鴻太郎がダンゼン(18:55発走)！ ほか/「車券の軸しっかり」の8戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50536",
+            "categories": [],
+            "publishedAt": "2026-12-10T12:52:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50532",
+            "title": "【今日の激アツレース】町田太我、木村皆斗が激突！ 予選11Rには129期の超新星・中村嶺央が登場/松戸ナイター",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50532",
+            "categories": [],
+            "publishedAt": "2026-12-10T12:15:00+09:00"
+        },
+        {
+            "source": "utsunomiya",
+            "sourceName": "宇都宮競輪",
+            "id": "/notification/2026/12/post-1c74.html",
+            "title": "年末年始のファンバス・路線バスについて",
+            "url": "https://blog.utsunomiya-keirin.jp/notification/2026/12/post-1c74.html",
+            "categories": [
+                "ニュース"
+            ],
+            "publishedAt": "2026-12-10T12:13:37+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612070000390",
+            "title": "【直筆サイン入り】宮之原輝紀SG初優勝記念フォト額装を販売【12/31まで】",
+            "url": "https://www.nikkansports.com/public_race/info/news/202612070000390.html",
+            "categories": [
+                "ボート競輪オートライブ速報"
+            ],
+            "publishedAt": "2026-12-10T12:00:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260470-20261210",
+            "title": "【競輪】『KEIRINグランプリ2026』出場、山口拳矢のプロフィール",
+            "url": "https://morecadence.jp/keirin/260470",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "road to GP2026",
+                "山口拳矢"
+            ],
+            "publishedAt": "2026-12-10T10:30:36+09:00"
+        },
+        {
+            "source": "tachikawa",
+            "sourceName": "立川競輪",
+            "id": "/info/2026/12/2027-c0a9.html",
+            "title": "2027年版　各種競輪カレンダー配布について",
+            "url": "https://blog.tachikawakeirin.jp/info/2026/12/2027-c0a9.html",
+            "categories": [
+                "トップ固定表示"
+            ],
+            "publishedAt": "2026-12-10T10:14:14+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50480",
+            "title": "【佐世保G3予想】最短直線でも逃げ切りは難しい!? 九州の捲りか、北日本の差しか  /九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50480",
+            "categories": [],
+            "publishedAt": "2026-12-10T10:00:00+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7127-20261210",
+            "title": "【イベント・キャンペーン｜12/21㊊～23㊌】ＦⅠイベント情報！【創刊60周年九州スポーツ＆NIPPO杯】",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%ef%bd%9c12-21%e3%8a%8a%ef%bd%9e23%e3%8a%8c%e3%80%91%ef%bd%86%e2%85%b0%e3%82%a4%e3%83%99/",
+            "categories": [
+                "イベント情報",
+                "イベント",
+                "クオカード",
+                "プレゼント",
+                "抽選会",
+                "未確定車券",
+                "熊本けいりん",
+                "熊本競輪"
+            ],
+            "publishedAt": "2026-12-10T09:13:37+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50529",
@@ -87,6 +379,28 @@
                 "ミッドナイト競輪"
             ],
             "publishedAt": "2026-12-10T00:01:31+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19703-20261210",
+            "title": "競輪ネットバンクサービス（KNB）からのお知らせ　令和8年12月一括精算日",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19703",
+            "categories": [
+                "投票関係"
+            ],
+            "publishedAt": "2026-12-10T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19704-20261210",
+            "title": "小玉　拓真選手のS級2班特別昇級について",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19704",
+            "categories": [
+                "選手"
+            ],
+            "publishedAt": "2026-12-10T00:00:00+09:00"
         }
     ]
 }
