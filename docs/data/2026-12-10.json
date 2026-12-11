@@ -2,6 +2,161 @@
     "date": "2026-12-10",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50553",
+            "title": "【佐世保G3】初日特選上位3選手レース後コメント/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50553",
+            "categories": [],
+            "publishedAt": "2026-12-10T23:35:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001968",
+            "title": "【競輪】川村親子が同日同開催で勝利、息子の峻輝は「父はすごい。いい記念日になる」／松戸",
+            "url": "https://www.nikkansports.com/public_race/news/202612100001968.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-10T23:25:28+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001947",
+            "title": "【競輪】奥井迪が大けが乗り越え決勝進出「これくらいでへこたれるわけにはいかない」高知ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612100001947.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-10T23:09:41+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001950",
+            "title": "【競輪】竹野百香が連勝ゴール「いろいろな競走パターンを試したくて先行勝負した」／高知ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612100001950.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-10T23:04:25+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001941",
+            "title": "【競輪】前田真希、本格デビュー２度目の決勝進出「気持ちを強く持って頑張りたい」／豊橋ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612100001941.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-10T22:54:03+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001938",
+            "title": "【競輪】地元の西脇美唯奈が決勝進出「最近は決勝が良くないので頑張りたい」／豊橋ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612100001938.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-10T22:53:12+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001921",
+            "title": "【競輪】予選敗退の三木健正が逃げ切り１勝、今回から替えた自転車に手応え／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612100001921.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-10T22:37:37+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50552",
+            "title": "【佐世保G3】復調急な根田空史が白星発進/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50552",
+            "categories": [],
+            "publishedAt": "2026-12-10T21:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001735",
+            "title": "【競輪】佐川拓也が急病のため当日欠場／高知ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612100001735.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-10T20:20:31+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50551",
+            "title": "【松戸競輪・ナイター】野中龍之介 地元記念へ向けても勢い付ける",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50551",
+            "categories": [],
+            "publishedAt": "2026-12-10T20:17:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50550",
+            "title": "【佐世保G3】追い込みの経験値を上げている藤井栄二/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50550",
+            "categories": [],
+            "publishedAt": "2026-12-10T20:12:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50549",
+            "title": "【松戸競輪・ナイター】佐々木堅次 2着で勝ち上がりも「三神君に申し訳ない」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50549",
+            "categories": [],
+            "publishedAt": "2026-12-10T20:07:00+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "9034-20261210",
+            "title": "CSキーワードクイズ応募ページ",
+            "url": "https://www.kochi-keirin.jp/news/9034",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-10T20:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001631",
+            "title": "【競輪】地元勢の先陣を切った瀬戸栄作が白星発進「今回は十分に練習ができている」／佐世保G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612100001631.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-10T19:31:28+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612100001625",
+            "title": "【競輪】根田空史が初戦を完勝「いい時期の体に近づいている」／佐世保G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612100001625.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-10T19:29:44+09:00"
+        },
+        {
             "source": "kochi",
             "sourceName": "高知競輪",
             "id": "528-20261210",
@@ -109,6 +264,17 @@
             "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50541",
             "categories": [],
             "publishedAt": "2026-12-10T16:46:00+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14117-20261210",
+            "title": "群馬マンモスキッズスクールを開催しました！",
+            "url": "https://www.maebashi-keirin.jp/news/news-14117/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-10T16:39:00+09:00"
         },
         {
             "source": "netkeirin",
@@ -383,6 +549,17 @@
         {
             "source": "keirin.jp",
             "sourceName": "KEIRIN.JP",
+            "id": "19669-20261210",
+            "title": "『佐世保競輪開設76周年記念（GIII）レポート』　初日編",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/85sasebo/2026/report_1.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-10T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
             "id": "19703-20261210",
             "title": "競輪ネットバンクサービス（KNB）からのお知らせ　令和8年12月一括精算日",
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19703",
@@ -397,6 +574,17 @@
             "id": "19704-20261210",
             "title": "小玉　拓真選手のS級2班特別昇級について",
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19704",
+            "categories": [
+                "選手"
+            ],
+            "publishedAt": "2026-12-10T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19706-20261210",
+            "title": "八谷　誠賢選手　通算500勝達成の表彰がおこなわれました！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19706",
             "categories": [
                 "選手"
             ],
