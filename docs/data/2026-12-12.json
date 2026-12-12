@@ -2,6 +2,249 @@
     "date": "2026-12-12",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50609",
+            "title": "【佐世保G3】丸山留依がG3初の1着/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50609",
+            "categories": [],
+            "publishedAt": "2026-12-12T19:48:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20651-20261212",
+            "title": "【12/12】地元・吉岡詩織選手が小田原競輪FⅡモーニングで優勝！！通算200勝達成！",
+            "url": "https://hiroshima-keirin.com/2026/12/12/%e3%80%9012-12%e3%80%91%e5%9c%b0%e5%85%83%e3%83%bb%e5%90%89%e5%b2%a1%e8%a9%a9%e7%b9%94%e9%81%b8%e6%89%8b%e3%81%8c%e5%b0%8f%e7%94%b0%e5%8e%9f%e7%ab%b6%e8%bc%aaf%e2%85%b1%e3%83%a2%e3%83%bc%e3%83%8b/",
+            "categories": [
+                "レース"
+            ],
+            "publishedAt": "2026-12-12T19:28:13+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120001561",
+            "title": "【競輪】Ｓ班の嘉永泰斗が今年初Ｖを狙う「地元と別々でやる以上は力勝負」／佐世保G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612120001561.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-12T19:20:33+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50589",
+            "title": "佐世保競輪G3（準決勝）レポート【決勝進出の9選手コメント】",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50589",
+            "categories": [],
+            "publishedAt": "2026-12-12T19:15:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120001571",
+            "title": "【競輪】レインボーＣチャレンジファイナルは先輩格の岡山コンビが意地を見せるか／佐世保G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612120001571.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-12T19:12:51+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50608",
+            "title": "【佐世保G3】九州6車は別線勝負！“総大将”荒井崇博は「賢人の番手で」/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50608",
+            "categories": [],
+            "publishedAt": "2026-12-12T18:46:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50605",
+            "title": "【佐世保G3】レインボーカップ・A級ファイナルインタビュー/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50605",
+            "categories": [],
+            "publishedAt": "2026-12-12T18:32:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50604",
+            "title": "【佐世保G3】決勝インタビュー/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50604",
+            "categories": [],
+            "publishedAt": "2026-12-12T18:16:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50531",
+            "title": "【佐世保G3】欠場(不参加)、追加、補充選手一覧　※12日17時42分更新",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50531",
+            "categories": [],
+            "publishedAt": "2026-12-12T17:42:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20984-20261212",
+            "title": "『THE BANK BATTLE 2026』開催のお知らせ",
+            "url": "https://hiroshima-keirin.com/2026/12/12/%e3%80%8ethe-bank-battle-2026%e3%80%8f%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-12T17:11:43+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50599",
+            "title": "【佐世保G3予想】決勝メンバー9名確定！九州は6名が勝ち上がり /九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50599",
+            "categories": [],
+            "publishedAt": "2026-12-12T16:48:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50598",
+            "title": "【佐世保G3結果】地元・荒井崇博が連勝！九州ラインが上位独占、3連単は570円/九十九島賞争奪戦・準決勝(12R)",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50598",
+            "categories": [],
+            "publishedAt": "2026-12-12T16:44:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120001069",
+            "title": "【競輪】不運続く簗田一輝だが特選で和田圭が目標に指名　思いに応える走りに注目／奈良",
+            "url": "https://www.nikkansports.com/public_race/news/202612120001069.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-12T16:39:53+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50597",
+            "title": "【立川競輪・モーニング】A級チャレンジ予選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50597",
+            "categories": [],
+            "publishedAt": "2026-12-12T16:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120000986",
+            "title": "【競輪】２着回数は現役最多、60歳の小川巧が好配の使者に「調子は悪くない」／立川",
+            "url": "https://www.nikkansports.com/public_race/news/202612120000986.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-12T15:47:36+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "49989-20261212",
+            "title": "手のひらモミジアート掲示中🍁",
+            "url": "https://nagoyakeirin.com/49989/?utm_source=rss&utm_medium=rss&utm_campaign=49989",
+            "categories": [
+                "イベント",
+                "最新情報"
+            ],
+            "publishedAt": "2026-12-12T13:57:23+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50596",
+            "title": "【佐世保G3】小榑佑弥が待望のS級初勝利「やりすぎました」/九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50596",
+            "categories": [],
+            "publishedAt": "2026-12-12T13:36:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50595",
+            "title": "佐世保競輪場で44万4510円車券が飛び出す/九十九島賞争奪戦3日目",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50595",
+            "categories": [],
+            "publishedAt": "2026-12-12T13:20:00+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14127-20261212",
+            "title": "平山信一の「今日のひとりごと。」vol.160",
+            "url": "https://www.maebashi-keirin.jp/caster/hirayama_blog/14127/",
+            "categories": [
+                "ブログ",
+                "平山信一"
+            ],
+            "publishedAt": "2026-12-12T13:13:43+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50593",
+            "title": "【厳選ナイター&ミッド】前橋6Rは太田りゆが主役(18:05発走)！ ミッド初日はルーキー久保田智之ら強力本命ズラリ/「車券の軸しっかり」の8戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50593",
+            "categories": [],
+            "publishedAt": "2026-12-12T12:15:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260472-20261212",
+            "title": "【競輪】『KEIRINグランプリ2026』出場、松浦悠士のプロフィール",
+            "url": "https://morecadence.jp/keirin/260472",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "road to GP2026",
+                "松浦悠士"
+            ],
+            "publishedAt": "2026-12-12T10:51:25+09:00"
+        },
+        {
+            "source": "kochi",
+            "sourceName": "高知競輪",
+            "id": "151753-20261212",
+            "title": "KEIRINグランプリ2026シリーズ場外発売について",
+            "url": "https://www.kochi-keirin.jp/news/151753",
+            "categories": [
+                "高知けいりんからのお知らせ"
+            ],
+            "publishedAt": "2026-12-12T10:00:10+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50586",
+            "title": "【佐世保G3予想】S班として駆け抜けてきた阿部拓真に注目の11R！ 賞金ランキング九州トップの荒井崇博は決勝進出なるか!? ミープロ山田リリアの準決勝展望 / 競輪予想・ウマい車券",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50586",
+            "categories": [],
+            "publishedAt": "2026-12-12T10:00:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "10776-20261212",
+            "title": "静岡競輪Ｆ２ミッドナイト　１日目（１２月１２日）の予想新聞公開中！",
+            "url": "https://www.shizuoka38.jp/information/10776",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-12T09:00:25+09:00"
+        },
+        {
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "807452-20261212",
@@ -54,6 +297,39 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e4%bd%90%e4%b8%96%e4%bf%9d%ef%bd%87%e2%85%b2%ef%bc%93%e6%97%a5%e7%9b%ae11%ef%bd%92%e3%80%91%e4%bd%90%e8%97%a4%e5%b9%b8%e3%80%80%e6%b1%ba%e5%8b%9d%e7%8b%99%e3%81%86/",
             "categories": [],
             "publishedAt": "2026-12-12T00:00:14+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19669-20261212",
+            "title": "『佐世保競輪開設76周年記念（GIII）レポート』　3日目編",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/85sasebo/2026/report_3.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-12T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19711-20261212",
+            "title": "楽天銀行からのシステムメンテナンスのお知らせについて",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19711",
+            "categories": [
+                "投票関係"
+            ],
+            "publishedAt": "2026-12-12T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19712-20261212",
+            "title": "【プロスポーツ号外版】川崎競輪「桜花賞 海老澤清杯」GIIIの主力・注目選手",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19712",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-12T00:00:00+09:00"
         }
     ]
 }
