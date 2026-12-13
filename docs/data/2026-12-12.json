@@ -2,10 +2,83 @@
     "date": "2026-12-12",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120001914",
+            "title": "【競輪】舟山佑京が一気まくりで快勝「自分のタイミングとやり方は大切に」／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612120001914.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-12T22:09:53+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120001921",
+            "title": "【競輪】久保田智之が強地足を発揮して予選６連勝「レース内容は良かった」／静岡ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612120001921.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-12T22:09:26+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120001908",
+            "title": "【競輪】鶴健志は３着発進も「力を出し切る」課題クリア　弟には負けられぬ／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612120001908.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-12T22:02:15+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "13697-20261212",
+            "title": "前橋競輪 関東プロスポーツ杯　(ＦⅡナイター♥)　L級ガールズ決勝戦予想展望・A級決勝戦予想展望＆A級決勝戦出場選手インタビュー",
+            "url": "https://www.maebashi-keirin.jp/news/news-13697/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-12T22:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612120001895",
+            "title": "【競輪】秋山太洋が２場所ぶり白星発進　別線の動きなく「展開が向きました」／静岡ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612120001895.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-12T21:46:07+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50611",
+            "title": "【前橋競輪・ナイター】チャレンジ決勝進出の大本隆也「優勝目指して頑張りたい」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50611",
+            "categories": [],
+            "publishedAt": "2026-12-12T21:46:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50610",
+            "title": "【佐世保G3】九州から6人が決勝進出！ 準決でライン先頭を担った3人の心境に迫る /九十九島賞争奪戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50610",
+            "categories": [],
+            "publishedAt": "2026-12-12T20:33:00+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50609",
-            "title": "【佐世保G3】丸山留依がG3初の1着/九十九島賞争奪戦",
+            "title": "【佐世保G3】丸山留依が記念で初の1着/九十九島賞争奪戦",
             "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50609",
             "categories": [],
             "publishedAt": "2026-12-12T19:48:00+09:00"
