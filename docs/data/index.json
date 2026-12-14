@@ -880,17 +880,12 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-14T03:28:16+09:00",
+    "checkedAt": "2026-12-14T17:16:59+09:00",
     "failures": [
         {
             "source": "chiba",
             "sourceName": "PIST6（千葉）",
             "message": "GET https://chiba.pist6.com/feed failed: Idle timeout reached for \"https://chiba.pist6.com/feed\"."
-        },
-        {
-            "source": "hofu",
-            "sourceName": "防府競輪",
-            "message": "GET https://www.hofukeirin.jp/blog/feed/ failed: Idle timeout reached for \"https://www.hofukeirin.jp/blog/feed/\"."
         }
     ]
 }
