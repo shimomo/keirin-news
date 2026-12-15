@@ -2,6 +2,163 @@
     "date": "2026-12-14",
     "articles": [
         {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "11927-20261214",
+            "title": "１２月１２日（土）～１２月１４日（月）静岡競輪ＦⅡオッズPARKでチケチャレ杯 視聴者プレゼントのお知らせ♪",
+            "url": "https://www.shizuoka38.jp/information/11927",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-14T23:40:24+09:00"
+        },
+        {
+            "source": "iwakidaira",
+            "sourceName": "いわき平競輪",
+            "id": "9566-20261214",
+            "title": "東北経済産業局「とーかく」で、いわき平競輪場が紹介されました",
+            "url": "https://tairakeirin.com/%e6%9d%b1%e5%8c%97%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%b1%80%e3%80%8c%e3%81%a8%e3%83%bc%e3%81%8b%e3%81%8f%e3%80%8d%e3%81%a7%e3%80%81%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%e7%ab%b6%e8%bc%aa%e5%a0%b4/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-14T22:50:26+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64496-20261214",
+            "title": "【お詫び】本日（12月14日）のYouTubeライブ配信映像の視聴不具合について",
+            "url": "https://www.tamano-keirin.jp/2026/12/14/%e3%80%90%e3%81%8a%e8%a9%ab%e3%81%b3%e3%80%91%e6%9c%ac%e6%97%a5%ef%bc%8812%e6%9c%8814%e6%97%a5%ef%bc%89%e3%81%aeyoutube%e3%83%a9%e3%82%a4%e3%83%96%e9%85%8d%e4%bf%a1%e6%98%a0%e5%83%8f%e3%81%ae%e8%a6%96/",
+            "categories": [
+                "NEWS"
+            ],
+            "publishedAt": "2026-12-14T22:48:24+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50652",
+            "title": "【松戸競輪・ナイター】A級準決勝11Rインタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50652",
+            "categories": [],
+            "publishedAt": "2026-12-14T22:44:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612140001939",
+            "title": "【競輪】西島叶子は一夜で悪夢払拭、がむしゃら先行で勝った／松戸",
+            "url": "https://www.nikkansports.com/public_race/news/202612140001939.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-14T20:41:13+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612140001924",
+            "title": "【競輪】鈴木幸紀が連勝で決勝進出　準決はバック最後尾から直線で突き抜けた／奈良",
+            "url": "https://www.nikkansports.com/public_race/news/202612140001924.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-14T20:40:46+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50651",
+            "title": "【松戸競輪・ナイター】4Rは中止 抽選で予選突破の勝沼遼「ホッとした」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50651",
+            "categories": [],
+            "publishedAt": "2026-12-14T20:20:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50650",
+            "title": "【松戸競輪・ナイター】浜田翔平 番手を奪取し白星発進",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50650",
+            "categories": [],
+            "publishedAt": "2026-12-14T20:13:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21058-20261214",
+            "title": "【12/14】地元優勝達成！『大川龍二選手』",
+            "url": "https://hiroshima-keirin.com/2026/12/14/%e3%80%9012-14%e3%80%91%e5%9c%b0%e5%85%83%e5%84%aa%e5%8b%9d%e9%81%94%e6%88%90%ef%bc%81%e3%80%8e%e5%a4%a7%e5%b7%9d%e9%be%8d%e4%ba%8c%e9%81%b8%e6%89%8b%e3%80%8f/",
+            "categories": [
+                "レース"
+            ],
+            "publishedAt": "2026-12-14T18:32:24+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50647",
+            "title": "【玉野競輪・ミッドナイト】チャレンジ決勝8Rインタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50647",
+            "categories": [],
+            "publishedAt": "2026-12-14T18:13:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612140001491",
+            "title": "【競輪】久保光司は発奮材料多し　弟子はＡ級２班特昇、まな娘はまもなく１歳／小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612140001491.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-14T18:06:31+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612140001418",
+            "title": "【競輪】代謝危機のラモスレオは１戦に集中「考え過ぎないようにして頑張る」／小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612140001418.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-14T17:52:10+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612140001445",
+            "title": "【競輪】4Rは嶋貫高大が発走前に出走不可能となりレース中止／松戸",
+            "url": "https://www.nikkansports.com/public_race/news/202612140001445.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-14T17:43:00+09:00"
+        },
+        {
+            "source": "matsudo",
+            "sourceName": "松戸競輪",
+            "id": "26272-20261214",
+            "title": "１２月１４日の松戸競輪第４レースは中止となりました",
+            "url": "https://www.matsudokeirin.jp/news-cat/%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%91%ef%bc%94%e6%97%a5%e3%81%ae%e6%9d%be%e6%88%b8%e7%ab%b6%e8%bc%aa%e7%ac%ac%ef%bc%94%e3%83%ac%e3%83%bc%e3%82%b9%e3%81%af%e4%b8%ad%e6%ad%a2%e3%81%a8%e3%81%aa%e3%82%8a",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-14T17:33:06+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612140001364",
+            "title": "【競輪】引き続き好調な山中秀将が不利をはねのけ白星発進「1着までいくとは」／小田原",
+            "url": "https://www.nikkansports.com/public_race/news/202612140001364.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-14T17:10:15+09:00"
+        },
+        {
             "source": "nikkansports",
             "sourceName": "日刊スポーツ",
             "id": "202612140001272",
