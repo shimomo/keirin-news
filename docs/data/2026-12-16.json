@@ -2,6 +2,68 @@
     "date": "2026-12-16",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001875",
+            "title": "【競輪】田沼龍弥は決勝で九州５車に対抗「何とかして崩して優勝狙います」／小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612160001875.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-16T23:58:13+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001872",
+            "title": "【競輪】志村正洋が機敏な動きで今期２勝目「長い直線に助けられました」／四日市ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612160001872.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-16T23:56:24+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50685",
+            "title": "【久留米競輪・ナイター】地元ファイナルを目指す坂本亮馬「直近の点数通りの脚力は戻っている」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50685",
+            "categories": [],
+            "publishedAt": "2026-12-16T23:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50684",
+            "title": "【久留米競輪・ナイター】3場所連続完全Vを達成しA級2班への特班を果たした小笠原匠海",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50684",
+            "categories": [],
+            "publishedAt": "2026-12-16T22:53:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001842",
+            "title": "【競輪】長谷川辰徳が半年ぶり勝利「首の皮が一枚つながったと思ってます」／小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612160001842.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-16T22:39:37+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001826",
+            "title": "【競輪】山田庸平が特選制し手応え　前回落車も前検日まで練習し「戻ったかな」／久留米",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001826.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T22:38:22+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50683",
@@ -19,7 +81,7 @@
             "categories": [
                 "競輪"
             ],
-            "publishedAt": "2026-12-16T20:24:54+09:00"
+            "publishedAt": "2026-12-16T20:26:00+09:00"
         },
         {
             "source": "nikkansports",
@@ -59,7 +121,7 @@
             "categories": [
                 "競輪"
             ],
-            "publishedAt": "2026-12-16T19:28:17+09:00"
+            "publishedAt": "2026-12-16T19:29:00+09:00"
         },
         {
             "source": "morecadence",

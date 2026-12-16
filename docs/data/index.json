@@ -1,5 +1,6 @@
 {
     "dates": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
@@ -882,13 +883,8 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-16T21:53:02+09:00",
+    "checkedAt": "2026-12-17T06:55:35+09:00",
     "failures": [
-        {
-            "source": "takamatsu",
-            "sourceName": "高松競輪",
-            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
-        },
         {
             "source": "chiba",
             "sourceName": "PIST6（千葉）",
