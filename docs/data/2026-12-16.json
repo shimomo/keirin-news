@@ -2,6 +2,255 @@
     "date": "2026-12-16",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50683",
+            "title": "テーマは「人間全開。」競輪新CMにスキマスイッチの書き下ろし新曲起用！『選手が近いから』篇、12月31日放映開始",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50683",
+            "categories": [],
+            "publishedAt": "2026-12-16T20:30:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001678",
+            "title": "【競輪】サトミナ「日の丸。背負ってます」太田りゆはシックな黒で／ガールズGP前夜祭",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001678.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T20:24:54+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001609",
+            "title": "【競輪】新ブランドCM発表　「人間全開。」をテーマに展開　スキマスイッチが楽曲提供",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001609.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T20:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50676",
+            "title": "【KEIRINグランプリ2026】出場9選手の個別インタビュー動画公開中！古性優作、犬伏湧也、深谷知広ら",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50676",
+            "categories": [],
+            "publishedAt": "2026-12-16T19:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50677",
+            "title": "【ガールズグランプリ2026】出場7選手の個別インタビュー動画公開中！ 佐藤水菜、太田りゆ、児玉碧衣ら",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50677",
+            "categories": [],
+            "publishedAt": "2026-12-16T19:30:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001574",
+            "title": "【競輪】古性優作、史上初の賞金４億円挑戦に意欲「でも、税金は心配です」／GP前夜祭",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001574.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T19:28:17+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261715-20261216",
+            "title": "『ガールズグランプリ2026』共同記者会見・選手コメント",
+            "url": "https://morecadence.jp/keirin/261715",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "佐藤水菜",
+                "児玉碧衣",
+                "吉川美穂",
+                "太田りゆ",
+                "尾崎睦",
+                "山原さくら",
+                "梅川風子"
+            ],
+            "publishedAt": "2026-12-16T18:38:14+09:00"
+        },
+        {
+            "source": "beppu",
+            "sourceName": "別府競輪",
+            "id": "/info/2026/12/post-7824.html",
+            "title": "競輪温泉　年末年始営業時間のおしらせ",
+            "url": "https://beppu-keirin.lekumo.biz/info/2026/12/post-7824.html",
+            "categories": [],
+            "publishedAt": "2026-12-16T18:27:02+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001202",
+            "title": "【競輪】ガールズグランプリの車番が決定　連覇を狙う佐藤水菜は１番車／GP共同会見",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001202.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T17:41:22+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001258",
+            "title": "【競輪】佐藤水菜がガールズGP連覇に意欲「自分に負けないよう一生懸命」／GP共同会見",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001258.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T17:41:03+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001273",
+            "title": "【競輪】グランプリの車番が決定　１番車は古性優作で注目の並びは…／GP共同会見",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001273.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T17:30:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612160001159",
+            "title": "【競輪】鈴木庸之が新たな選択「他地区の選手にも」特選は宮城の菅野航基の番手／西武園",
+            "url": "https://www.nikkansports.com/public_race/news/202612160001159.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-16T17:26:46+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261709-20261216",
+            "title": "『KEIRINグランプリ2026』共同記者会見・選手コメント＆並び予想",
+            "url": "https://morecadence.jp/keirin/261709",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "road to GP2026",
+                "古性優作",
+                "吉田拓矢",
+                "山口拳矢",
+                "松浦悠士",
+                "深谷知広",
+                "犬伏湧也",
+                "眞杉匠",
+                "石原颯",
+                "脇本雄太"
+            ],
+            "publishedAt": "2026-12-16T17:07:14+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50682",
+            "title": "【西武園競輪・ナイター】初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50682",
+            "categories": [],
+            "publishedAt": "2026-12-16T16:55:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50534",
+            "title": "【KEIRINグランプリ2026】車番決定！ 古性優作は1番車から史上初の年間獲得賞金4億円へ「記録は抜くためにある」/共同記者会見",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50534",
+            "categories": [],
+            "publishedAt": "2026-12-16T15:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50591",
+            "title": "【ガールズグランプリ2026】車番決定！ 佐藤水菜は1番車から連覇へ「自分に負けないよう」/共同記者会見",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50591",
+            "categories": [],
+            "publishedAt": "2026-12-16T15:30:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261705-20261216",
+            "title": "『KEIRINグランプリ2026』想定番組・車番発表",
+            "url": "https://morecadence.jp/keirin/261705",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "road to GP2026",
+                "古性優作",
+                "吉田拓矢",
+                "山口拳矢",
+                "松浦悠士",
+                "深谷知広",
+                "犬伏湧也",
+                "眞杉匠",
+                "石原颯",
+                "脇本雄太"
+            ],
+            "publishedAt": "2026-12-16T15:29:22+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261712-20261216",
+            "title": "『ガールズグランプリ2026』想定番組（車番）発表",
+            "url": "https://morecadence.jp/keirin/261712",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "佐藤水菜",
+                "児玉碧衣",
+                "吉川美穂",
+                "太田りゆ",
+                "尾崎睦",
+                "山原さくら",
+                "梅川風子"
+            ],
+            "publishedAt": "2026-12-16T14:40:05+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50670",
+            "title": "【厳選ナイター&ミッド】久留米4RにS級特昇挑戦のルーキー小笠原匠海が登場(16:58発走)！/「車券の軸しっかり」の5戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50670",
+            "categories": [],
+            "publishedAt": "2026-12-16T12:15:00+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7216-20261216",
+            "title": "【イベント開催】キッズスペースの臨時開館について ",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e9%96%8b%e5%82%ac%e3%80%91%e3%82%ad%e3%83%83%e3%82%ba%e3%82%b9%e3%83%9a%e3%83%bc%e3%82%b9%e3%81%ae%e8%87%a8%e6%99%82%e9%96%8b%e9%a4%a8%e3%81%ab%e3%81%a4/",
+            "categories": [
+                "お知らせ",
+                "サービスセンター",
+                "休館",
+                "場外発売",
+                "熊本けいりん",
+                "熊本競輪"
+            ],
+            "publishedAt": "2026-12-16T11:00:41+09:00"
+        },
+        {
             "source": "yokkaichi",
             "sourceName": "四日市競輪",
             "id": "40212-20261216",
@@ -156,6 +405,17 @@
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19726",
             "categories": [
                 "月刊競輪"
+            ],
+            "publishedAt": "2026-12-16T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19727-20261216",
+            "title": "「KEIRINグランプリ2026」・「ガールズグランプリ2026」想定番組決定！",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/graderace/grandprix/2026/winner_data/soutei.html",
+            "categories": [
+                "レース情報"
             ],
             "publishedAt": "2026-12-16T00:00:00+09:00"
         }
