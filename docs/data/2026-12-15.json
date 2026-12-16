@@ -2,6 +2,188 @@
     "date": "2026-12-15",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150002147",
+            "title": "【競輪】自己採点は「30点」、鴨下佳朋は予選でまくり１着にも笑顔なし／四日市ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612150002147.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-15T23:31:08+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150002141",
+            "title": "【競輪】十文字悠真はヒヤリ６番手もまくり快勝「判断に迷ったのが失敗」／四日市ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612150002141.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-15T23:14:43+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150002041",
+            "title": "【競輪】地元の森下龍之介が余裕の逃げ切りで白星発進「完全優勝を狙います」／小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612150002041.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-15T21:45:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150002037",
+            "title": "【競輪】照屋将貴が直線強襲で開幕星も、為田学との沖縄連係決まらず喜び半減／小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612150002037.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-15T21:41:53+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150001968",
+            "title": "【競輪】勝沼遼は10度目の挑戦へ気合　年内中に初Ｖ決めるぞ／松戸",
+            "url": "https://www.nikkansports.com/public_race/news/202612150001968.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-15T20:40:39+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50663",
+            "title": "【松戸競輪・ナイター】小林稜武 元地元で逃げ切り「変な緊張感がある」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50663",
+            "categories": [],
+            "publishedAt": "2026-12-15T20:29:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50662",
+            "title": "【松戸競輪・ガールズ】高木萌那 落ち着いた捲りで完勝も「突っ張り切らないと」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50662",
+            "categories": [],
+            "publishedAt": "2026-12-15T20:23:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50648",
+            "title": "【KEIRINグランプリ2026】1位と2位はわずか20票差の大接戦！ 競輪ファンが選んだ優勝候補は？ アンケート結果発表",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50648",
+            "categories": [],
+            "publishedAt": "2026-12-15T18:01:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50649",
+            "title": "【ガールズグランプリ2026】投票率75％超えの圧倒的支持！ 競輪ファンが選んだ今年の女王は？ /アンケート結果発表",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50649",
+            "categories": [],
+            "publishedAt": "2026-12-15T18:01:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50657",
+            "title": "松浦悠士・矢作芳人が地方競馬でガチンコ馬券対決！ サイン色紙のプレゼントも/netkeibaコラボ企画",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50657",
+            "categories": [],
+            "publishedAt": "2026-12-15T18:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150001316",
+            "title": "【競輪】川崎で19日からナイターG3「桜花賞・海老澤清杯」郡司浩平らハイレベルの戦い／来社PR",
+            "url": "https://www.nikkansports.com/public_race/news/202612150001316.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-15T16:22:40+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150001304",
+            "title": "【競輪】「１着が欲しい」日高裕太はウィナーズカップ出場権確保へ気合十分／久留米",
+            "url": "https://www.nikkansports.com/public_race/news/202612150001304.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-15T16:01:49+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50661",
+            "title": "【久留米競輪・ナイター】まさかの“連係志願”に驚く山崎芳仁「さすがに任されるとは」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50661",
+            "categories": [],
+            "publishedAt": "2026-12-15T16:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50660",
+            "title": "【久留米競輪・ナイター】初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50660",
+            "categories": [],
+            "publishedAt": "2026-12-15T15:50:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612150001175",
+            "title": "【競輪】曽我圭佑が打鐘先行２着で準決突破「自分の距離だと思ったので仕掛けた」／小田原",
+            "url": "https://www.nikkansports.com/public_race/news/202612150001175.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-15T15:27:58+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50646",
+            "title": "【ヤンググランプリ2026・想定番組】1番車は地元・山崎歩夢 市田龍生都は2番車",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50646",
+            "categories": [],
+            "publishedAt": "2026-12-15T15:12:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261693-20261215",
+            "title": "『ヤンググランプリ2026』想定番組・車番発表",
+            "url": "https://morecadence.jp/keirin/261693",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ヤンググランプリ2026",
+                "中石湊",
+                "小堀敢太",
+                "山崎歩夢",
+                "岩井芯",
+                "市田龍生都",
+                "栗山和樹",
+                "森田一郎",
+                "谷内健太",
+                "阿部英斗"
+            ],
+            "publishedAt": "2026-12-15T15:05:58+09:00"
+        },
+        {
             "source": "tachikawa",
             "sourceName": "立川競輪",
             "id": "/info/2026/12/8-fiia-9701.html",
@@ -83,6 +265,50 @@
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19718",
             "categories": [
                 "制度"
+            ],
+            "publishedAt": "2026-12-15T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19720-20261215",
+            "title": "「KEIRINグランプリ2026シリーズ」ヤンググランプリ想定番組決定!!",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/graderace/grandprix/2026/winner_data/soutei.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-15T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19721-20261215",
+            "title": "小笠原　匠海選手が12/16～18久留米競輪で特別昇級に挑戦！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19721",
+            "categories": [
+                "選手"
+            ],
+            "publishedAt": "2026-12-15T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19722-20261215",
+            "title": "鈴木　那樹選手が12/17～12/19西武園競輪で特別昇班に挑戦！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19722",
+            "categories": [
+                "選手"
+            ],
+            "publishedAt": "2026-12-15T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19724-20261215",
+            "title": "「Dokanto！4two」に的中者が出ました！！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19724",
+            "categories": [
+                "投票関係"
             ],
             "publishedAt": "2026-12-15T00:00:00+09:00"
         }
