@@ -2,6 +2,106 @@
     "date": "2026-12-17",
     "articles": [
         {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64562-20261217",
+            "title": "令和8年度　第7回後節　玉野市営玉野競輪(FIナイター)「競輪データならBetimo杯」",
+            "url": "https://www.tamano-keirin.jp/holding/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e3%80%80%e7%ac%ac7%e5%9b%9e%e5%be%8c%e7%af%80%e3%80%80%e7%8e%89%e9%87%8e%e5%b8%82%e5%96%b6%e7%8e%89%e9%87%8e%e7%ab%b6%e8%bc%aafi%e3%83%8a%e3%82%a4%e3%82%bf/",
+            "categories": [
+                "開催情報"
+            ],
+            "publishedAt": "2026-12-17T11:41:12+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8612-20261217",
+            "title": "ガールズグランプリ2026への道 共同記者会見",
+            "url": "https://keirin-web.com/movie/8612/",
+            "categories": [
+                "動画"
+            ],
+            "publishedAt": "2026-12-17T11:08:56+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8598-20261217",
+            "title": "ガールズグランプリ2026　共同記者会見コメント",
+            "url": "https://keirin-web.com/interview/8598/",
+            "categories": [
+                "インタビュー"
+            ],
+            "publishedAt": "2026-12-17T11:05:47+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8609-20261217",
+            "title": "KEIRINグランプリ2026への道 共同記者会見",
+            "url": "https://keirin-web.com/movie/8609/",
+            "categories": [
+                "動画"
+            ],
+            "publishedAt": "2026-12-17T11:03:00+09:00"
+        },
+        {
+            "source": "utsunomiya",
+            "sourceName": "宇都宮競輪",
+            "id": "/notification/2026/12/post-d856.html",
+            "title": "１２月２２日（火）～２４日（木）　２０２７年競輪カレンダー（全国版）プレゼントのご案内",
+            "url": "https://blog.utsunomiya-keirin.jp/notification/2026/12/post-d856.html",
+            "categories": [
+                "イベント・サービス"
+            ],
+            "publishedAt": "2026-12-17T10:54:30+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260651-20261217",
+            "title": "【競輪】『ガールズグランプリ2026』出場、梅川風子のプロフィール",
+            "url": "https://morecadence.jp/keirin/260651",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "梅川風子"
+            ],
+            "publishedAt": "2026-12-17T10:26:30+09:00"
+        },
+        {
+            "source": "kishiwada",
+            "sourceName": "岸和田競輪",
+            "id": "3711-20261217",
+            "title": "KEIRINグランプリ2026についてのお知らせ",
+            "url": "https://chalionkun.com/news/keirin%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97%e3%83%aa2026%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-17T10:00:00+09:00"
+        },
+        {
+            "source": "kishiwada",
+            "sourceName": "岸和田競輪",
+            "id": "3728-20261217",
+            "title": "Zeetleアプリによる来場ポイントサービス開始のご案内",
+            "url": "https://chalionkun.com/news/zeetle%e3%82%a2%e3%83%97%e3%83%aa%e3%81%ab%e3%82%88%e3%82%8b%e6%9d%a5%e5%a0%b4%e3%83%9d%e3%82%a4%e3%83%b3%e3%83%88%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e9%96%8b%e5%a7%8b%e3%81%ae%e3%81%94%e6%a1%88/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-17T09:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50686",
+            "title": "【競輪予想】松阪競輪で菊池岳仁が完全優勝狙う 本日のイチオシは本命党におススメの久留米12R",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50686",
+            "categories": [],
+            "publishedAt": "2026-12-17T09:00:00+09:00"
+        },
+        {
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "808549-20261217",
@@ -29,6 +129,28 @@
                 "ミッドナイト競輪"
             ],
             "publishedAt": "2026-12-17T00:00:03+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19729-20261217",
+            "title": "三菱UFJ銀行からのシステムメンテナンスのお知らせについて",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19729",
+            "categories": [
+                "投票関係"
+            ],
+            "publishedAt": "2026-12-17T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19730-20261217",
+            "title": "KEIRINグランプリ2026・ガールズグランプリ2026共同記者会見について",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19730",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-17T00:00:00+09:00"
         }
     ]
 }

@@ -883,12 +883,17 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-17T06:55:35+09:00",
+    "checkedAt": "2026-12-17T11:49:15+09:00",
     "failures": [
+        {
+            "source": "keirin-fc",
+            "sourceName": "競輪選手会オフィシャルファンクラブ",
+            "message": "GET https://keirincyclist-fc.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-15T02%3A49%3A14%2B00%3A00 failed: Idle timeout reached for \"https://keirincyclist-fc.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-15T02%3A49%3A14%2B00%3A00\"."
+        },
         {
             "source": "chiba",
             "sourceName": "PIST6（千葉）",
-            "message": "GET https://chiba.pist6.com/feed failed: Idle timeout reached for \"https://chiba.pist6.com/feed\"."
+            "message": "GET https://chiba.pist6.com/feed failed: Failed to connect to chiba.pist6.com port 443 after 2360 ms: Could not connect to server for \"https://chiba.pist6.com/feed\"."
         }
     ]
 }
