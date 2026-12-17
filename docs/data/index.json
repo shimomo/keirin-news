@@ -1,5 +1,6 @@
 {
     "dates": [
+        "2026-12-18",
         "2026-12-17",
         "2026-12-16",
         "2026-12-15",
@@ -883,12 +884,12 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-18T01:56:10+09:00",
+    "checkedAt": "2026-12-18T06:30:01+09:00",
     "failures": [
         {
-            "source": "netkeirin",
-            "sourceName": "netkeirin",
-            "message": "GET https://keirin.netkeiba.com/news/news_rss.html returned HTTP 503."
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
         },
         {
             "source": "chiba",
