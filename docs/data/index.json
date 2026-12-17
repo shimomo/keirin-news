@@ -883,8 +883,13 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-17T19:33:37+09:00",
+    "checkedAt": "2026-12-18T01:56:10+09:00",
     "failures": [
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "message": "GET https://keirin.netkeiba.com/news/news_rss.html returned HTTP 503."
+        },
         {
             "source": "chiba",
             "sourceName": "PIST6（千葉）",

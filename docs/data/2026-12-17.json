@@ -2,6 +2,50 @@
     "date": "2026-12-17",
     "articles": [
         {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "606",
+            "title": "石原 颯選手優勝祝賀会 一般参加者募集のお知らせ",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-606.html",
+            "categories": [
+                "イベント・キャンペーン"
+            ],
+            "publishedAt": "2026-12-17T21:57:06+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170002143",
+            "title": "【競輪】レベルアップ目指す加藤舞はうつむかず奮闘中「初速はめっちゃ良くなった」／西武園",
+            "url": "https://www.nikkansports.com/public_race/news/202612170002143.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-17T20:42:23+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170002019",
+            "title": "【競輪】加倉正義「欲が芽生えて…」3年ぶり地元参戦で4年9カ月ぶり1着狙う／久留米",
+            "url": "https://www.nikkansports.com/public_race/news/202612170002019.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-17T20:03:07+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "20424-20261217",
+            "title": "【キッチンカー出店者様募集】",
+            "url": "https://hiroshima-keirin.com/2026/12/17/kitchencarboshu/",
+            "categories": [
+                "その他"
+            ],
+            "publishedAt": "2026-12-17T19:48:49+09:00"
+        },
+        {
             "source": "sasebo",
             "sourceName": "佐世保競輪",
             "id": "111862-20261217",
