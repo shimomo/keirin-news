@@ -2,6 +2,250 @@
     "date": "2026-12-17",
     "articles": [
         {
+            "source": "sasebo",
+            "sourceName": "佐世保競輪",
+            "id": "111862-20261217",
+            "title": "【お知らせ】２０２７年１月休場日",
+            "url": "https://www.sasebokeirin.jp/111862",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2026-12-17T19:30:45+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001821",
+            "title": "【競輪】腰痛癒えた浅見隼は新車も大当たり「来期こそはＳ級点を」と発奮／佐世保ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612170001821.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-17T19:08:22+09:00"
+        },
+        {
+            "source": "keirin-marche",
+            "sourceName": "けいりんマルシェ",
+            "id": "116200-20261217",
+            "title": "KEIRINグランプリ2026 優勝予想キャンペーン",
+            "url": "https://keirin-marche.jp/enjoy/special/campaign1217/",
+            "categories": [],
+            "publishedAt": "2026-12-17T19:05:56+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001807",
+            "title": "【競輪】山口優依は思いと裏腹にバック数３倍増、嫌々ながらレース支配？／佐世保ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612170001807.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-17T18:59:07+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001748",
+            "title": "【競輪】ルーキー大村涼兼は体力自慢　バック21本の積極的な走りは見もの／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612170001748.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-17T18:43:03+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001771",
+            "title": "【競輪】西本健三郎は“気づき”で状態上向き「流れに応じて柔軟に走れる」／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612170001771.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-17T18:38:31+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612170001681",
+            "title": "【競輪】巨人織田誕生か？一報に梶山裕次郎は興味津々、息子の侑孜は甲子園で対戦し２安打／立川",
+            "url": "https://www.nikkansports.com/public_race/news/202612170001681.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-17T18:20:41+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261673-20261217",
+            "title": "【競輪】トラック競技ナショナルチームメンバー出走予定（2026年12月〜2027年1月）",
+            "url": "https://morecadence.jp/keirin/261673",
+            "categories": [
+                "競輪",
+                "三神遼矢",
+                "中石湊",
+                "中野慎詞",
+                "仲澤春香",
+                "佐藤水菜",
+                "内野艶和",
+                "太田海也",
+                "尾野翔一",
+                "山田南",
+                "松田祥位",
+                "橋本英也",
+                "窪木一茂",
+                "酒井亜樹",
+                "高橋奏多"
+            ],
+            "publishedAt": "2026-12-17T17:30:04+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50690",
+            "title": "JKAが欠場対策を強化 特別競輪の選手選考基準やS級S班の選出基準を見直しへ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50690",
+            "categories": [],
+            "publishedAt": "2026-12-17T17:30:00+09:00"
+        },
+        {
+            "source": "utsunomiya",
+            "sourceName": "宇都宮競輪",
+            "id": "/notification/2026/12/post-941c.html",
+            "title": "１月８日（金）宇都宮競輪 先着入場者ファンサービスのご案内",
+            "url": "https://blog.utsunomiya-keirin.jp/notification/2026/12/post-941c.html",
+            "categories": [
+                "イベント・サービス"
+            ],
+            "publishedAt": "2026-12-17T16:33:04+09:00"
+        },
+        {
+            "source": "utsunomiya",
+            "sourceName": "宇都宮競輪",
+            "id": "/notification/2026/12/post-21bd.html",
+            "title": "１２月３０日（水）グランプリシリーズ　特別観覧席先着入場者サービスのご案内",
+            "url": "https://blog.utsunomiya-keirin.jp/notification/2026/12/post-21bd.html",
+            "categories": [
+                "イベント・サービス"
+            ],
+            "publishedAt": "2026-12-17T16:32:07+09:00"
+        },
+        {
+            "source": "beppu",
+            "sourceName": "別府競輪",
+            "id": "/info/2026/12/2027-b82c.html",
+            "title": "2027卓上競輪カレンダー配布決定！！",
+            "url": "https://beppu-keirin.lekumo.biz/info/2026/12/2027-b82c.html",
+            "categories": [],
+            "publishedAt": "2026-12-17T16:26:17+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営松山競輪　モーニング競輪　RNC杯（FⅡ）１日目予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-17T16:05:14+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50693",
+            "title": "【立川競輪】S級初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50693",
+            "categories": [],
+            "publishedAt": "2026-12-17T15:56:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50692",
+            "title": "【立川競輪】5か月半ぶりに実戦復帰の高橋綜一郎「術後感染症になってしまい…」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50692",
+            "categories": [],
+            "publishedAt": "2026-12-17T15:32:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50691",
+            "title": "【立川競輪】前回新車が大当たりの森田優弥「“別府は”良かったけど今回はどうか…」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50691",
+            "categories": [],
+            "publishedAt": "2026-12-17T15:22:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21083-20261217",
+            "title": "【12/17】地元・中田拓也選手が防府競輪FⅡモーニングで優勝！！",
+            "url": "https://hiroshima-keirin.com/2026/12/17/%e3%80%9012-17%e3%80%91%e5%9c%b0%e5%85%83%e3%83%bb%e4%b8%ad%e7%94%b0%e6%8b%93%e4%b9%9f%e9%81%b8%e6%89%8b%e3%81%8c%e9%98%b2%e5%ba%9c%e7%ab%b6%e8%bc%aaf%e2%85%b1%e3%83%a2%e3%83%bc%e3%83%8b%e3%83%b3/",
+            "categories": [
+                "レース"
+            ],
+            "publishedAt": "2026-12-17T14:42:03+09:00"
+        },
+        {
+            "source": "komatsushima",
+            "sourceName": "小松島競輪",
+            "id": "62148-20261217",
+            "title": "【重要】KEIRINグランプリ2026シリーズの車券発売についてのお知らせ",
+            "url": "https://www.komatsushimakeirin.com/2026/12/17/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91keirin%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97%e3%83%aa2026%e3%82%b7%e3%83%aa%e3%83%bc%e3%82%ba%e3%81%ae%e8%bb%8a%e5%88%b8%e7%99%ba%e5%a3%b2%e3%81%ab%e3%81%a4%e3%81%84/",
+            "categories": [
+                "INFO",
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-17T14:29:23+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "69089-20261217",
+            "title": "舞子キャンペーン　応募フォーム",
+            "url": "https://kyoto-mukomachikeirin.com/69089/",
+            "categories": [
+                "チャンス！"
+            ],
+            "publishedAt": "2026-12-17T14:00:23+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50687",
+            "title": "【厳選ナイター&ミッド】西武園4Rは特昇挑戦のルーキー鈴木那樹がダンゼン(17:19発走)！/「車券の軸しっかり」の7戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50687",
+            "categories": [],
+            "publishedAt": "2026-12-17T13:00:00+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8614-20261217",
+            "title": "KEIRINグランプリ2026　共同記者会見コメント",
+            "url": "https://keirin-web.com/interview/shooting-star/8614/",
+            "categories": [
+                "インタビュー",
+                "シューティング・スター・プレス"
+            ],
+            "publishedAt": "2026-12-17T12:49:52+09:00"
+        },
+        {
+            "source": "matsusaka",
+            "sourceName": "松阪競輪",
+            "id": "5980-20261217",
+            "title": "12月24日（木）～26日（土）松阪FIIミッドナイト「前検日コメントならウィンチケット杯」開催のお知らせ",
+            "url": "https://matsusaka-keirin.jp/new-post/12-26fiimid/",
+            "categories": [
+                "新着情報"
+            ],
+            "publishedAt": "2026-12-17T12:20:40+09:00"
+        },
+        {
             "source": "tamano",
             "sourceName": "玉野競輪",
             "id": "64562-20261217",
@@ -149,6 +393,17 @@
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19730",
             "categories": [
                 "レース情報"
+            ],
+            "publishedAt": "2026-12-17T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19731-20261217",
+            "title": "新たな欠場対策について",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19731",
+            "categories": [
+                "制度"
             ],
             "publishedAt": "2026-12-17T00:00:00+09:00"
         }
