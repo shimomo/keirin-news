@@ -2,6 +2,123 @@
     "date": "2026-12-18",
     "articles": [
         {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "69590-20261218",
+            "title": "TEST",
+            "url": "https://kyoto-mukomachikeirin.com/test/",
+            "categories": [
+                "未分類"
+            ],
+            "publishedAt": "2026-12-18T16:14:19+09:00"
+        },
+        {
+            "source": "jik",
+            "sourceName": "日本競輪選手養成所",
+            "id": "13207-20261218",
+            "title": "女子400mTTで初の23秒台！新坂候補生が養成所記録を更新 第131・132回生の第3回記録会が開催",
+            "url": "https://keirin-jik.jp/article/13207/",
+            "categories": [],
+            "publishedAt": "2026-12-18T15:30:55+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180000806",
+            "title": "【競輪】12・29ガールズGPの出場７選手を一挙紹介 ！",
+            "url": "https://www.nikkansports.com/public_race/news/202612180000806.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T15:00:00+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "609",
+            "title": "12月25日（金）FM香川「競輪にい講座！」のゲストは遠藤拓巳選手です",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-609.html",
+            "categories": [
+                "FM香川"
+            ],
+            "publishedAt": "2026-12-18T14:51:10+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営松山競輪　モーニング競輪　RNC杯（FⅡ）２日目予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-18T14:43:21+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50704",
+            "title": "【厳選ナイター&ミッド】佐世保2Rは小林莉子がダンゼン(21:10発走)！ ミッド初日は強力本命ズラリ/「車券の軸しっかり」の8戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50704",
+            "categories": [],
+            "publishedAt": "2026-12-18T13:00:00+09:00"
+        },
+        {
+            "source": "keirin-marche",
+            "sourceName": "けいりんマルシェ",
+            "id": "116207-20261218",
+            "title": "年間女王決定戦『ガールズグランプリ2026』 12月29日 いわき平競輪場で開催！",
+            "url": "https://keirin-marche.jp/watch/race/race630/",
+            "categories": [],
+            "publishedAt": "2026-12-18T12:13:08+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50594",
+            "title": "【川崎G3予想】\"ポスト新山\"はこの男!? バック取りまくる櫻井祐太郎の車券的狙い方/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50594",
+            "categories": [],
+            "publishedAt": "2026-12-18T12:00:00+09:00"
+        },
+        {
+            "source": "ctc",
+            "sourceName": "CTC グレードレース情報",
+            "id": "1206-20261218",
+            "title": "川崎競輪開設77周年記念",
+            "url": "http://graderace.com/prospect/%e5%b7%9d%e5%b4%8e%e7%ab%b6%e8%bc%aa%e9%96%8b%e8%a8%ad77%e5%91%a8%e5%b9%b4%e8%a8%98%e5%bf%b5/",
+            "categories": [],
+            "publishedAt": "2026-12-18T11:38:22+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261620-20261218",
+            "title": "ロードチームと競輪選手がチームパシュートで勝負！「バンクバトル」12月20日広島で開催",
+            "url": "https://morecadence.jp/keirin/261620",
+            "categories": [
+                "ロードレース",
+                "競輪",
+                "ヴィクトワール広島",
+                "バンクバトル",
+                "広島競輪場"
+            ],
+            "publishedAt": "2026-12-18T11:10:31+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260118-20261218",
+            "title": "グランプリ直前のHPCJC支援競輪、平塚で開催 2026年12月25日～27日／『湘南ローズカップ戸川杯×HPCJC×リンカイ！平塚ナナ杯』",
+            "url": "https://morecadence.jp/keirin/260118",
+            "categories": [
+                "競輪",
+                "HPCJC支援競輪",
+                "平塚競輪場"
+            ],
+            "publishedAt": "2026-12-18T11:09:24+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50700",
@@ -38,6 +155,17 @@
             "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50689",
             "categories": [],
             "publishedAt": "2026-12-18T06:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19734-20261218",
+            "title": "【お知らせ】より安全にご利用いただくための各種ID・パスワード見直しのお願い",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19734",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-18T00:00:00+09:00"
         }
     ]
 }
