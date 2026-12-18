@@ -2,6 +2,161 @@
     "date": "2026-12-18",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180002097",
+            "title": "【競輪】峯口司は先行２着も納得の笑顔「体感やフォームを意識して踏めた」／佐世保ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612180002097.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-18T22:42:51+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180002087",
+            "title": "【競輪】高尾貴美歌、４番手から伸びるも２着「緊張したしちょっと焦った」／佐世保ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612180002087.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-18T22:39:55+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50721",
+            "title": "【川崎G3】今節のレース展望！/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50721",
+            "categories": [],
+            "publishedAt": "2026-12-18T21:24:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50720",
+            "title": "【西武園競輪・ナイター】9R・10R・11Rの決勝出場選手をピックアップ！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50720",
+            "categories": [],
+            "publishedAt": "2026-12-18T21:11:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001939",
+            "title": "【競輪】児玉碧衣がガールズGP壮行会で感涙「声援を力に変えたいです」／久留米",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001939.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T20:21:11+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001870",
+            "title": "【競輪】Ｖ候補の下条未悠が予２で力勝負制して決勝進出「足の状態は悪くない」／西武園",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001870.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T19:50:15+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001840",
+            "title": "【競輪】鈴木那樹、Ａ級２班への特昇にリーチ「ここまで来たら決めたいです」／西武園",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001840.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T19:47:38+09:00"
+        },
+        {
+            "source": "keirin-marche",
+            "sourceName": "けいりんマルシェ",
+            "id": "116243-20261218",
+            "title": "KEIRINグランプリ2026「競輪力」平原康多が採点！",
+            "url": "https://keirin-marche.jp/enjoy/movievariety/movie-variety97/",
+            "categories": [],
+            "publishedAt": "2026-12-18T19:00:34+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001648",
+            "title": "【競輪】直近で６場所で４度Ｖの酒井雄多　好調そのままに本線切り崩して２着／立川",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001648.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T18:56:58+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50703",
+            "title": "松浦悠士が地元広島でグランプリ壮行会！「楽しみに待っていてください」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50703",
+            "categories": [],
+            "publishedAt": "2026-12-18T18:45:00+09:00"
+        },
+        {
+            "source": "jik",
+            "sourceName": "日本競輪選手養成所",
+            "id": "14011-20261218",
+            "title": "「夢中になる。人生が動き出す。」競輪漫画『MOGAKU』とコラボした選手候補生募集スペシャルページを公開",
+            "url": "https://keirin-jik.jp/article/14011/",
+            "categories": [],
+            "publishedAt": "2026-12-18T18:06:52+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50714",
+            "title": "【立川競輪】黒沢征治が再起を目指す「もう一回G1を目指して」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50714",
+            "categories": [],
+            "publishedAt": "2026-12-18T17:36:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50711",
+            "title": "【川崎G3】S級初日特選インタビュー/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50711",
+            "categories": [],
+            "publishedAt": "2026-12-18T17:11:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261912-20261218",
+            "title": "ゴールデンキャップは出ずも、新坂太佳子が養成所記録更新／日本競輪選手養成所（JIK）第131・132回生第3回記録会",
+            "url": "https://morecadence.jp/keirin/261912",
+            "categories": [
+                "競輪",
+                "新坂太佳子",
+                "日本競輪選手養成所",
+                "池田悠生",
+                "菊池杏菜",
+                "豊田涼太",
+                "鶴葵衣"
+            ],
+            "publishedAt": "2026-12-18T17:06:21+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50709",
+            "title": "【131期・132期】養成所で第3回記録会を実施 ゴールデンキャップは獲得者なし",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50709",
+            "categories": [],
+            "publishedAt": "2026-12-18T16:35:00+09:00"
+        },
+        {
             "source": "mukomachi",
             "sourceName": "京都向日町競輪",
             "id": "69590-20261218",
@@ -11,6 +166,39 @@
                 "未分類"
             ],
             "publishedAt": "2026-12-18T16:14:19+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180001005",
+            "title": "【競輪】小原太樹が通算300勝へ気合「今節にピークが来るよう仕上げた」／川崎G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612180001005.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T16:10:56+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180000983",
+            "title": "【競輪】ホームバンクの野中龍之介が1R１番車　白星発進見据え「結果出したい」／川崎G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612180000983.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T16:10:27+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612180000977",
+            "title": "【競輪】中野楚楽は１、２班戦の初戦「落ち着いて走ることを意識したい」／豊橋",
+            "url": "https://www.nikkansports.com/public_race/news/202612180000977.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-18T16:09:55+09:00"
         },
         {
             "source": "jik",
