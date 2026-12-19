@@ -2,6 +2,146 @@
     "date": "2026-12-19",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001920",
+            "title": "【競輪】負傷欠場明けの羽石国臣が８月以来の今期２勝目、番手戦で差し切る／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612190001920.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-19T22:37:25+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001928",
+            "title": "【競輪】青野将大が逃げ切りで好発進「マイペースで駆けられた。感じは悪くない」／川崎G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612190001928.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-19T22:35:08+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190002005",
+            "title": "【競輪】豊田美香は決勝進出も弱気の虫を反省「内容あるレースをやりたい」／佐世保ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612190002005.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-19T22:29:23+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001927",
+            "title": "【競輪】補充の森川康輔が一般2Rを順当勝ち、得点上位で最終日も必勝期す／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612190001927.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-19T21:59:25+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50732",
+            "title": "【川崎G3】猿樂楓樹 徹底先行が集まった激戦を制す！ ただ、「もっと力勝負で勝てれば…」/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50732",
+            "categories": [],
+            "publishedAt": "2026-12-19T21:47:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50722",
+            "title": "【川崎G3】欠場(不参加)、追加、補充選手一覧　※19日21時30分更新",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50722",
+            "categories": [],
+            "publishedAt": "2026-12-19T21:30:00+09:00"
+        },
+        {
+            "source": "seibuen",
+            "sourceName": "西武園競輪",
+            "id": "17062-20261219",
+            "title": "＜12月24日～26日＞西武園ﾐｯﾄﾞﾅｲﾄ競輪 仲間と繋がるTIPSTAR杯 F2「ﾌｧﾝｻｰﾋﾞｽ」",
+            "url": "https://www.keirin-saitama.jp/seibuen/topics/1224-26_fanservice/",
+            "categories": [],
+            "publishedAt": "2026-12-19T21:00:14+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50729",
+            "title": "【川崎G3】初日特選は寺崎浩平が制す 地元・郡司浩平は2着、3連単は8,620円/結果",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50729",
+            "categories": [],
+            "publishedAt": "2026-12-19T20:40:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001687",
+            "title": "【競輪】三神遼矢が２度目のG3で１予クリアも反省しきり「思い通りにできなかった」／川崎G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612190001687.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-19T20:26:56+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001468",
+            "title": "【競輪】太田海也は立川不敗神話を「６」に伸ばす　立川２度目の完全Ｖに王手／立川",
+            "url": "https://www.nikkansports.com/public_race/news/202612190001468.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-19T19:07:33+09:00"
+        },
+        {
+            "source": "keirin-marche",
+            "sourceName": "けいりんマルシェ",
+            "id": "116245-20261219",
+            "title": "KEIRINグランプリ2026「競輪力」あの選手に生電話",
+            "url": "https://keirin-marche.jp/enjoy/movievariety/movie-variety98/",
+            "categories": [],
+            "publishedAt": "2026-12-19T19:00:57+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50728",
+            "title": "【川崎G3】福田稔希が軽快な捲りで白星発進「車の出はかなり良い」/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50728",
+            "categories": [],
+            "publishedAt": "2026-12-19T18:55:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612190001338",
+            "title": "【競輪】山本天平が５カ月ぶり予選勝利「もっと安定して準決に進めるようにするのが課題」／豊橋",
+            "url": "https://www.nikkansports.com/public_race/news/202612190001338.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-19T18:43:13+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50727",
+            "title": "【立川競輪】地元優勝を狙う鈴木輝大「仲の良い薦田君に付きます」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50727",
+            "categories": [],
+            "publishedAt": "2026-12-19T18:24:00+09:00"
+        },
+        {
             "source": "aomori",
             "sourceName": "青森競輪",
             "id": "12398-20261219",
@@ -87,6 +227,17 @@
             "publishedAt": "2026-12-19T14:05:48+09:00"
         },
         {
+            "source": "iwakidaira",
+            "sourceName": "いわき平競輪",
+            "id": "9568-20261219",
+            "title": "非開催払戻業務休止日のお知らせ",
+            "url": "https://tairakeirin.com/%e9%9d%9e%e9%96%8b%e5%82%ac%e6%89%95%e6%88%bb%e6%a5%ad%e5%8b%99%e4%bc%91%e6%ad%a2%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-11/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-19T13:39:23+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50688",
@@ -105,6 +256,19 @@
                 "INFO"
             ],
             "publishedAt": "2026-12-19T11:51:43+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261869-20261219",
+            "title": "『KEIRINグランプリ2026』車・公共交通機関でのいわき平競輪アクセス方法",
+            "url": "https://morecadence.jp/keirin/261869",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "いわき平競輪場"
+            ],
+            "publishedAt": "2026-12-19T11:45:03+09:00"
         },
         {
             "source": "netkeirin",
@@ -154,15 +318,6 @@
                 "イベント"
             ],
             "publishedAt": "2026-12-19T09:00:15+09:00"
-        },
-        {
-            "source": "netkeirin",
-            "sourceName": "netkeirin",
-            "id": "50722",
-            "title": "【川崎G3】欠場(不参加)、追加、補充選手一覧　※19日9時00分更新",
-            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50722",
-            "categories": [],
-            "publishedAt": "2026-12-19T09:00:00+09:00"
         },
         {
             "source": "keirinsponichi",
