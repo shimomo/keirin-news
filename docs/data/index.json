@@ -885,17 +885,12 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-19T04:15:43+09:00",
+    "checkedAt": "2026-12-19T11:39:56+09:00",
     "failures": [
-        {
-            "source": "takamatsu",
-            "sourceName": "高松競輪",
-            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
-        },
         {
             "source": "chiba",
             "sourceName": "PIST6（千葉）",
-            "message": "GET https://chiba.pist6.com/feed failed: Idle timeout reached for \"https://chiba.pist6.com/feed\"."
+            "message": "GET https://chiba.pist6.com/feed failed: Failed to connect to chiba.pist6.com port 443 after 557 ms: Could not connect to server for \"https://chiba.pist6.com/feed\"."
         }
     ]
 }
