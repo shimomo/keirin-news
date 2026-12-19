@@ -1,0 +1,34 @@
+{
+    "date": "2026-12-20",
+    "articles": [
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612200000002",
+            "title": "【競輪】小埜正義が巧みな技で追い込み1着、S級点確保へ決勝も全力／佐世保ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612200000002.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-20T00:59:07+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "809163-20261220",
+            "title": "【川崎ＧⅢ初日特選ＶＴＲ】",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%b7%9d%e5%b4%8e%ef%bd%87%e2%85%b2%e5%88%9d%e6%97%a5%e7%89%b9%e9%81%b8%ef%bd%96%ef%bd%94%ef%bd%92%e3%80%91/",
+            "categories": [],
+            "publishedAt": "2026-12-20T00:03:39+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "809161-20261220",
+            "title": "【川崎ＧⅢ初日】出来事",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%b7%9d%e5%b4%8e%ef%bd%87%e2%85%b2%e5%88%9d%e6%97%a5%e3%80%91%e5%87%ba%e6%9d%a5%e4%ba%8b/",
+            "categories": [],
+            "publishedAt": "2026-12-20T00:01:23+09:00"
+        }
+    ]
+}

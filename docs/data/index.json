@@ -1,5 +1,6 @@
 {
     "dates": [
+        "2026-12-20",
         "2026-12-19",
         "2026-12-18",
         "2026-12-17",
@@ -885,12 +886,6 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-19T23:39:27+09:00",
-    "failures": [
-        {
-            "source": "takamatsu",
-            "sourceName": "高松競輪",
-            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
-        }
-    ]
+    "checkedAt": "2026-12-20T03:49:58+09:00",
+    "failures": []
 }
