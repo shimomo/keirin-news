@@ -29,6 +29,17 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%b7%9d%e5%b4%8e%ef%bd%87%e2%85%b2%e5%88%9d%e6%97%a5%e3%80%91%e5%87%ba%e6%9d%a5%e4%ba%8b/",
             "categories": [],
             "publishedAt": "2026-12-20T00:01:23+09:00"
+        },
+        {
+            "source": "kawasaki",
+            "sourceName": "川崎競輪",
+            "id": "/info/info_2026122001.html",
+            "title": "12月20日（日）イベントの一部中止および開催場所変更のお知らせ",
+            "url": "https://www.kawasakikeirin.com/info/info_2026122001.html",
+            "categories": [
+                "info"
+            ],
+            "publishedAt": "2026-12-20T00:00:00+09:00"
         }
     ]
 }
