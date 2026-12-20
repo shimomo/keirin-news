@@ -2,6 +2,90 @@
     "date": "2026-12-20",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50744",
+            "title": "【熊本競輪】パワーアップしてS級に帰ってきた小玉拓真「1年前くらいから練習内容を変えて…」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50744",
+            "categories": [],
+            "publishedAt": "2026-12-20T16:02:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50743",
+            "title": "【熊本競輪】地元のヤンググランプリを控える山崎歩夢が参戦「1本走りたかった」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50743",
+            "categories": [],
+            "publishedAt": "2026-12-20T15:59:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612200000722",
+            "title": "【競輪】99年グランプリ覇者でG1を２勝の太田真一が引退　22日に会見",
+            "url": "https://www.nikkansports.com/public_race/news/202612200000722.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-20T15:34:36+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12160-20261220",
+            "title": "静岡競輪開設７４周年記念　メインスタンド特別観覧席招待企画",
+            "url": "https://www.shizuoka38.jp/information/12160",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-20T12:50:03+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50740",
+            "title": "【厳選ミッド】佐世保2Rは成海大聖がダンゼン(21:10発走)！/今夜の「車券の軸しっかり」レース",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50740",
+            "categories": [],
+            "publishedAt": "2026-12-20T12:45:00+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14174-20261220",
+            "title": "12/27～29　仕事お割メシのお知らせ！",
+            "url": "https://www.maebashi-keirin.jp/news/news-14174/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-20T12:00:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260836-20261220",
+            "title": "2026年の優勝賞金は1.5億円超え！数字で振り返る『KEIRINグランプリ』シリーズ10年間の賞金推移",
+            "url": "https://morecadence.jp/keirin/260836",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "ヤンググランプリ2026"
+            ],
+            "publishedAt": "2026-12-20T11:47:50+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50735",
+            "title": "1999年グランプリ覇者の太田真一が引退",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50735",
+            "categories": [],
+            "publishedAt": "2026-12-20T10:32:00+09:00"
+        },
+        {
             "source": "nikkansports",
             "sourceName": "日刊スポーツ",
             "id": "202612200000002",
@@ -38,6 +122,17 @@
             "url": "https://www.kawasakikeirin.com/info/info_2026122001.html",
             "categories": [
                 "info"
+            ],
+            "publishedAt": "2026-12-20T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19736-20261220",
+            "title": "『川崎競輪開設77周年記念（GIII）レポート』　初日編",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/34kawasaki/2026/report_1.html",
+            "categories": [
+                "レース情報"
             ],
             "publishedAt": "2026-12-20T00:00:00+09:00"
         }
