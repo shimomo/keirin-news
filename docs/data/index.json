@@ -887,12 +887,6 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-21T02:57:56+09:00",
-    "failures": [
-        {
-            "source": "keirin-fc",
-            "sourceName": "競輪選手会オフィシャルファンクラブ",
-            "message": "GET https://keirincyclist-fc.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-18T17%3A57%3A55%2B00%3A00 failed: Idle timeout reached for \"https://keirincyclist-fc.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-18T17%3A57%3A55%2B00%3A00\"."
-        }
-    ]
+    "checkedAt": "2026-12-21T06:55:41+09:00",
+    "failures": []
 }
