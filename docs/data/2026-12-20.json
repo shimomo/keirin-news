@@ -4,15 +4,6 @@
         {
             "source": "netkeirin",
             "sourceName": "netkeirin",
-            "id": "50722",
-            "title": "【川崎G3】欠場(不参加)、追加、補充選手一覧　※20日22時35分更新",
-            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50722",
-            "categories": [],
-            "publishedAt": "2026-12-20T22:35:00+09:00"
-        },
-        {
-            "source": "netkeirin",
-            "sourceName": "netkeirin",
             "id": "50757",
             "title": "【川崎G3】荒川達郎 引退発表の師匠・太田真一に感謝「生ける教科書です」/桜花賞・海老澤清杯",
             "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50757",
@@ -297,6 +288,17 @@
             "publishedAt": "2026-12-20T11:47:50+09:00"
         },
         {
+            "source": "keirin-fc",
+            "sourceName": "競輪選手会オフィシャルファンクラブ",
+            "id": "18806-20261220",
+            "title": "鈴木那樹選手のA級2班特別昇班について",
+            "url": "https://keirincyclist-fc.jp/info/post-18806/",
+            "categories": [
+                "競輪情報"
+            ],
+            "publishedAt": "2026-12-20T11:00:00+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50735",
@@ -338,7 +340,7 @@
             "source": "ito",
             "sourceName": "伊東温泉競輪",
             "id": "/news/news26122001.html",
-            "title": "チャリLOTOアプリ連動キャンペーンのお知らせ",
+            "title": "チャリロトアプリ連動キャンペーンのお知らせ",
             "url": "https://www.itokeirin.com/news/news26122001.html",
             "categories": [],
             "publishedAt": "2026-12-20T00:00:00+09:00"
