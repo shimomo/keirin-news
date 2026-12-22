@@ -2,6 +2,138 @@
     "date": "2026-12-23",
     "articles": [
         {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8644-20261223",
+            "title": "KEIRINグランプリ2026直前展望",
+            "url": "https://keirin-web.com/race-prospects/great-race/8644/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-23T05:32:49+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8643-20261223",
+            "title": "ガールズグランプリ2026直前展望",
+            "url": "https://keirin-web.com/race-prospects/great-race/8643/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-23T05:31:06+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8642-20261223",
+            "title": "ヤンググランプリ2026直前展望",
+            "url": "https://keirin-web.com/race-prospects/great-race/8642/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-23T05:25:22+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8641-20261223",
+            "title": "KEIRINグランプリ2026　注目選手",
+            "url": "https://keirin-web.com/race-prospects/great-race/8641/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-23T05:11:20+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8640-20261223",
+            "title": "ガールズグランプリ2026　注目選手",
+            "url": "https://keirin-web.com/race-prospects/great-race/8640/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-23T05:06:46+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8639-20261223",
+            "title": "ヤンググランプリ2026　注目選手！",
+            "url": "https://keirin-web.com/race-prospects/great-race/8639/",
+            "categories": [
+                "グレードレース展望",
+                "レース展望"
+            ],
+            "publishedAt": "2026-12-23T04:55:48+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8635-20261223",
+            "title": "直送！競輪場便りfrom 前橋競輪場　又多風緑（石川122期）",
+            "url": "https://keirin-web.com/interview/news/8635/",
+            "categories": [
+                "インタビュー",
+                "競輪場便り"
+            ],
+            "publishedAt": "2026-12-23T04:53:42+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8636-20261223",
+            "title": "直送！競輪場便りfrom佐世保競輪場　飯野祐太（福島90期）",
+            "url": "https://keirin-web.com/interview/news/8636/",
+            "categories": [
+                "インタビュー",
+                "競輪場便り"
+            ],
+            "publishedAt": "2026-12-23T04:52:57+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8633-20261223",
+            "title": "直送！競輪場便り from 別府競輪場　永井哉多（東京121期）",
+            "url": "https://keirin-web.com/interview/news/8633/",
+            "categories": [
+                "インタビュー",
+                "競輪場便り"
+            ],
+            "publishedAt": "2026-12-23T04:46:28+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8631-20261223",
+            "title": "直送！競輪場便りfrom松山競輪場   前田義和（鹿児島94期)",
+            "url": "https://keirin-web.com/interview/news/8631/",
+            "categories": [
+                "インタビュー",
+                "競輪場便り"
+            ],
+            "publishedAt": "2026-12-23T04:39:08+09:00"
+        },
+        {
+            "source": "keirin-web",
+            "sourceName": "月刊競輪WEB",
+            "id": "8630-20261223",
+            "title": "注目オアシはこの選手だ!!   KEIRINグランプリ2026編",
+            "url": "https://keirin-web.com/special-issue/tatekawa-kikkou/8630/",
+            "categories": [
+                "特集",
+                "立川吉幸コラム"
+            ],
+            "publishedAt": "2026-12-23T04:32:15+09:00"
+        },
+        {
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "809649-20261223",
