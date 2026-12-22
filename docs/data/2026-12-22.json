@@ -2,6 +2,270 @@
     "date": "2026-12-22",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002227",
+            "title": "【競輪】山元大夢は単騎戦制して決勝へ「ビッグなクリスマスプレゼントを」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612220002227.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-22T23:51:43+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002225",
+            "title": "【競輪】南蓮が３カ月ぶり１着で11万円超の大波乱演出「もう１度自力で…」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612220002225.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-22T23:51:09+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002207",
+            "title": "【競輪】佐々木恵理が2着で好配当を演出　7月以来の決勝で「いい薬に」／小松島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612220002207.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-22T22:41:50+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002200",
+            "title": "【競輪】岡本二菜は今年最終戦でＶ締め目指す　初日を反省して予２は快勝／小松島ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612220002200.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-22T22:35:46+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50789",
+            "title": "【川崎競輪G3ナイター】寺崎浩平が完全優勝！「最後を優勝で締めくくれて良かったです」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50789",
+            "categories": [],
+            "publishedAt": "2026-12-22T22:20:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002177",
+            "title": "【競輪】寺崎浩平がまくって完全Ｖで26年締め「踏んだ瞬間、手応えはあった」／川崎G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612220002177.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T22:16:37+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50819",
+            "title": "【武雄競輪・ガールズ】ガールズ6Rは尾方真生が人気に応えて1着。",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50819",
+            "categories": [],
+            "publishedAt": "2026-12-22T22:10:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50817",
+            "title": "【川崎G3】決勝2、3着レース後コメント/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50817",
+            "categories": [],
+            "publishedAt": "2026-12-22T22:03:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002136",
+            "title": "【競輪】４日間の総売り上げは65億円を超え目標を３億以上クリア　Ｖは寺崎浩平／川崎G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612220002136.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T21:53:53+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50814",
+            "title": "【川崎G3】優勝者インタビュー/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50814",
+            "categories": [],
+            "publishedAt": "2026-12-22T21:50:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50813",
+            "title": "【武雄競輪・ガールズ】2年9か月ぶり参戦の熊谷芽緯が白星発進",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50813",
+            "categories": [],
+            "publishedAt": "2026-12-22T21:47:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50811",
+            "title": "【川崎G3】レインボーカップファイナル優勝者インタビュー/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50811",
+            "categories": [],
+            "publishedAt": "2026-12-22T21:31:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50804",
+            "title": "池野健太ら3名がS級2班に特別昇級！/レインボーカップA級ファイナル",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50804",
+            "categories": [],
+            "publishedAt": "2026-12-22T20:50:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50801",
+            "title": "【川崎G3結果】寺崎浩平が完全優勝！ 3連単は1番⼈気の1,640円/桜花賞・海老澤清杯決勝",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50801",
+            "categories": [],
+            "publishedAt": "2026-12-22T20:41:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002014",
+            "title": "【競輪】北村翔太が連続優勝へ好発進　５場所ぶり初日１着「足は問題ないですね」／武雄",
+            "url": "https://www.nikkansports.com/public_race/news/202612220002014.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T20:33:56+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220002000",
+            "title": "【競輪】黒川渉が当日欠場　一般1Rに１番車で出走予定も急病のため／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612220002000.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-22T20:22:49+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220001996",
+            "title": "【競輪】谷繁元信さんがトークショー「穴党なので」と決勝の車券戦術も明かす／川崎G3",
+            "url": "https://www.nikkansports.com/public_race/news/202612220001996.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T20:18:16+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220001930",
+            "title": "【競輪】競輪人生全うして引退した太田真一　ぶっきらぼうな姿に見た別の表情／敢闘門の向こう側",
+            "url": "https://www.nikkansports.com/public_race/keirin/kantoumon/news/202612220001930.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T19:49:02+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50774",
+            "title": "【動画公開】「予想ではない。大予言です！」“東北の英雄”ザ・グレート・サスケがオーラパワーで占うKEIRINグランプリ2026",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50774",
+            "categories": [],
+            "publishedAt": "2026-12-22T19:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50800",
+            "title": "【玉野競輪・ナイター】S級特選インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50800",
+            "categories": [],
+            "publishedAt": "2026-12-22T18:45:00+09:00"
+        },
+        {
+            "source": "aomori",
+            "sourceName": "青森競輪",
+            "id": "12744-20261222",
+            "title": "【大宮競輪　倉茂記念杯】未確定車券抽選会（ミカチュウ）のお知らせ",
+            "url": "https://aomorikeirin.com/event/uncategorized/%e3%80%90%e5%a4%a7%e5%ae%ae%e7%ab%b6%e8%bc%aa%e3%80%80%e5%80%89%e8%8c%82%e8%a8%98%e5%bf%b5%e6%9d%af%e3%80%91%e6%9c%aa%e7%a2%ba%e5%ae%9a%e8%bb%8a%e5%88%b8%e6%8a%bd%e9%81%b8%e4%bc%9a%ef%bc%88%e3%83%9f/",
+            "categories": [],
+            "publishedAt": "2026-12-22T18:37:52+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50799",
+            "title": "【宇都宮競輪】首の皮一枚で準決勝にコマを進めた栗田貴徳「今日のレースは大反省」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50799",
+            "categories": [],
+            "publishedAt": "2026-12-22T18:09:00+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64590-20261222",
+            "title": "12月22日（競輪データならＢｅｔｉｍｏ杯・F１ナイター）",
+            "url": "https://www.tamano-keirin.jp/preexamination/12%e6%9c%8822%e6%97%a5%ef%bc%88%e7%ab%b6%e8%bc%aa%e3%83%87%e3%83%bc%e3%82%bf%e3%81%aa%e3%82%89%ef%bd%82%ef%bd%85%ef%bd%94%ef%bd%89%ef%bd%8d%ef%bd%8f%e6%9d%af%e3%83%bbf%ef%bc%91%e3%83%8a%e3%82%a4/",
+            "categories": [
+                "前検インタビュー"
+            ],
+            "publishedAt": "2026-12-22T18:08:21+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50763",
+            "title": "【KEIRINグランプリ2026予想】過去20年間で万車券18回、1番人気決着はわずか1回！ 波乱の歴史と“出目の都市伝説”から導く勝負の6点とは!?",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50763",
+            "categories": [],
+            "publishedAt": "2026-12-22T18:00:00+09:00"
+        },
+        {
+            "source": "jik",
+            "sourceName": "日本競輪選手養成所",
+            "id": "14014-20261222",
+            "title": "【メディア掲載情報】神山雄一郎所長による特別講義の様子が立命館大学のホームページに掲載されました",
+            "url": "https://keirin-jik.jp/article/14014/",
+            "categories": [],
+            "publishedAt": "2026-12-22T17:36:01+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7119-20261222",
+            "title": "【熊本市営競輪】令和8年熊本地震復興事業「創刊60周年九州スポーツ＆NIPPO杯」（ＦⅠ・デイ）",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e7%86%8a%e6%9c%ac%e5%b8%82%e5%96%b6%e7%ab%b6%e8%bc%aa%e3%80%91%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e5%be%a9%e8%88%88%e4%ba%8b%e6%a5%ad%e3%80%8c%e5%89%b5%e5%88%8a6/",
+            "categories": [
+                "レース情報",
+                "ＣＳ放送",
+                "ミッドナイト",
+                "公式",
+                "熊本けいりん",
+                "熊本競輪",
+                "視聴者プレゼント"
+            ],
+            "publishedAt": "2026-12-22T17:25:27+09:00"
+        },
+        {
             "source": "shizuoka",
             "sourceName": "静岡競輪",
             "id": "3316-20261222",
@@ -176,23 +440,6 @@
             "publishedAt": "2026-12-22T08:40:00+09:00"
         },
         {
-            "source": "kumamoto",
-            "sourceName": "熊本競輪",
-            "id": "7119-20261222",
-            "title": "【熊本市営競輪】令和8年熊本地震復興事業「創刊60周年九州スポーツ＆NIPPO杯」（ＦⅠ・デイ）",
-            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e7%86%8a%e6%9c%ac%e5%b8%82%e5%96%b6%e7%ab%b6%e8%bc%aa%e3%80%91%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e5%be%a9%e8%88%88%e4%ba%8b%e6%a5%ad%e3%80%8c%e5%89%b5%e5%88%8a6/",
-            "categories": [
-                "レース情報",
-                "ＣＳ放送",
-                "ミッドナイト",
-                "公式",
-                "熊本けいりん",
-                "熊本競輪",
-                "視聴者プレゼント"
-            ],
-            "publishedAt": "2026-12-22T07:34:37+09:00"
-        },
-        {
             "source": "nagoya",
             "sourceName": "名古屋競輪",
             "id": "50363-20261222",
@@ -233,6 +480,28 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%b7%9d%e5%b4%8e%ef%bd%87%e2%85%b2%ef%bc%93%e6%97%a5%e7%9b%ae%e3%80%91%e5%87%ba%e6%9d%a5%e4%ba%8b/",
             "categories": [],
             "publishedAt": "2026-12-22T00:01:33+09:00"
+        },
+        {
+            "source": "kawasaki",
+            "sourceName": "川崎競輪",
+            "id": "/info/ctc2026.html",
+            "title": "【１月度追加】CTC投票で当たる!!「肉球キャンペーン」",
+            "url": "https://www.kawasakikeirin.com/info/ctc2026.html",
+            "categories": [
+                "event"
+            ],
+            "publishedAt": "2026-12-22T00:00:00+09:00"
+        },
+        {
+            "source": "kawasaki",
+            "sourceName": "川崎競輪",
+            "id": "/race/kawasaki_winner.html",
+            "title": "川崎競輪場　歴代優勝者情報を更新しました。",
+            "url": "https://www.kawasakikeirin.com/race/kawasaki_winner.html",
+            "categories": [
+                "info"
+            ],
+            "publishedAt": "2026-12-22T00:00:00+09:00"
         },
         {
             "source": "keirin.jp",
