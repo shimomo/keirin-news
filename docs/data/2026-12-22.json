@@ -2,6 +2,126 @@
     "date": "2026-12-22",
     "articles": [
         {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "3316-20261222",
+            "title": "突撃競輪虎の穴「１３１回１３２回選手候補生」　動画公開！！",
+            "url": "https://www.shizuoka38.jp/information/3316",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-22T16:50:37+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50797",
+            "title": "【玉野競輪・ナイター】A級特選インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50797",
+            "categories": [],
+            "publishedAt": "2026-12-22T16:30:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220001148",
+            "title": "【競輪】雨谷一樹がここ４場所F1で決勝入りと好調「それよりもG3を走りたい」／玉野",
+            "url": "https://www.nikkansports.com/public_race/news/202612220001148.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T15:56:54+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220001217",
+            "title": "【競輪】いよいよラストバトルだ！いわき平グランプリ　28日から開幕／来社",
+            "url": "https://www.nikkansports.com/public_race/news/202612220001217.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T15:55:55+09:00"
+        },
+        {
+            "source": "aomori",
+            "sourceName": "青森競輪",
+            "id": "12730-20261222",
+            "title": "【第2弾　年始特別　ハズレ無し】未確定車券抽選会（ミカチュウ）のお知らせ",
+            "url": "https://aomorikeirin.com/event/uncategorized/2027-0110mikatyu/",
+            "categories": [],
+            "publishedAt": "2026-12-22T15:31:56+09:00"
+        },
+        {
+            "source": "aomori",
+            "sourceName": "青森競輪",
+            "id": "12727-20261222",
+            "title": "【第1弾　年始特別　ハズレ無し】未確定車券抽選会（ミカチュウ）のお知らせ",
+            "url": "https://aomorikeirin.com/event/uncategorized/2027-0107mikatyu/",
+            "categories": [],
+            "publishedAt": "2026-12-22T15:30:03+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50795",
+            "title": "【熊本競輪】舘泰守が今年初優出「(伊藤)裕貴のフレームが良いのかも」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50795",
+            "categories": [],
+            "publishedAt": "2026-12-22T15:25:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50794",
+            "title": "【熊本競輪】西森一稀が気持ち切り替えて白星ゲット「来期はS級点を取れるように」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50794",
+            "categories": [],
+            "publishedAt": "2026-12-22T15:20:00+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営松山競輪　モーニング競輪　仲間と繋がるＴＩＰＳＴＡＲ杯&ガールズケイリン（FⅡ）1日日予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-22T15:10:44+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220001033",
+            "title": "【競輪】99年GP王者・太田真一「選手としてやり残したことはない」晴れやかな表情で引退会見",
+            "url": "https://www.nikkansports.com/public_race/news/202612220001033.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T15:07:30+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612220000968",
+            "title": "【競輪】半田水晶「サドル上げたのが良くないのか、体調なのか」連勝で決勝も表情厳しく／名古屋",
+            "url": "https://www.nikkansports.com/public_race/news/202612220000968.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-22T14:23:46+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50777",
+            "title": "グランプリレーサーの太田真一が引退会見「自分なりに精いっぱいやれた、やり残したことはない」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50777",
+            "categories": [],
+            "publishedAt": "2026-12-22T14:20:00+09:00"
+        },
+        {
             "source": "morecadence",
             "sourceName": "More CADENCE",
             "id": "260849-20261222",
@@ -73,6 +193,18 @@
             "publishedAt": "2026-12-22T07:34:37+09:00"
         },
         {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "50363-20261222",
+            "title": "12月30日(水)　入場・駐車場開放時間変更のお知らせ",
+            "url": "https://nagoyakeirin.com/50363/?utm_source=rss&utm_medium=rss&utm_campaign=50363",
+            "categories": [
+                "最新情報",
+                "その他"
+            ],
+            "publishedAt": "2026-12-22T07:25:42+09:00"
+        },
+        {
             "source": "komatsushima",
             "sourceName": "小松島競輪",
             "id": "62194-20261222",
@@ -105,11 +237,33 @@
         {
             "source": "keirin.jp",
             "sourceName": "KEIRIN.JP",
+            "id": "19736-20261222",
+            "title": "『川崎競輪開設77周年記念（GIII）レポート』　3日目編",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/34kawasaki/2026/report_3.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-22T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
             "id": "19765-20261222",
             "title": "KEIRINグランプリ2026　インターネット投票の早期投票のお願いについて",
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19765",
             "categories": [
                 "投票関係"
+            ],
+            "publishedAt": "2026-12-22T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19767-20261222",
+            "title": "望月　一成選手が12/23～25岸和田競輪で特別昇級に挑戦！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19767",
+            "categories": [
+                "選手"
             ],
             "publishedAt": "2026-12-22T00:00:00+09:00"
         }
