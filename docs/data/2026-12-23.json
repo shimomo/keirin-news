@@ -2,6 +2,164 @@
     "date": "2026-12-23",
     "articles": [
         {
+            "source": "yokkaichi",
+            "sourceName": "四日市競輪",
+            "id": "40510-20261223",
+            "title": "１月イベントスケジュール(１２/２３更新)",
+            "url": "https://yokkaichikeirin.com/40510/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-23T16:50:46+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21144-20261223",
+            "title": "【12/23】地元・村上竜馬選手が熊本競輪 FⅠで優勝！！",
+            "url": "https://hiroshima-keirin.com/2026/12/23/%e3%80%9012-23%e3%80%91%e5%9c%b0%e5%85%83%e3%83%bb%e6%9d%91%e4%b8%8a%e7%ab%9c%e9%a6%ac%e9%81%b8%e6%89%8b%e3%81%8c%e7%86%8a%e6%9c%ac%e7%ab%b6%e8%bc%aa-f%e2%85%b0%e3%81%a7%e5%84%aa%e5%8b%9d%ef%bc%81/",
+            "categories": [
+                "レース"
+            ],
+            "publishedAt": "2026-12-23T16:00:42+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50828",
+            "title": "【全日本選抜競輪】中国地区初のG1開催！ 地元・松浦悠士ら新SS9名含む108名が選出、太田海也は不出場/出場選手",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50828",
+            "categories": [],
+            "publishedAt": "2026-12-23T15:50:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001096",
+            "title": "【競輪】27年G3第1弾に吉田拓矢、松浦悠士、犬伏湧也、深谷知広のS班が参戦／立川G3来社",
+            "url": "https://www.nikkansports.com/public_race/news/202612230001096.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-23T15:47:57+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "262149-20261223",
+            "title": "2027年2月『第42回読売新聞社杯全日本選抜競輪（G1）』広島 出場予定選手決定",
+            "url": "https://morecadence.jp/keirin/262149",
+            "categories": [
+                "競輪",
+                "全日本選抜競輪"
+            ],
+            "publishedAt": "2026-12-23T15:37:00+09:00"
+        },
+        {
+            "source": "chiba",
+            "sourceName": "PIST6（千葉）",
+            "id": "10607-20261223",
+            "title": "【YouTube】中村浩士選手・和田健太郎選手・岩本俊介選手が出演！特別対談動画を公開しました！",
+            "url": "https://chiba.pist6.com/news/10607.html",
+            "categories": [
+                "インフォメーション",
+                "ピックアップ"
+            ],
+            "publishedAt": "2026-12-23T15:24:07+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営松山競輪　モーニング競輪　仲間と繋がるＴＩＰＳＴＡＲ杯&ガールズケイリン（FⅡ）２日日予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-23T14:44:24+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "87",
+            "title": "【11/23日（水）】タケマルナイトレース「サテライト宮崎・門川・三股カップ」<ガールズ>２日目（初日！）出走表＆予想情報&ライブ放送",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/87",
+            "categories": [
+                "RACE"
+            ],
+            "publishedAt": "2026-12-23T13:00:00+09:00"
+        },
+        {
+            "source": "chiba",
+            "sourceName": "PIST6（千葉）",
+            "id": "10599-20261223",
+            "title": "サーバーメンテナンス終了およびホームページ復旧のお知らせ",
+            "url": "https://chiba.pist6.com/news/10599.html",
+            "categories": [
+                "インフォメーション",
+                "ピックアップ"
+            ],
+            "publishedAt": "2026-12-23T12:20:23+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "21894-20261223",
+            "title": "12/25～12/27　お酒とグルメでつながる特別な3日間！「乾杯フェス」開催！",
+            "url": "https://www.shonanbank.com/event/20261225/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-23T11:32:15+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261667-20261223",
+            "title": "【競輪】『ガールズグランプリ2026』出場、山原さくらのプロフィール",
+            "url": "https://morecadence.jp/keirin/261667",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "ガールズグランプリ2026",
+                "山原さくら"
+            ],
+            "publishedAt": "2026-12-23T11:32:15+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "22014-20261223",
+            "title": "12/30 本場・場外開催！未確定車券ガラポン抽選会！",
+            "url": "https://www.shonanbank.com/event/20261230/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-23T11:27:02+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "22013-20261223",
+            "title": "12/28～12/29 場外開催！未確定車券ガラポン抽選会！",
+            "url": "https://www.shonanbank.com/event/20261228/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-23T11:21:13+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "22012-20261223",
+            "title": "12/25～12/27 平塚本場開催 未確定車券ガラポン抽選会",
+            "url": "https://www.shonanbank.com/event/20261225-2/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-23T11:16:25+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50822",
@@ -269,6 +427,17 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e5%af%ba%e5%b4%8e%e3%80%80%ef%bc%94%e6%88%a6%e7%84%a1%e5%82%b7%e3%81%a7%ef%bd%87%e2%85%b2%ef%bc%92%ef%bd%96%e3%80%80%e5%b7%9d%e5%b4%8e%e7%ab%b6%e8%bc%aa%e3%80%8c%e6%a1%9c%e8%8a%b1%e8%b3%9e%e3%83%bb/",
             "categories": [],
             "publishedAt": "2026-12-23T00:00:13+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19736-20261223",
+            "title": "『川崎競輪開設77周年記念（GIII）レポート』　最終日編",
+            "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/34kawasaki/2026/report_4.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-23T00:00:00+09:00"
         },
         {
             "source": "keirin.jp",
