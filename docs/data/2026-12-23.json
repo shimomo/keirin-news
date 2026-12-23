@@ -2,6 +2,199 @@
     "date": "2026-12-23",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50844",
+            "title": "【武雄競輪・ナイター】森柾斗が1年2か月ぶりの決勝進出",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50844",
+            "categories": [],
+            "publishedAt": "2026-12-23T23:55:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50843",
+            "title": "【玉野競輪・ナイター】12R・S級準決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50843",
+            "categories": [],
+            "publishedAt": "2026-12-23T23:50:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50842",
+            "title": "【玉野競輪・ナイター】11R・S級準決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50842",
+            "categories": [],
+            "publishedAt": "2026-12-23T23:45:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50841",
+            "title": "【玉野競輪・ナイター】10R・S級準決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50841",
+            "categories": [],
+            "publishedAt": "2026-12-23T23:40:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50840",
+            "title": "【玉野競輪・ナイター】身体もセッティングも上向いている松尾大樹",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50840",
+            "categories": [],
+            "publishedAt": "2026-12-23T23:35:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50838",
+            "title": "【宇都宮競輪】決勝進出を決めた山下季秦「乗れたことに満足せずに頑張りたい」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50838",
+            "categories": [],
+            "publishedAt": "2026-12-23T23:20:00+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "87",
+            "title": "【12/24日（木）】タケマルナイトレース「サテライト宮崎・門川・三股カップ」<ガールズ>３日目（決勝！）出走表＆予想情報&ライブ放送",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/87",
+            "categories": [
+                "RACE"
+            ],
+            "publishedAt": "2026-12-23T22:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230002055",
+            "title": "【競輪】松本秀之介がまくりで特選12R制す「展開に恵まれましたね」／玉野",
+            "url": "https://www.nikkansports.com/public_race/news/202612230002055.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-23T21:43:51+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64622-20261223",
+            "title": "「瀬戸の王子杯争奪戦」GⅢ ポスター公開及びクイズ正解発表のお知らせ",
+            "url": "https://www.tamano-keirin.jp/2026/12/23/%e3%80%8c%e7%80%ac%e6%88%b8%e3%81%ae%e7%8e%8b%e5%ad%90%e6%9d%af%e4%ba%89%e5%a5%aa%e6%88%a6%e3%80%8dg%e2%85%b2-%e3%83%9d%e3%82%b9%e3%82%bf%e3%83%bc%e5%85%ac%e9%96%8b%e5%8f%8a%e3%81%b3%e3%82%af%e3%82%a4/",
+            "categories": [
+                "NEWS"
+            ],
+            "publishedAt": "2026-12-23T20:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50798",
+            "title": "【KEIRINグランプリ2026予想】犬伏-松浦で本当に堅いのか!? Mr.Tが動画で徹底分析！ 勝負を分ける3つのポイント",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50798",
+            "categories": [],
+            "publishedAt": "2026-12-23T19:30:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001761",
+            "title": "【競輪】赤星俊光が最終日にラストラン“伝説の86期”で最初に優勝　最後まで全力で／武雄",
+            "url": "https://www.nikkansports.com/public_race/news/202612230001761.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-23T19:23:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001615",
+            "title": "【競輪】小出慎也が新人の吉岡竜太にリベンジだ「しっかり練習はしてきた」／松阪ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612230001615.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-23T19:03:46+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001599",
+            "title": "【競輪】前島恭平は今節限りで引退　長男を授かって優勝を決めた思い出も／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612230001599.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-23T18:54:55+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001510",
+            "title": "【競輪】新人の宮本寛大が“宮本ワンツー”再現狙う「迷わずに仕掛けたい」／松阪ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612230001510.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-23T18:23:30+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001476",
+            "title": "【競輪】鈴木雄一朗は今節限りで現役引退も…指導員としての恩返しを誓う／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612230001476.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-23T18:20:36+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001390",
+            "title": "【競輪】葛西雄太郎がまくりで久々の１、２班戦予選勝利「めちゃくちゃうれしいわ」／玉野",
+            "url": "https://www.nikkansports.com/public_race/news/202612230001390.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-23T17:40:39+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001266",
+            "title": "【競輪】追加の堀川敬太郎がＳ級点確保へ気合「点数が足りないので勝負に来た」／別府ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612230001266.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-23T17:30:40+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50835",
+            "title": "【熊本競輪】S級優勝者インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50835",
+            "categories": [],
+            "publishedAt": "2026-12-23T17:27:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001258",
+            "title": "【競輪】金山栄治は負傷から復帰2戦目「今回がきっかけになってほしい」／別府ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612230001258.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-23T17:01:58+09:00"
+        },
+        {
             "source": "yokkaichi",
             "sourceName": "四日市競輪",
             "id": "40510-20261223",
@@ -11,6 +204,17 @@
                 "イベント"
             ],
             "publishedAt": "2026-12-23T16:50:46+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612230001206",
+            "title": "【競輪】特昇２場所目の沢田桂太郎は差されて２着「力で押し切るレースがしたい」／岸和田",
+            "url": "https://www.nikkansports.com/public_race/news/202612230001206.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-23T16:39:40+09:00"
         },
         {
             "source": "hiroshima",
@@ -77,17 +281,6 @@
                 "レース情報"
             ],
             "publishedAt": "2026-12-23T14:44:24+09:00"
-        },
-        {
-            "source": "takeo",
-            "sourceName": "武雄競輪",
-            "id": "87",
-            "title": "【11/23日（水）】タケマルナイトレース「サテライト宮崎・門川・三股カップ」<ガールズ>２日目（初日！）出走表＆予想情報&ライブ放送",
-            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/87",
-            "categories": [
-                "RACE"
-            ],
-            "publishedAt": "2026-12-23T13:00:00+09:00"
         },
         {
             "source": "chiba",
@@ -360,7 +553,7 @@
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "809649-20261223",
-            "title": "◆特別昇級",
+            "title": "特別昇級",
             "url": "https://keirinsponichi.jp/keirin_news/%e2%97%86%e7%89%b9%e5%88%a5%e6%98%87%e7%b4%9a-4/",
             "categories": [],
             "publishedAt": "2026-12-23T00:08:19+09:00"
@@ -447,6 +640,28 @@
             "url": "https://keirin.jp/pc/topicsdetail?nnum=19772",
             "categories": [
                 "月刊競輪"
+            ],
+            "publishedAt": "2026-12-23T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19776-20261223",
+            "title": "『第42回読売新聞社杯全日本選抜競輪』出場予定選手が決定!!",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19776",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-23T00:00:00+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19777-20261223",
+            "title": "三住博昭選手 通算500勝達成の表彰がおこなわれました！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19777",
+            "categories": [
+                "選手"
             ],
             "publishedAt": "2026-12-23T00:00:00+09:00"
         }
