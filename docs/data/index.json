@@ -889,12 +889,6 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-23T06:40:46+09:00",
-    "failures": [
-        {
-            "source": "netkeirin",
-            "sourceName": "netkeirin",
-            "message": "GET https://keirin.netkeiba.com/news/news_rss.html returned HTTP 403."
-        }
-    ]
+    "checkedAt": "2026-12-23T10:45:12+09:00",
+    "failures": []
 }

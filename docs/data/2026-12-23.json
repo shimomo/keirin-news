@@ -2,6 +2,71 @@
     "date": "2026-12-23",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50822",
+            "title": "【川崎G3・総売上】65億3329万300円 目標を上回る/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50822",
+            "categories": [],
+            "publishedAt": "2026-12-23T10:45:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50827",
+            "title": "【川崎G3】AIはこう見た 決勝戦のレース評価/桜花賞・海老澤清杯",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50827",
+            "categories": [],
+            "publishedAt": "2026-12-23T10:30:00+09:00"
+        },
+        {
+            "source": "keirin-marche",
+            "sourceName": "けいりんマルシェ",
+            "id": "116309-20261223",
+            "title": "今年の目標だったヤンググランプリ出場！ レベルアップして臨む・谷内健太選手（京都・125期）",
+            "url": "https://keirin-marche.jp/enjoy/interview/introduction66/",
+            "categories": [],
+            "publishedAt": "2026-12-23T10:24:12+09:00"
+        },
+        {
+            "source": "omiya",
+            "sourceName": "大宮競輪",
+            "id": "15897-20261223",
+            "title": "＜12月29日・30日＞いわき平競輪「グランプリシリーズ」場外開催 ｲﾍﾞﾝﾄ情報",
+            "url": "https://www.keirin-saitama.jp/omiya/topics/20261229-30/",
+            "categories": [],
+            "publishedAt": "2026-12-23T10:20:27+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64570-20261223",
+            "title": "【ファンサービス】KEIRINグランプリ2026　オリジナルデザインプリッツ配布について",
+            "url": "https://www.tamano-keirin.jp/2026/12/23/%e3%80%90%e3%83%95%e3%82%a1%e3%83%b3%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%80%91keirin%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97%e3%83%aa2026%e3%80%80%e3%82%aa%e3%83%aa%e3%82%b8%e3%83%8a%e3%83%ab%e3%83%87/",
+            "categories": [
+                "NEWS"
+            ],
+            "publishedAt": "2026-12-23T10:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50824",
+            "title": "【小松島競輪・ミッドナイト】A級決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50824",
+            "categories": [],
+            "publishedAt": "2026-12-23T09:18:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50823",
+            "title": "【競輪予想】熊本競輪で山崎歩夢が復帰戦の完全優勝狙う 本日のイチオシは岸和田11R",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50823",
+            "categories": [],
+            "publishedAt": "2026-12-23T09:00:00+09:00"
+        },
+        {
             "source": "keirin-web",
             "sourceName": "月刊競輪WEB",
             "id": "8644-20261223",
@@ -204,6 +269,17 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e5%af%ba%e5%b4%8e%e3%80%80%ef%bc%94%e6%88%a6%e7%84%a1%e5%82%b7%e3%81%a7%ef%bd%87%e2%85%b2%ef%bc%92%ef%bd%96%e3%80%80%e5%b7%9d%e5%b4%8e%e7%ab%b6%e8%bc%aa%e3%80%8c%e6%a1%9c%e8%8a%b1%e8%b3%9e%e3%83%bb/",
             "categories": [],
             "publishedAt": "2026-12-23T00:00:13+09:00"
+        },
+        {
+            "source": "keirin.jp",
+            "sourceName": "KEIRIN.JP",
+            "id": "19772-20261223",
+            "title": "【月刊競輪WEB】KEIRINグランプリ2026直前展望など、新着記事配信中！",
+            "url": "https://keirin.jp/pc/topicsdetail?nnum=19772",
+            "categories": [
+                "月刊競輪"
+            ],
+            "publishedAt": "2026-12-23T00:00:00+09:00"
         }
     ]
 }
