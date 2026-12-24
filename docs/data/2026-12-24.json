@@ -2,6 +2,145 @@
     "date": "2026-12-24",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240001721",
+            "title": "【競輪】小原太樹「リベンジしたいですね」無念の地元G3から中1日で意欲の参戦／取手",
+            "url": "https://www.nikkansports.com/public_race/news/202612240001721.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-24T18:09:29+09:00"
+        },
+        {
+            "source": "matsusaka",
+            "sourceName": "松阪競輪",
+            "id": "6012-20261224",
+            "title": "1月自転車教室 開催日のお知らせ",
+            "url": "https://matsusaka-keirin.jp/new-post/matsusaka-bikeschool-2/",
+            "categories": [
+                "新着情報"
+            ],
+            "publishedAt": "2026-12-24T18:02:57+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240001745",
+            "title": "【競輪】酒井亜樹「キラキラしていてきれいで…うれしい」初参戦の当地で躍動する／平塚",
+            "url": "https://www.nikkansports.com/public_race/news/202612240001745.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-24T18:00:00+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "369",
+            "title": "【緊急のお知らせ】本日のナイター開催・場外発売・払戻　中止のお知らせ（18:00現在）",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/369",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2026-12-24T18:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240001407",
+            "title": "【競輪】開催中止に参加選手も「びっくりしました」練習もできず宿舎にUターン／岸和田",
+            "url": "https://www.nikkansports.com/public_race/news/202612240001407.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-24T16:14:57+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240001425",
+            "title": "【競輪】開催中止にベテラン選手はしみじみ「システム障害ってのは時代だよねぇ」／玉野",
+            "url": "https://www.nikkansports.com/public_race/news/202612240001425.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-24T16:13:51+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50855",
+            "title": "【取手競輪】初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50855",
+            "categories": [],
+            "publishedAt": "2026-12-24T15:22:00+09:00"
+        },
+        {
+            "source": "kishiwada",
+            "sourceName": "岸和田競輪",
+            "id": "3818-20261224",
+            "title": "高木真備presentsわんにゃんフェスティバル　開催！",
+            "url": "https://chalionkun.com/news/%e9%ab%98%e6%9c%a8%e7%9c%9f%e5%82%99presents%e3%82%8f%e3%82%93%e3%81%ab%e3%82%83%e3%82%93%e3%83%95%e3%82%a7%e3%82%b9%e3%83%86%e3%82%a3%e3%83%90%e3%83%ab%e3%80%80%e9%96%8b%e5%82%ac%ef%bc%81/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-24T15:18:09+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "370",
+            "title": "【12/28（月）▶30（水）】武雄競輪場内ファンサービス情報！",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/370",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2026-12-24T15:06:22+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240000586",
+            "title": "【競輪】車両情報システムサーバーへの不正アクセスで24日ミッドナイト競輪は中止／別府ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612240000586.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-24T12:15:12+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50836",
+            "title": "【KEIRINグランプリ2026】本命は誰だ!? 公式特設サイトでnetkeirinプレゼンツ「4人のグランプリ予想」を公開！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50836",
+            "categories": [],
+            "publishedAt": "2026-12-24T12:00:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "261485-20261224",
+            "title": "なんで上野に「いわきKEIRINグランプリ」の広告が？高校生と競輪場が紡いだ想い",
+            "url": "https://morecadence.jp/keirin/261485",
+            "categories": [
+                "競輪",
+                "road to GP2026",
+                "いわき平競輪場"
+            ],
+            "publishedAt": "2026-12-24T11:32:32+09:00"
+        },
+        {
+            "source": "jik",
+            "sourceName": "日本競輪選手養成所",
+            "id": "12740-20261224",
+            "title": "【トーナメント競走、その先へ】優勝しても、やるべきことは変わらない 新坂太佳子候補生",
+            "url": "https://keirin-jik.jp/article/12740/",
+            "categories": [],
+            "publishedAt": "2026-12-24T11:27:19+09:00"
+        },
+        {
             "source": "morecadence",
             "sourceName": "More CADENCE",
             "id": "261669-20261224",
@@ -149,7 +288,7 @@
             "categories": [
                 "競輪"
             ],
-            "publishedAt": "2026-12-24T08:46:00+09:00"
+            "publishedAt": "2026-12-24T08:48:00+09:00"
         },
         {
             "source": "beppu",
@@ -232,17 +371,6 @@
                 "お知らせ"
             ],
             "publishedAt": "2026-12-24T08:13:54+09:00"
-        },
-        {
-            "source": "takeo",
-            "sourceName": "武雄競輪",
-            "id": "369",
-            "title": "【緊急のお知らせ】本日のナイター開催・場外発売・払戻　中止のお知らせ",
-            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/369",
-            "categories": [
-                "INFO"
-            ],
-            "publishedAt": "2026-12-24T08:11:33+09:00"
         },
         {
             "source": "maebashi",
