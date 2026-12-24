@@ -2,6 +2,59 @@
     "date": "2026-12-25",
     "articles": [
         {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "615",
+            "title": "【お知らせ】１２月２５日（金）高松競輪場　場外発売中止・払戻のみ実施いたします。",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-615.html",
+            "categories": [
+                "イベント・キャンペーン"
+            ],
+            "publishedAt": "2026-12-25T05:20:53+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "614",
+            "title": "25日（金）の本場開催および場外発売の中止・順延のお知らせ",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-614.html",
+            "categories": [
+                "緊急のお知らせ"
+            ],
+            "publishedAt": "2026-12-25T05:18:19+09:00"
+        },
+        {
+            "source": "hakodate",
+            "sourceName": "函館競輪",
+            "id": "/information/2026/12/20261225-ab1f.html",
+            "title": "【お知らせ】2026年12月25日は、すべての開催を中止しております",
+            "url": "https://blog-hakodate-keirin.lekumo.biz/information/2026/12/20261225-ab1f.html",
+            "categories": [],
+            "publishedAt": "2026-12-25T05:00:00+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "606",
+            "title": "石原 颯選手優勝祝賀会 一般参加者募集のお知らせ",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-606.html",
+            "categories": [
+                "イベント・キャンペーン"
+            ],
+            "publishedAt": "2026-12-25T02:00:06+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "605",
+            "title": "高松競輪場再整備事業に伴う飲食売店業務委託に関わる公募の実施について",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-605.html",
+            "categories": [
+                "イベント・キャンペーン"
+            ],
+            "publishedAt": "2026-12-25T01:00:07+09:00"
+        },
+        {
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "810045-20261225",
