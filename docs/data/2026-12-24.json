@@ -4,6 +4,232 @@
         {
             "source": "nikkansports",
             "sourceName": "日刊スポーツ",
+            "id": "202612240002357",
+            "title": "【競輪】不正アクセスで24日は開催中止　25日はナイターまで中止でミッドナイト開催は同日判断",
+            "url": "https://www.nikkansports.com/public_race/news/202612240002357.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-24T22:36:40+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240002355",
+            "title": "【競輪】車両情報システムサーバーへの不正アクセスで全８場開催中止　25日もナイターまで中止",
+            "url": "https://www.nikkansports.com/public_race/news/202612240002355.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-24T22:32:33+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50857",
+            "title": "【競輪】25日も開催順延・打ち切りに JKAが発表 不正アクセスによる情報漏洩の可能性を調査中",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50857",
+            "categories": [],
+            "publishedAt": "2026-12-24T21:55:00+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "22048-20261224",
+            "title": "『ＲＣ×ＨＰＣＪＣ×平塚ナナ杯［FⅠ］』前検日取材",
+            "url": "https://www.shonanbank.com/blog/20261224/",
+            "categories": [
+                "バンクレポート"
+            ],
+            "publishedAt": "2026-12-24T21:46:07+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21167-20261224",
+            "title": "【12/25（金）　場外発売中止のお知らせ】",
+            "url": "https://hiroshima-keirin.com/2026/12/24/%e3%80%9012-25%ef%bc%88%e9%87%91%ef%bc%89%e3%80%80%e5%a0%b4%e5%a4%96%e7%99%ba%e5%a3%b2%e4%b8%ad%e6%ad%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91/",
+            "categories": [
+                "その他"
+            ],
+            "publishedAt": "2026-12-24T21:18:54+09:00"
+        },
+        {
+            "source": "matsudo",
+            "sourceName": "松戸競輪",
+            "id": "26410-20261224",
+            "title": "場外発売中止のお知らせ",
+            "url": "https://www.matsudokeirin.jp/news-cat/%e5%a0%b4%e5%a4%96%e7%99%ba%e5%a3%b2%e4%b8%ad%e6%ad%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-24T21:14:11+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64633-20261224",
+            "title": "１２月２５日の玉野競輪営業中止、玉野本場開催打ち切りについて",
+            "url": "https://www.tamano-keirin.jp/2026/12/24/%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%92%ef%bc%95%e6%97%a5%e3%81%ae%e7%8e%89%e9%87%8e%e7%ab%b6%e8%bc%aa%e5%96%b6%e6%a5%ad%e4%b8%ad%e6%ad%a2%e3%80%81%e7%8e%89%e9%87%8e%e6%9c%ac%e5%a0%b4%e9%96%8b%e5%82%ac/",
+            "categories": [
+                "NEWS"
+            ],
+            "publishedAt": "2026-12-24T21:00:00+09:00"
+        },
+        {
+            "source": "yokkaichi",
+            "sourceName": "四日市競輪",
+            "id": "40512-20261224",
+            "title": "【重要】12月25日の場外発売について",
+            "url": "https://yokkaichikeirin.com/40512/",
+            "categories": [
+                "お知らせ",
+                "レース"
+            ],
+            "publishedAt": "2026-12-24T20:50:51+09:00"
+        },
+        {
+            "source": "matsusaka",
+            "sourceName": "松阪競輪",
+            "id": "6028-20261224",
+            "title": "12月25日場外発売中止のお知らせ",
+            "url": "https://matsusaka-keirin.jp/new-post/1225hatubaityuusi/",
+            "categories": [
+                "新着情報"
+            ],
+            "publishedAt": "2026-12-24T20:49:03+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "22047-20261224",
+            "title": "12/25(金)開催中止について",
+            "url": "https://www.shonanbank.com/news/20261224/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-24T20:31:23+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240002197",
+            "title": "【競輪】柳沢達也は最後までもがき続け…希望をつなぐ「走って終わりたい」／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612240002197.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-24T20:22:44+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "20660-20261224",
+            "title": "湘南バンクレポート『ＲＣ×ＨＰＣＪＣ×平塚ナナ杯［FⅠ］』前検日取材を更新しました",
+            "url": "https://www.shonanbank.com/news/%e6%b9%98%e5%8d%97%e3%83%90%e3%83%b3%e3%82%af%e3%83%ac%e3%83%9d%e3%83%bc%e3%83%88%e3%80%8e%e6%b9%98%e5%8d%97%e3%83%80%e3%83%bc%e3%83%93%e3%83%bc%ef%bc%88%e7%ac%ac80%e5%9b%9e%e6%97%a5%e6%9c%ac%e9%81%b8/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-24T20:20:24+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612240002207",
+            "title": "【競輪】Ｇ戦線100勝の広川貞治は今年限りで引退　ラスト疾走で完全燃焼／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612240002207.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-24T20:17:24+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13725-20261224",
+            "title": "選手インタビュー（初日）を更新しました。",
+            "url": "https://www.shonanbank.com/news/2024p1-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-24T20:10:45+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "14434-20261224",
+            "title": "選手コメント（前検日）を更新しました",
+            "url": "https://www.shonanbank.com/news/comment/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-24T20:00:12+09:00"
+        },
+        {
+            "source": "sasebo",
+            "sourceName": "佐世保競輪",
+            "id": "112556-20261224",
+            "title": "【12月25日　場外発売中止について】",
+            "url": "https://www.sasebokeirin.jp/112556",
+            "categories": [
+                "TOPICS"
+            ],
+            "publishedAt": "2026-12-24T19:51:43+09:00"
+        },
+        {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7259-20261224",
+            "title": "【お知らせ】開催順延に伴う場外発売の休止について【2026年12月25日（金）】",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e9%96%8b%e5%82%ac%e9%a0%86%e5%bb%b6%e3%81%ab%e4%bc%b4%e3%81%86%e5%a0%b4%e5%a4%96%e7%99%ba%e5%a3%b2%e3%81%ae%e4%bc%91%e6%ad%a2%e3%81%ab%e3%81%a4/",
+            "categories": [
+                "お知らせ",
+                "システム",
+                "中止",
+                "全国",
+                "場外発売",
+                "打ち切り",
+                "順延"
+            ],
+            "publishedAt": "2026-12-24T19:48:39+09:00"
+        },
+        {
+            "source": "aomori",
+            "sourceName": "青森競輪",
+            "id": "12759-20261224",
+            "title": "【重要】１２月２５日（金）の場外発売中止について",
+            "url": "https://aomorikeirin.com/news/info/most_important_1225/",
+            "categories": [
+                "お知らせ",
+                "重要"
+            ],
+            "publishedAt": "2026-12-24T19:36:44+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "371",
+            "title": "【中止・打ち切り】12/24（木）FⅡナイター(最終日)中止・打ち切りについて（19：30更新）",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/371",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2026-12-24T19:30:00+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "369",
+            "title": "【緊急のお知らせ】本日のナイター開催・場外発売・払戻　中止のお知らせ（19:00現在）",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/369",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2026-12-24T19:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
             "id": "202612240001721",
             "title": "【競輪】小原太樹「リベンジしたいですね」無念の地元G3から中1日で意欲の参戦／取手",
             "url": "https://www.nikkansports.com/public_race/news/202612240001721.html",
@@ -31,17 +257,6 @@
             "url": "https://www.nikkansports.com/public_race/news/202612240001745.html",
             "categories": [
                 "競輪"
-            ],
-            "publishedAt": "2026-12-24T18:00:00+09:00"
-        },
-        {
-            "source": "takeo",
-            "sourceName": "武雄競輪",
-            "id": "369",
-            "title": "【緊急のお知らせ】本日のナイター開催・場外発売・払戻　中止のお知らせ（18:00現在）",
-            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/369",
-            "categories": [
-                "INFO"
             ],
             "publishedAt": "2026-12-24T18:00:00+09:00"
         },
@@ -271,7 +486,7 @@
             "source": "aomori",
             "sourceName": "青森競輪",
             "id": "12748-20261224",
-            "title": "【重要】本日の場外発売中止について",
+            "title": "【重要】１２月２４日（木）の場外発売中止について",
             "url": "https://aomorikeirin.com/news/info/most_important/",
             "categories": [
                 "お知らせ",
