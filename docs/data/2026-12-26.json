@@ -1,0 +1,36 @@
+{
+    "date": "2026-12-26",
+    "articles": [
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260000013",
+            "title": "【競輪】柳沢達也は５着で「劇的に苦しくなった」残り２走の完全燃焼誓う／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260000013.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T00:59:35+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "619",
+            "title": "１２月２６日（土）場外発売およびガールズカレンダー配布のお知らせ",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-619.html",
+            "categories": [
+                "緊急のお知らせ"
+            ],
+            "publishedAt": "2026-12-26T00:01:00+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "810153-20261226",
+            "title": "岸和田競輪　中止打ち切り",
+            "url": "https://keirinsponichi.jp/keirin_news/%e5%b2%b8%e5%92%8c%e7%94%b0%e7%ab%b6%e8%bc%aa%e3%80%80%e4%b8%ad%e6%ad%a2%e6%89%93%e3%81%a1%e5%88%87%e3%82%8a/",
+            "categories": [],
+            "publishedAt": "2026-12-26T00:00:07+09:00"
+        }
+    ]
+}

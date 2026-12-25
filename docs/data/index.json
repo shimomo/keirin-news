@@ -1,5 +1,6 @@
 {
     "dates": [
+        "2026-12-26",
         "2026-12-25",
         "2026-12-24",
         "2026-12-23",
@@ -891,12 +892,12 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-25T18:32:12+09:00",
+    "checkedAt": "2026-12-26T01:51:17+09:00",
     "failures": [
         {
             "source": "keirin.jp",
             "sourceName": "KEIRIN.JP",
-            "message": "GET https://keirin.jp/pc/topicslist?skbn=1&scym=202612&cgcd=&nxtp=1 returned HTTP 500."
+            "message": "PJ1001json was not found."
         }
     ]
 }
