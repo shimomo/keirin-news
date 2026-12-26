@@ -2,6 +2,167 @@
     "date": "2026-12-26",
     "articles": [
         {
+            "source": "chiba",
+            "sourceName": "PIST6（千葉）",
+            "id": "10618-20261226",
+            "title": "【PIST6サイクルダンジョン レベルアップSTAGE】開催！〈2027/1/10〉",
+            "url": "https://chiba.pist6.com/news/10618.html",
+            "categories": [
+                "イベント",
+                "ピックアップ"
+            ],
+            "publishedAt": "2026-12-26T18:04:17+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50863",
+            "title": "【KEIRINグランプリ2026予想】『Odds』作者・石渡治先生が描くいわき平GPの妄想展望「ワッキーがんばれ！」 /無料で予想が見られるポイントプレゼント",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50863",
+            "categories": [],
+            "publishedAt": "2026-12-26T18:00:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21197-20261226",
+            "title": "12月30日（水）場外発売日　公共交通機関ご利用のお願いと駐車場について",
+            "url": "https://hiroshima-keirin.com/2026/12/26/1230/",
+            "categories": [
+                "その他"
+            ],
+            "publishedAt": "2026-12-26T17:41:55+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50885",
+            "title": "【前橋競輪・ガールズ】北岡マリア「ここで良い走りをして、来年に向けていいスタートを切りたい」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50885",
+            "categories": [],
+            "publishedAt": "2026-12-26T17:29:00+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "13674-20261226",
+            "title": "前橋競輪 オッズPARK超チケチャレ杯 (ＦⅡ ナイター ♥) Ａ級初日特選出場選手前検日インタビュー",
+            "url": "https://www.maebashi-keirin.jp/news/news-13674/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-26T17:09:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50883",
+            "title": "【松戸競輪・ミッドナイト】A級初日特選インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50883",
+            "categories": [],
+            "publishedAt": "2026-12-26T17:06:00+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14021-20261226",
+            "title": "【ご応募はこちらから】12/27～12/29 オッズPARK超チケチャレ杯 (ＦⅡ ナイター♥) 視聴者プレゼントのご案内！",
+            "url": "https://www.maebashi-keirin.jp/news/news-14021/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-26T16:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50878",
+            "title": "【前橋競輪・ナイター】今節のレース展望！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50878",
+            "categories": [],
+            "publishedAt": "2026-12-26T15:19:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50877",
+            "title": "【前橋競輪・ナイター】A級特選インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50877",
+            "categories": [],
+            "publishedAt": "2026-12-26T14:52:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260000772",
+            "title": "【競輪】小雪舞う中、久保田智之が突っ張り先行で快勝「自分のレースはできています」／佐世保",
+            "url": "https://www.nikkansports.com/public_race/news/202612260000772.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-26T14:38:04+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64578-20261226",
+            "title": "高松市営in玉野競輪（FⅡミッドナイト）ミッドナイトフィナーレ　年末年始はチャリロト杯",
+            "url": "https://www.tamano-keirin.jp/holding/%e9%ab%98%e6%9d%be%e5%b8%82%e5%96%b6in%e7%8e%89%e9%87%8e%e7%ab%b6%e8%bc%aa%ef%bc%88f%e2%85%b1%e3%83%9f%e3%83%83%e3%83%89%e3%83%8a%e3%82%a4%e3%83%88%ef%bc%89%e3%83%9f%e3%83%83%e3%83%89%e3%83%8a-2/",
+            "categories": [
+                "開催情報"
+            ],
+            "publishedAt": "2026-12-26T14:17:45+09:00"
+        },
+        {
+            "source": "yokkaichi",
+            "sourceName": "四日市競輪",
+            "id": "40525-20261226",
+            "title": "１２月２８日（月）場外発売内容の変更について（12/26）",
+            "url": "https://yokkaichikeirin.com/40525/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-26T13:50:20+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50870",
+            "title": "【厳選ナイター&ミッド】平塚7Rの酒井亜樹(18:19発走)ら「車券の軸しっかり」の5戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50870",
+            "categories": [],
+            "publishedAt": "2026-12-26T12:30:00+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21170-20261226",
+            "title": "【イベント】12月30日（水）「ファン感謝祭2026」開催のお知らせ",
+            "url": "https://hiroshima-keirin.com/2026/12/26/event1230/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-26T12:27:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50875",
+            "title": "【寺内大吉記念杯競輪 韋駄天賞】今節のレース展望！/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50875",
+            "categories": [],
+            "publishedAt": "2026-12-26T11:53:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50874",
+            "title": "【寺内大吉記念杯競輪 仁王賞】今節のレース展望！/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50874",
+            "categories": [],
+            "publishedAt": "2026-12-26T11:42:00+09:00"
+        },
+        {
             "source": "hiroshima",
             "sourceName": "広島競輪",
             "id": "21191-20261226",
@@ -90,6 +251,17 @@
             "url": "https://blog-hakodate-keirin.lekumo.biz/information/2026/12/1226-6781.html",
             "categories": [],
             "publishedAt": "2026-12-26T09:04:07+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "11848-20261226",
+            "title": "【静岡競輪】「CTCなら３分前まで買える杯」（ＦⅠ・ガールズ）",
+            "url": "https://www.shizuoka38.jp/information/11848",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-26T09:00:39+09:00"
         },
         {
             "source": "beppu",
