@@ -2,6 +2,116 @@
     "date": "2026-12-26",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260002180",
+            "title": "【競輪】松本充生が価値ある勝利で望みつなぐ「もう１日ある。気を緩めずに」／西武園ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260002180.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T23:26:55+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260002174",
+            "title": "【競輪】森佑樹が開幕戦を勝利「２日間の順延で疲れはまったくない」／松阪ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260002174.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T23:26:30+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260002156",
+            "title": "【競輪】宮本寛大は反省を口にするも「仕掛けた感じは良かったし軽さもあった」／松阪ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260002156.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T23:07:29+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260002145",
+            "title": "【競輪】九州トリオで4R上位独占　２着松岡孝高は「練習はやってますもん」／別府ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260002145.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T22:59:11+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001987",
+            "title": "【競輪】小山峻汰は１着にも内容に不満顔「競りに来てくれているのに先行しないと…」別府ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260001987.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T21:57:58+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001750",
+            "title": "【競輪】復帰戦の山口留稀哉が内容ある走りを披露「寒い時期は苦手だし克服しないと」／平塚",
+            "url": "https://www.nikkansports.com/public_race/news/202612260001750.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-26T20:12:40+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001711",
+            "title": "【競輪】山内大作がラストラン「諦めてはいないし最後の最後まで頑張りたい」／松戸ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260001711.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T20:11:42+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001701",
+            "title": "【競輪】藤田晃英は70点超えに懸命「頑張る。だけど、力まずにいかないと」／松戸ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260001701.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T19:35:45+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001658",
+            "title": "【競輪】奥出健士郎がフレームを替えて急上昇「自転車が進んで力が逃げていかない」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260001658.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T19:34:42+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001649",
+            "title": "【競輪】前場所Vの疋田力也が上昇カーブ「感覚も自転車も良かった」／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612260001649.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-26T19:32:14+09:00"
+        },
+        {
             "source": "chiba",
             "sourceName": "PIST6（千葉）",
             "id": "10618-20261226",
