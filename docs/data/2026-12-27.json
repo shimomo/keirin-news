@@ -2,6 +2,70 @@
     "date": "2026-12-27",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612270002540",
+            "title": "【競輪】ぐっすり眠った藤縄洋介が３番手から伸びて１着　26年ラストも飾る／松阪ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612270002540.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-27T23:52:44+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612270002537",
+            "title": "【競輪】長田彰人が楽々差し切り今年２勝目「子どもたちにいいプレゼント」／松阪ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612270002537.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-27T23:48:46+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612270002532",
+            "title": "【競輪】榎本光男が咽頭がんからの復帰後初白星「いい薬になる」／松戸ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612270002532.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-27T23:38:02+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612270002513",
+            "title": "【競輪】太田瑛美はバンクの重さ感じながらも勝ち切る　予２で連勝突破狙う／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612270002513.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-27T23:20:15+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612270002520",
+            "title": "【競輪】伊藤梨里花は愛着ある地で豪快まくりで初勝利に笑顔　反省も忘れず／岐阜ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612270002520.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-27T23:19:56+09:00"
+        },
+        {
+            "source": "seibuen",
+            "sourceName": "西武園競輪",
+            "id": "17157-20261227",
+            "title": "西武園競輪ミッドナイト 成績表",
+            "url": "https://www.keirin-saitama.jp/seibuen/topics/20261225-27result/",
+            "categories": [],
+            "publishedAt": "2026-12-27T22:52:22+09:00"
+        },
+        {
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "810489-20261227",
