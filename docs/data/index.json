@@ -893,17 +893,12 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-27T09:03:36+09:00",
+    "checkedAt": "2026-12-27T15:34:44+09:00",
     "failures": [
         {
             "source": "keirin.jp",
             "sourceName": "KEIRIN.JP",
             "message": "PJ1001json was not found."
-        },
-        {
-            "source": "takamatsu",
-            "sourceName": "高松競輪",
-            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
         }
     ]
 }

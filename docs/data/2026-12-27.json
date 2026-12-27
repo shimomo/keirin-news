@@ -2,6 +2,156 @@
     "date": "2026-12-27",
     "articles": [
         {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "87",
+            "title": "【12/28日（月）】武雄FⅠタケマルナイトレース「オッズPARK超チケチャレ杯」１日目（初日！）出走表＆予想情報&ライブ放送",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/87",
+            "categories": [
+                "RACE"
+            ],
+            "publishedAt": "2026-12-27T15:30:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50718",
+            "title": "【寺内大吉記念杯 仁王賞 予想】6連勝中！ 年末・地元Vに挑む新田祐大の近況成績を徹底分析/KEIRINグランプリシリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50718",
+            "categories": [],
+            "publishedAt": "2026-12-27T14:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50896",
+            "title": "【競輪】不正アクセス調査で「KEIRIN.JP」のサービス停止継続 KEIRINグランプリ2026シリーズ期間も対象",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50896",
+            "categories": [],
+            "publishedAt": "2026-12-27T13:50:00+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13725-20261227",
+            "title": "選手インタビュー（2日目）を更新しました。",
+            "url": "https://www.shonanbank.com/news/2024p1-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-27T13:00:45+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12190-20261227",
+            "title": "KEIRINグランプリ2026シリーズ　場外発売に関するお知らせ外向発売所閉鎖・座席指定券について",
+            "url": "https://www.shizuoka38.jp/information/12190",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-27T12:24:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50717",
+            "title": "【寺内大吉記念杯 韋駄天賞 予想】好調・清水裕友は目標不在でも強い！ /KEIRINグランプリシリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50717",
+            "categories": [],
+            "publishedAt": "2026-12-27T12:00:00+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14241-20261227",
+            "title": "平山信一の「今日のひとりごと。」vol.161",
+            "url": "https://www.maebashi-keirin.jp/caster/hirayama_blog/14241/",
+            "categories": [
+                "ブログ",
+                "平山信一"
+            ],
+            "publishedAt": "2026-12-27T11:34:03+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "262012-20261227",
+            "title": "スキマスイッチが楽曲提供 競輪ブランド新CM『選手が近いから』篇 2026年12月31日より放映開始",
+            "url": "https://morecadence.jp/keirin/262012",
+            "categories": [
+                "競輪",
+                "JKA"
+            ],
+            "publishedAt": "2026-12-27T10:50:14+09:00"
+        },
+        {
+            "source": "kishiwada",
+            "sourceName": "岸和田競輪",
+            "id": "3870-20261227",
+            "title": "KEIRINグランプリ2026予想会！",
+            "url": "https://chalionkun.com/news/keirin%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97%e3%83%aa2026%e4%ba%88%e6%83%b3%e4%bc%9a%ef%bc%81/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-27T10:11:36+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001966",
+            "title": "【競輪】テクニックの古性、大躍進の犬伏、２度目の山口／GP選手紹介",
+            "url": "https://www.nikkansports.com/public_race/news/202612260001966.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-27T10:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001967",
+            "title": "【競輪】復調の真杉、仕掛ける石原、今年に懸ける松浦／GP選手紹介",
+            "url": "https://www.nikkansports.com/public_race/news/202612260001967.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-27T10:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612260001968",
+            "title": "【競輪】関東のエース吉田、集大成の深谷、随一脚力の脇本／GP選手紹介",
+            "url": "https://www.nikkansports.com/public_race/news/202612260001968.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-27T10:00:00+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "204",
+            "title": "【12/28（月）▶30（水）】タケマルナイトレース「オッズPARK超チケチャレ杯」 番組視聴者プレゼント！",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/204",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2026-12-27T10:00:00+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "370",
+            "title": "【12/28（月）▶30（水）】武雄競輪場内ファンサービス情報！",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/370",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2026-12-27T09:30:00+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50894",
@@ -73,6 +223,17 @@
                 "緊急のお知らせ"
             ],
             "publishedAt": "2026-12-27T00:01:00+09:00"
+        },
+        {
+            "source": "kawasaki",
+            "sourceName": "川崎競輪",
+            "id": "/info/info_2026122701.html",
+            "title": "12月28日（月）の発売場変更について",
+            "url": "https://www.kawasakikeirin.com/info/info_2026122701.html",
+            "categories": [
+                "info"
+            ],
+            "publishedAt": "2026-12-27T00:00:00+09:00"
         }
     ]
 }
