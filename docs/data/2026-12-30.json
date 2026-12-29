@@ -11,6 +11,44 @@
                 "RACE"
             ],
             "publishedAt": "2026-12-30T22:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50869",
+            "title": "【KEIRINグランプリ2026予想】犬伏はチャンスをモノにできるのか!? 山口の単騎成績は意外にも… / GP出場メンバーの位置別成績データ分析",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50869",
+            "categories": [],
+            "publishedAt": "2026-12-30T06:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002108",
+            "title": "【競輪】今年のGPは石原颯が鍵を握る　先行しか頭にないのだろう／ヤマコウ",
+            "url": "https://www.nikkansports.com/public_race/keirin/yamakou/news/202612290002108.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-30T05:00:00+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811035-20261230",
+            "title": "水菜　史上初年間無敗女王　いわきガールズＧＰ",
+            "url": "https://keirinsponichi.jp/keirin_news/%e6%b0%b4%e8%8f%9c%e3%80%80%e5%8f%b2%e4%b8%8a%e5%88%9d%e5%b9%b4%e9%96%93%e7%84%a1%e6%95%97%e5%a5%b3%e7%8e%8b%e3%80%80%e3%81%84%e3%82%8f%e3%81%8d%e3%82%ac%e3%83%bc%e3%83%ab%e3%82%ba%ef%bd%87%ef%bd%90/",
+            "categories": [],
+            "publishedAt": "2026-12-30T00:05:07+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811040-20261230",
+            "title": "【いわき平ＧＰ２日目】出来事",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%ef%bd%87%ef%bd%90%ef%bc%92%e6%97%a5%e7%9b%ae%e3%80%91%e5%87%ba%e6%9d%a5%e4%ba%8b/",
+            "categories": [],
+            "publishedAt": "2026-12-30T00:01:35+09:00"
         }
     ]
 }
