@@ -2,6 +2,442 @@
     "date": "2026-12-29",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002268",
+            "title": "【競輪】小林健が日浅保幸の番手から1着「何十回も連係しているし走り方も分かっている」／武雄",
+            "url": "https://www.nikkansports.com/public_race/news/202612290002268.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-29T21:55:03+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13725-20261229",
+            "title": "選手インタビュー（初日）を更新しました。",
+            "url": "https://www.shonanbank.com/news/2024p1-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T21:40:45+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002210",
+            "title": "【競輪】白井優太朗はやる気十分「師匠の吉本哲郎さんがいるので貢献できるように」／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612290002210.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-29T21:35:32+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002205",
+            "title": "【競輪】竹野百香の敵は冷え込み？「寒さで体が思うように動かない」／名古屋",
+            "url": "https://www.nikkansports.com/public_race/news/202612290002205.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-29T21:28:42+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002213",
+            "title": "【競輪】佐藤魁皇は前回準Vの勢いに乗る「レースの流れに乗っていけるように」／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612290002213.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-29T21:25:32+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002202",
+            "title": "【競輪】福田海響は特昇後も自分のスタイルを貫く「やることは変わらずです」／平塚ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612290002202.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-29T21:21:50+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002196",
+            "title": "【競輪】川上いちごは試行錯誤中も気持ちは前向きだ／平塚ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612290002196.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-29T21:20:27+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002149",
+            "title": "【競輪】４度目Ｖ狙った児玉碧衣は５着「ここに向けてやってきた中での結果」／いわき平GGP",
+            "url": "https://www.nikkansports.com/public_race/news/202612290002149.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-29T20:31:36+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "263273-20261229",
+            "title": "【KEIRINグランプリ2026】熱のこもった声援を前に 各々が決戦前の時間を過ごす／本番直前の選手コメント",
+            "url": "https://morecadence.jp/keirin/263273",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "古性優作",
+                "吉田拓矢",
+                "山口拳矢",
+                "松浦悠士",
+                "深谷知広",
+                "犬伏湧也",
+                "眞杉匠",
+                "石原颯",
+                "脇本雄太"
+            ],
+            "publishedAt": "2026-12-29T20:29:15+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290002100",
+            "title": "【競輪】佐藤水菜が圧勝で２年連続年間グランプリスラム達成／いわき平GGP",
+            "url": "https://www.nikkansports.com/public_race/news/202612290002100.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-29T20:16:10+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "14434-20261229",
+            "title": "選手コメント（前検日）を更新しました",
+            "url": "https://www.shonanbank.com/news/comment/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T20:00:12+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13661-20261229",
+            "title": "出走表PDF（初日）を更新しました",
+            "url": "https://www.shonanbank.com/news/20260619-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T19:53:20+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "20956-20261229",
+            "title": "平塚競輪平塚競輪ＦⅡミッドナイト 「MNF（ミッドナイトフィナーレ）前検日コメントならウィンチケット杯」 視聴者プレゼント！",
+            "url": "https://www.shonanbank.com/news/20261127-2/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T19:44:01+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50505",
+            "title": "【ガールズグランプリ2026】佐藤水菜が2年連続の年間グランプリスラム達成！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50505",
+            "categories": [],
+            "publishedAt": "2026-12-29T19:40:00+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13559-20261229",
+            "title": "開催情報を更新しました",
+            "url": "https://www.shonanbank.com/news/kaisaijyouhou/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T19:13:05+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64663-20261229",
+            "title": "１２月３０日(ミッドナイトフィナーレ　年末年始はチャリロト杯・F２ミッドナイト・高松市主催)",
+            "url": "https://www.tamano-keirin.jp/preexamination/%ef%bc%91%ef%bc%92%e6%9c%88%ef%bc%93%ef%bc%90%e6%97%a5%e3%83%9f%e3%83%83%e3%83%89%e3%83%8a%e3%82%a4%e3%83%88%e3%83%95%e3%82%a3%e3%83%8a%e3%83%bc%e3%83%ac%e3%80%80%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b/",
+            "categories": [
+                "前検インタビュー"
+            ],
+            "publishedAt": "2026-12-29T19:04:55+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "50613-20261229",
+            "title": "【イベント】2027年1月のスケジュール",
+            "url": "https://nagoyakeirin.com/50613/?utm_source=rss&utm_medium=rss&utm_campaign=50613",
+            "categories": [
+                "イベント",
+                "最新情報"
+            ],
+            "publishedAt": "2026-12-29T19:01:54+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811033-20261229",
+            "title": "【稔真チェック】いわき平競輪「ガールズグランプリ2026」を振り返る（29日・11Ｒ）",
+            "url": "https://keirinsponichi.jp/keirin_news/20261229keiringp-yoshioka/",
+            "categories": [],
+            "publishedAt": "2026-12-29T19:00:08+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50988",
+            "title": "【ガールズグランプリ2026】優勝インタビュー 佐藤水菜「みんなが納得するレースを」/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50988",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:55:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50986",
+            "title": "【ガールズグランプリ2026】2、3着インタビュー/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50986",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:50:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50984",
+            "title": "【寺内大吉記念杯競輪 韋駄天賞】山崎芳仁と成田和也が決勝進出！脇本勇希との連係表明も…「お前が番手だろう」「成田さんが番手！」/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50984",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:43:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50983",
+            "title": "【寺内大吉記念杯競輪 韋駄天賞】決勝(韋駄天賞)インタビュー/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50983",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:32:00+09:00"
+        },
+        {
+            "source": "komatsushima",
+            "sourceName": "小松島競輪",
+            "id": "62243-20261229",
+            "title": "スピードチャンネル・スカパー杯（FⅠ）開催のお知らせ",
+            "url": "https://www.komatsushimakeirin.com/2026/12/29/info_r8_15_1_f1/",
+            "categories": [
+                "INFO",
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T18:30:13+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50981",
+            "title": "【ガールズグランプリ2026】4〜7着レース後コメント/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50981",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:25:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50980",
+            "title": "【寺内大吉記念杯競輪 仁王賞】決勝(仁王賞)インタビュー/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50980",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:18:00+09:00"
+        },
+        {
+            "source": "keirin-marche",
+            "sourceName": "けいりんマルシェ",
+            "id": "116393-20261229",
+            "title": "佐藤水菜選手が連覇！2年連続の“年間グランプリスラム”を達成！ 『ガールズグランプリ2026』結果",
+            "url": "https://keirin-marche.jp/watch/race/race633/",
+            "categories": [],
+            "publishedAt": "2026-12-29T18:13:49+09:00"
+        },
+        {
+            "source": "komatsushima",
+            "sourceName": "小松島競輪",
+            "id": "62238-20261229",
+            "title": "スピードチャンネル・スカパー杯（FⅠ）プレゼントキャンペーン！",
+            "url": "https://www.komatsushimakeirin.com/2026/12/29/campaign_r8_15_1_f1/",
+            "categories": [
+                "INFO",
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T17:39:05+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50977",
+            "title": "【立川競輪】今回でラストランを迎える廣川貞治「最後まで勉強するところが出てくるね(笑)」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50977",
+            "categories": [],
+            "publishedAt": "2026-12-29T17:35:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50975",
+            "title": "【玉野競輪・ミッドナイト】A級初日特選インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50975",
+            "categories": [],
+            "publishedAt": "2026-12-29T17:24:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50509",
+            "title": "KEIRINグランプリ2026（前検日）レポート【出場9選手の前検日・公開練習後コメント】",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50509",
+            "categories": [],
+            "publishedAt": "2026-12-29T17:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50972",
+            "title": "【KEIRINグランプリ2026】公開練習で大暴れ？縦横無尽に場内をわかせた眞杉匠「惑わせちゃうかな(笑)」/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50972",
+            "categories": [],
+            "publishedAt": "2026-12-29T17:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50969",
+            "title": "【ガールズグランプリ2026結果】佐藤水菜が連覇！2着に尾崎睦、3連単は5,950円/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50969",
+            "categories": [],
+            "publishedAt": "2026-12-29T16:39:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290001151",
+            "title": "【競輪】新人・田崎隼翔が同期の大村涼兼をライバル視　決勝は「乗り越えたい」／立川",
+            "url": "https://www.nikkansports.com/public_race/news/202612290001151.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-29T16:10:21+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "69144-20261229",
+            "title": "ＫＥＩＲＩＮグランプリ特集 ①",
+            "url": "https://kyoto-mukomachikeirin.com/69144/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T16:10:05+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "69139-20261229",
+            "title": "ＫＥＩＲＩＮグランプリ特集 ②",
+            "url": "https://kyoto-mukomachikeirin.com/69139/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T16:05:14+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "69150-20261229",
+            "title": "ＫＥＩＲＩＮグランプリ特集 ③",
+            "url": "https://kyoto-mukomachikeirin.com/69150/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T16:04:26+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "70251-20261229",
+            "title": "はずれ無し！「新春ラッキーカード」配布のお知らせ",
+            "url": "https://kyoto-mukomachikeirin.com/70251/",
+            "categories": [
+                "イベント",
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-29T16:00:14+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "70257-20261229",
+            "title": "お正月 先着ファンサービスのご案内",
+            "url": "https://kyoto-mukomachikeirin.com/70257/",
+            "categories": [
+                "お知らせ",
+                "イベント"
+            ],
+            "publishedAt": "2026-12-29T15:55:45+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50968",
+            "title": "【寺内大吉記念杯競輪 仁王賞】中村嶺央が連勝突破！ 決勝は「競輪人生のきっかけにしたい」/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50968",
+            "categories": [],
+            "publishedAt": "2026-12-29T15:32:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612290001038",
+            "title": "【競輪】逃げにこだわる辻田祥大「Ａ級でいるうちは徹底先行でやろうと思っています」／奈良",
+            "url": "https://www.nikkansports.com/public_race/news/202612290001038.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-29T14:40:09+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64664-20261229",
+            "title": "【ファンサービス】年越しそば・あん餅雑煮引換券配布について",
+            "url": "https://www.tamano-keirin.jp/2026/12/29/%e3%80%90%e3%83%95%e3%82%a1%e3%83%b3%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%80%91%e5%b9%b4%e8%b6%8a%e3%81%97%e3%81%9d%e3%81%b0%e3%83%bb%e3%81%82%e3%82%93%e9%a4%85%e9%9b%91%e7%85%ae%e5%bc%95%e6%8f%9b/",
+            "categories": [
+                "NEWS"
+            ],
+            "publishedAt": "2026-12-29T14:00:13+09:00"
+        },
+        {
             "source": "mukomachi",
             "sourceName": "京都向日町競輪",
             "id": "70264-20261229",
@@ -32,30 +468,6 @@
             "publishedAt": "2026-12-29T12:30:00+09:00"
         },
         {
-            "source": "mukomachi",
-            "sourceName": "京都向日町競輪",
-            "id": "70257-20261229",
-            "title": "お正月 先着ファンサービスのご案内",
-            "url": "https://kyoto-mukomachikeirin.com/70257/",
-            "categories": [
-                "お知らせ",
-                "イベント"
-            ],
-            "publishedAt": "2026-12-29T12:14:45+09:00"
-        },
-        {
-            "source": "mukomachi",
-            "sourceName": "京都向日町競輪",
-            "id": "70251-20261229",
-            "title": "はずれ無し！「新春ラッキーカード」配布のお知らせ",
-            "url": "https://kyoto-mukomachikeirin.com/70251/",
-            "categories": [
-                "イベント",
-                "お知らせ"
-            ],
-            "publishedAt": "2026-12-29T12:11:14+09:00"
-        },
-        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "50886",
@@ -81,17 +493,6 @@
             "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50929",
             "categories": [],
             "publishedAt": "2026-12-29T10:15:00+09:00"
-        },
-        {
-            "source": "takeo",
-            "sourceName": "武雄競輪",
-            "id": "87",
-            "title": "【12/29日（火）】武雄FⅠタケマルナイトレース「オッズPARK超チケチャレ杯」２日目　出走表＆予想情報&ライブ放送",
-            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/87",
-            "categories": [
-                "RACE"
-            ],
-            "publishedAt": "2026-12-29T10:00:00+09:00"
         },
         {
             "source": "hiratsuka",
@@ -198,7 +599,7 @@
             "sourceName": "競輪スポニチ",
             "id": "810789-20261229",
             "title": "【稔真チェック】いわき平競輪「ヤンググランプリ2026」を振り返る（28日・11Ｒ）",
-            "url": "https://keirinsponichi.jp/keirin_news/%e7%a8%94%e7%9c%9f%e3%83%81%e3%82%a7%e3%83%83%e3%82%af%e3%83%bb%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%e3%80%8c%ef%bd%8b%ef%bd%85%ef%bd%89%ef%bd%92%ef%bd%89%ef%bd%8e%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97-2/",
+            "url": "https://keirinsponichi.jp/keirin_news/20261228keiringp-yoshioka/",
             "categories": [],
             "publishedAt": "2026-12-29T00:07:16+09:00"
         },
@@ -246,17 +647,6 @@
             "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%ef%bd%87%ef%bd%90%e5%88%9d%e6%97%a5%e3%80%91%e5%87%ba%e6%9d%a5%e4%ba%8b/",
             "categories": [],
             "publishedAt": "2026-12-29T00:01:33+09:00"
-        },
-        {
-            "source": "hiratsuka",
-            "sourceName": "平塚競輪",
-            "id": "14434-20261229",
-            "title": "選手コメント（最終日）を更新しました",
-            "url": "https://www.shonanbank.com/news/comment/",
-            "categories": [
-                "お知らせ"
-            ],
-            "publishedAt": "2026-12-29T00:00:12+09:00"
         }
     ]
 }
