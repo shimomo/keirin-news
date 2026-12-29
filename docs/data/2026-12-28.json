@@ -57,17 +57,6 @@
             "publishedAt": "2026-12-28T22:07:00+09:00"
         },
         {
-            "source": "takeo",
-            "sourceName": "武雄競輪",
-            "id": "87",
-            "title": "【12/29日（火）】武雄FⅠタケマルナイトレース「オッズPARK超チケチャレ杯」２日目　出走表＆予想情報&ライブ放送",
-            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/87",
-            "categories": [
-                "RACE"
-            ],
-            "publishedAt": "2026-12-28T21:30:00+09:00"
-        },
-        {
             "source": "nikkansports",
             "sourceName": "日刊スポーツ",
             "id": "202612280002193",
@@ -517,9 +506,7 @@
             "id": "/info/2026/12/1228-b264.html",
             "title": "12月28日　レース結果掲載",
             "url": "https://blog.tachikawakeirin.jp/info/2026/12/1228-b264.html",
-            "categories": [
-                "トップ固定表示"
-            ],
+            "categories": [],
             "publishedAt": "2026-12-28T10:00:24+09:00"
         },
         {
