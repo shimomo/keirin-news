@@ -148,7 +148,7 @@
             "sourceName": "平塚競輪",
             "id": "20956-20261229",
             "title": "平塚競輪平塚競輪ＦⅡミッドナイト 「MNF（ミッドナイトフィナーレ）前検日コメントならウィンチケット杯」 視聴者プレゼント！",
-            "url": "https://www.shonanbank.com/news/20261127-2/",
+            "url": "https://www.shonanbank.com/news/20261230-2/",
             "categories": [
                 "お知らせ"
             ],
@@ -385,6 +385,17 @@
         {
             "source": "mukomachi",
             "sourceName": "京都向日町競輪",
+            "id": "70270-20261229",
+            "title": "大みそか「スピードくじ」イベント！",
+            "url": "https://kyoto-mukomachikeirin.com/70270/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-29T16:03:42+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
             "id": "70251-20261229",
             "title": "はずれ無し！「新春ラッキーカード」配布のお知らせ",
             "url": "https://kyoto-mukomachikeirin.com/70251/",
@@ -401,8 +412,8 @@
             "title": "お正月 先着ファンサービスのご案内",
             "url": "https://kyoto-mukomachikeirin.com/70257/",
             "categories": [
-                "お知らせ",
-                "イベント"
+                "イベント",
+                "お知らせ"
             ],
             "publishedAt": "2026-12-29T15:55:45+09:00"
         },
@@ -444,8 +455,8 @@
             "title": "西日本カップ 未確定車券ガラポン抽選会のご案内",
             "url": "https://kyoto-mukomachikeirin.com/70264/",
             "categories": [
-                "イベント",
-                "チャンス！"
+                "チャンス！",
+                "イベント"
             ],
             "publishedAt": "2026-12-29T13:37:25+09:00"
         },
