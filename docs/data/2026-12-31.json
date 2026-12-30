@@ -1,0 +1,90 @@
+{
+    "date": "2026-12-31",
+    "articles": [
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13661-20261231",
+            "title": "出走表PDF（２日目）を更新しました",
+            "url": "https://www.shonanbank.com/news/20260619-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-31T00:52:20+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "14434-20261231",
+            "title": "選手コメント（初日）を更新しました",
+            "url": "https://www.shonanbank.com/news/comment/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-31T00:51:12+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811266-20261231",
+            "title": "【記者コラム】空中バンク効果があったいわき平ＧＰ",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e8%a8%98%e8%80%85%e3%82%b3%e3%83%a9%e3%83%a0%e3%80%91%e7%a9%ba%e4%b8%ad%e3%83%90%e3%83%b3%e3%82%af%e5%8a%b9%e6%9e%9c%e3%81%8c%e3%81%82%e3%81%a3%e3%81%9f%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3/",
+            "categories": [],
+            "publishedAt": "2026-12-31T00:05:26+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811267-20261231",
+            "title": "【いわき平ＧＰ最終日】ＶＴＲ",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%ef%bd%87%ef%bd%90%e6%9c%80%e7%b5%82%e6%97%a5%e3%80%91%ef%bd%96%ef%bd%94%ef%bd%92/",
+            "categories": [],
+            "publishedAt": "2026-12-31T00:04:01+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811276-20261231",
+            "title": "【いわき平ＧＰ最終日11Ｒ】脇本　先行も８着",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%ef%bd%87%ef%bd%90%e6%9c%80%e7%b5%82%e6%97%a511%ef%bd%92%e3%80%91%e8%84%87%e6%9c%ac%e3%80%80%e5%85%88%e8%a1%8c%e3%82%82%ef%bc%98%e7%9d%80/",
+            "categories": [],
+            "publishedAt": "2026-12-31T00:03:36+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811278-20261231",
+            "title": "【いわき平ＧＰ最終日11Ｒ】拳矢　勝機はなく",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%ef%bd%87%ef%bd%90%e6%9c%80%e7%b5%82%e6%97%a511%ef%bd%92%e3%80%91%e6%8b%b3%e7%9f%a2%e3%80%80%e5%8b%9d%e6%a9%9f%e3%81%af%e3%81%aa%e3%81%8f/",
+            "categories": [],
+            "publishedAt": "2026-12-31T00:02:29+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811269-20261231",
+            "title": "犬伏　初出場Ｖ　いわき平競輪「ＫＥＩＲＩＮグランプリ2026」",
+            "url": "https://keirinsponichi.jp/keirin_news/%e7%8a%ac%e4%bc%8f%e3%80%80%e5%88%9d%e5%87%ba%e5%a0%b4%ef%bd%96%e3%80%80%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%e7%ab%b6%e8%bc%aa%e3%80%8c%ef%bd%8b%ef%bd%85%ef%bd%89%ef%bd%92%ef%bd%89%ef%bd%8e%e3%82%b0/",
+            "categories": [],
+            "publishedAt": "2026-12-31T00:01:17+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811238-20261231",
+            "title": "【静岡ＦⅠ初日５Ｒ】内山　地元で稼ぐ",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e9%9d%99%e5%b2%a1%ef%bd%86%e2%85%b0%e5%88%9d%e6%97%a5%ef%bc%95%ef%bd%92%e3%80%91%e5%86%85%e5%b1%b1%e3%80%80%e5%9c%b0%e5%85%83%e3%81%a7%e7%a8%bc%e3%81%90/",
+            "categories": [],
+            "publishedAt": "2026-12-31T00:00:55+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51014",
+            "title": "【今日の激アツレース】寺崎浩平が登場！ 後藤大輝擁する九州トリオの抵抗は…？/岸和田競輪",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51014",
+            "categories": [],
+            "publishedAt": "2026-12-31T00:00:00+09:00"
+        }
+    ]
+}

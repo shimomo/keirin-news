@@ -2,6 +2,72 @@
     "date": "2026-12-30",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001683",
+            "title": "【競輪】石田典大が収穫ありの逃げ切り勝ち「自信になりました」とニッコリ／平塚ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612300001683.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-30T23:20:08+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001692",
+            "title": "【競輪】才迫勇馬は中０日も冷静に運んで白星発進「ひたすら寝てました」／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612300001692.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-30T23:18:48+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001680",
+            "title": "【競輪】当所好走する高尾貴美歌は２着発進も反省　強敵と対戦に組み立て修正／平塚ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612300001680.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-30T23:13:47+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001685",
+            "title": "【競輪】宮田龍一がけん制しのぎまくり切る「恐怖心はなかったので落ち着いて」／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612300001685.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-30T23:10:55+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001588",
+            "title": "【競輪】３度目GP制覇狙った古性優作は３着「来年は犬伏君をつぶしたい」／いわき平GP",
+            "url": "https://www.nikkansports.com/public_race/news/202612300001588.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-30T22:35:12+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001600",
+            "title": "【競輪】S級初戦を迎える志田愛希飛「競走得点100点オーバーが当面の目標」／岸和田コム杯",
+            "url": "https://www.nikkansports.com/public_race/keirin/nikkan/2026/news/202612300001600.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-30T22:17:22+09:00"
+        },
+        {
             "source": "takeo",
             "sourceName": "武雄競輪",
             "id": "87",
@@ -11,6 +77,157 @@
                 "RACE"
             ],
             "publishedAt": "2026-12-30T22:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001561",
+            "title": "【競輪】吉田拓矢は２着も悔しさにじませ「GPの借りはGPでしか返せない」／いわき平GP",
+            "url": "https://www.nikkansports.com/public_race/news/202612300001561.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-30T21:48:39+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001543",
+            "title": "【競輪】初の親子参戦となった松田安綱、父の見守る前でまくり快勝「感じは悪くない」／名古屋",
+            "url": "https://www.nikkansports.com/public_race/news/202612300001543.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-30T21:38:39+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001395",
+            "title": "【競輪】いわき平に4万人集結！売り上げも151億で目標クリア／いわき平GPシリーズ",
+            "url": "https://www.nikkansports.com/public_race/news/202612300001395.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-30T20:31:17+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612300001393",
+            "title": "【競輪】犬伏湧也が初出場で初V「夢かなと思った」／いわき平GP",
+            "url": "https://www.nikkansports.com/public_race/news/202612300001393.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-30T20:29:08+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21174-20261230",
+            "title": "【イベント】2027年1月1日（金・祝）～3日（日）新春イベント開催のお知らせ",
+            "url": "https://hiroshima-keirin.com/2026/12/30/270101event/",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-30T20:24:47+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "263677-20261230",
+            "title": "『KEIRINグランプリ2026』終了、賞金ランキング発表 犬伏と古性が3億円レーサー",
+            "url": "https://morecadence.jp/keirin/263677",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026"
+            ],
+            "publishedAt": "2026-12-30T20:10:07+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "263511-20261230",
+            "title": "初の2トーナメント制で実施 仁王賞は新田祐大、韋駄天賞は山﨑賢人が優勝／2026グランプリシリーズ寺内大吉記念杯＆ナショナルチーム結果",
+            "url": "https://morecadence.jp/keirin/263511",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "中野慎詞",
+                "太田海也",
+                "新田祐大",
+                "窪木一茂"
+            ],
+            "publishedAt": "2026-12-30T19:53:41+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "263250-20261230",
+            "title": "「夢みたい」圧倒的なスピードでねじ伏せ 犬伏湧也が初戴冠／『KEIRINグランプリ2026』いわき平競輪場",
+            "url": "https://morecadence.jp/keirin/263250",
+            "categories": [
+                "競輪",
+                "KEIRINグランプリ2026",
+                "古性優作",
+                "吉田拓矢",
+                "山口拳矢",
+                "松浦悠士",
+                "深谷知広",
+                "犬伏湧也",
+                "眞杉匠",
+                "石原颯",
+                "脇本雄太"
+            ],
+            "publishedAt": "2026-12-30T19:49:15+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "19484-20261230",
+            "title": "YouTube『ＦⅡミッドナイト 「MNF（ミッドナイトフィナーレ）前検日コメントならウィンチケット杯」』視聴者プレゼント！",
+            "url": "https://www.shonanbank.com/news/20261230/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-30T19:45:12+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811261-20261230",
+            "title": "【稔真チェック】いわき平競輪「ＫＥＩＲＩＮグランプリ2026」を振り返る（30日)",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e7%a8%94%e7%9c%9f%e3%83%81%e3%82%a7%e3%83%83%e3%82%af%e3%80%91%e3%81%84%e3%82%8f%e3%81%8d%e5%b9%b3%e7%ab%b6%e8%bc%aa%e3%80%8c%ef%bd%8b%ef%bd%85%ef%bd%89%ef%bd%92%ef%bd%89%ef%bd%8e%e3%82%b0/",
+            "categories": [],
+            "publishedAt": "2026-12-30T19:34:20+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50506",
+            "title": "【KEIRINグランプリ2026】犬伏湧也がGP初制覇！「1年の集大成としていい締めくくりができました」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50506",
+            "categories": [],
+            "publishedAt": "2026-12-30T19:25:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51025",
+            "title": "【KEIRINグランプリ2026】2、3着インタビュー/KEIRINグランプリ2026シリーズ",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51025",
+            "categories": [],
+            "publishedAt": "2026-12-30T19:05:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51017",
+            "title": "【KEIRINグランプリ2026】いわき市と競輪関係団体が2,000万円をNHK厚生文化事業団へ拠出",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51017",
+            "categories": [],
+            "publishedAt": "2026-12-30T19:00:00+09:00"
         },
         {
             "source": "netkeirin",
