@@ -2,6 +2,150 @@
     "date": "2026-12-31",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51043",
+            "title": "【取手競輪】初日特選インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51043",
+            "categories": [],
+            "publishedAt": "2026-12-31T16:20:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51042",
+            "title": "【KEIRINグランプリ2026回顧】競輪を知るほどに見えてくる“美しくて儚い瞬間”",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51042",
+            "categories": [],
+            "publishedAt": "2026-12-31T16:15:00+09:00"
+        },
+        {
+            "source": "mukomachi",
+            "sourceName": "京都向日町競輪",
+            "id": "70275-20261231",
+            "title": "新年あけましておめでとうございます",
+            "url": "https://kyoto-mukomachikeirin.com/70275/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-31T15:52:52+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310000500",
+            "title": "【競輪】中村健志が力を出し切っての２着に納得の表情「上出来ですね」／別府",
+            "url": "https://www.nikkansports.com/public_race/news/202612310000500.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-31T14:29:13+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営玉野競輪　ミッドナイトフィナーレ　年末年始はチャリロト杯（FⅡ）２日目予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-31T14:09:17+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "12642-20261231",
+            "title": "Dome.com2027年1月号公開のお知らせ！",
+            "url": "https://www.maebashi-keirin.jp/news/news-12642/",
+            "categories": [
+                "前橋競輪"
+            ],
+            "publishedAt": "2026-12-31T14:06:37+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51039",
+            "title": "【出場あっせん停止】室井蓮太朗、松本定は1月31日まで 怠慢競走で失格",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51039",
+            "categories": [],
+            "publishedAt": "2026-12-31T13:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51035",
+            "title": "【厳選ナイター&ミッド】名古屋6Rの竹野百香(17:58発走)、玉野9Rの尾野翔一ら「車券の軸しっかり」の6戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51035",
+            "categories": [],
+            "publishedAt": "2026-12-31T12:00:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12193-20261231",
+            "title": "静岡競輪Ｆ１　ＣＴＣ杯出走表、レース結果及びライブ配信について",
+            "url": "https://www.shizuoka38.jp/information/12193",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-31T11:15:09+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51030",
+            "title": "【KEIRINグランプリ2026・総売上】151億9197万8900円 目標を上回る",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51030",
+            "categories": [],
+            "publishedAt": "2026-12-31T11:00:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12067-20261231",
+            "title": "【1月31日】競輪予想会のお知らせ",
+            "url": "https://www.shizuoka38.jp/eventinfo/12067",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2026-12-31T10:42:44+09:00"
+        },
+        {
+            "source": "komatsushima",
+            "sourceName": "小松島競輪",
+            "id": "62333-20261231",
+            "title": "週間ポンスターvol.524 犬伏湧也選手（徳島・119期）が「KEIRINグランプリ2026」制覇！",
+            "url": "https://www.komatsushimakeirin.com/ponstar/%e9%80%b1%e9%96%93%e3%83%9d%e3%83%b3%e3%82%b9%e3%82%bf%e3%83%bcvol-524-%e7%8a%ac%e4%bc%8f%e6%b9%a7%e4%b9%9f%e9%81%b8%e6%89%8b%ef%bc%88%e5%be%b3%e5%b3%b6%e3%83%bb119%e6%9c%9f%ef%bc%89%e3%81%8c%e3%80%8c/",
+            "categories": [
+                "週間ポンスター"
+            ],
+            "publishedAt": "2026-12-31T09:40:55+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51033",
+            "title": "【玉野競輪・ミッドナイト】悪条件の中で突っ張り押し切った滿田光紀",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51033",
+            "categories": [],
+            "publishedAt": "2026-12-31T09:12:00+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "260824-20261231",
+            "title": "新年一発目のHPCJC支援競輪、岐阜で開催  2027年1月3日～5日／『新春ドリームカップ スポーツ報知杯 HPCJC杯 前検日コメントならウィンチケット杯』",
+            "url": "https://morecadence.jp/keirin/260824",
+            "categories": [
+                "競輪",
+                "HPCJC支援競輪",
+                "岐阜競輪場"
+            ],
+            "publishedAt": "2026-12-31T09:00:23+09:00"
+        },
+        {
             "source": "hakodate",
             "sourceName": "函館競輪",
             "id": "/event/2026/12/20271-af91.html",
@@ -10,6 +154,15 @@
             "categories": [
                 "場内イベント"
             ],
+            "publishedAt": "2026-12-31T09:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51034",
+            "title": "【競輪予想】岸和田競輪で寺崎浩平が白星発進狙う 本日のイチオシは本命党におススメの静岡11R",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51034",
+            "categories": [],
             "publishedAt": "2026-12-31T09:00:00+09:00"
         },
         {
