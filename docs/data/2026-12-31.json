@@ -2,6 +2,145 @@
     "date": "2026-12-31",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310002453",
+            "title": "【競輪】杉浦颯太が突っ張り先行で別線完封「ラインで決められたのが何より」／平塚ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612310002453.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-31T23:41:57+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310002459",
+            "title": "【競輪】宮崎一彰が連勝で決勝進出「状態はいいしセッティングもかみ合っている」／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612310002459.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-31T23:40:54+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310002402",
+            "title": "【競輪】奥井迪が覚悟の先行勝負で3着に粘った「無我夢中で何も考えられなかった」／平塚ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612310002402.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2026-12-31T23:05:09+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001802",
+            "title": "【競輪】山中秀将がS級特昇に王手「特に緊張感はないが、できる限りのことはしたい」／名古屋",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001802.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-31T19:26:20+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001788",
+            "title": "【ボートレース】中武三四郎が白星発進「新期の1走目で地元。縁起はいい」／岸和田コム杯",
+            "url": "https://www.nikkansports.com/public_race/keirin/nikkan/2026/news/202612310001788.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-31T19:18:46+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13725-20261231",
+            "title": "選手インタビュー（２日目）を更新しました。",
+            "url": "https://www.shonanbank.com/news/2024p1-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-31T19:14:45+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001486",
+            "title": "【競輪】宇佐見優介が初のS級戦で3着　準決進出を決め「体調はいい」／静岡",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001486.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-31T18:14:47+09:00"
+        },
+        {
+            "source": "hiroshima",
+            "sourceName": "広島競輪",
+            "id": "21273-20261231",
+            "title": "全日本選抜競輪ＧⅠ　プロモーションビデオ公開のお知らせ",
+            "url": "https://hiroshima-keirin.com/2026/12/31/%e5%85%a8%e6%97%a5%e6%9c%ac%e9%81%b8%e6%8a%9c%e7%ab%b6%e8%bc%aa%ef%bd%87%e2%85%b0%e3%80%80%e3%83%97%e3%83%ad%e3%83%a2%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%83%93%e3%83%87%e3%82%aa%e5%85%ac%e9%96%8b/",
+            "categories": [
+                "その他"
+            ],
+            "publishedAt": "2026-12-31T17:28:40+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001348",
+            "title": "【競輪】斉藤楽はマイナーチェンジを模索、事故点の取り扱い変わり戦法の変更も…／取手",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001348.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-31T17:21:57+09:00"
+        },
+        {
+            "source": "kishiwada",
+            "sourceName": "岸和田競輪",
+            "id": "3833-20261231",
+            "title": "１月キッチンカー出店日",
+            "url": "https://chalionkun.com/news/%ef%bc%91%e6%9c%88%e3%82%ad%e3%83%83%e3%83%81%e3%83%b3%e3%82%ab%e3%83%bc%e5%87%ba%e5%ba%97%e6%97%a5/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2026-12-31T17:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001269",
+            "title": "【競輪】新山響平が新年初戦に決意表明「勝ちに貪欲にいく」初日特選は単騎で勝負／取手",
+            "url": "https://www.nikkansports.com/public_race/news/202612310001269.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2026-12-31T16:53:32+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51045",
+            "title": "【取手競輪】三澤優樹 27年の目標は「ヤンググランプリですね」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51045",
+            "categories": [],
+            "publishedAt": "2026-12-31T16:40:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51044",
+            "title": "【取手競輪】新山響平が元日から登場 27年も「先行していきたい」",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51044",
+            "categories": [],
+            "publishedAt": "2026-12-31T16:25:00+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "51043",
@@ -29,6 +168,30 @@
                 "お知らせ"
             ],
             "publishedAt": "2026-12-31T15:52:52+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "50859-20261231",
+            "title": "どえりゃー金シャチナイター　中日スポーツ杯・サテライト一宮カップ(1/18-20)",
+            "url": "https://nagoyakeirin.com/50859/?utm_source=rss&utm_medium=rss&utm_campaign=50859",
+            "categories": [
+                "最新情報",
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-31T15:28:31+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "50848-20261231",
+            "title": "前検日コメントならウィンチケット杯　太閤秀吉モーニング(1/8-10)",
+            "url": "https://nagoyakeirin.com/50848/?utm_source=rss&utm_medium=rss&utm_campaign=50848",
+            "categories": [
+                "最新情報",
+                "レース情報"
+            ],
+            "publishedAt": "2026-12-31T15:14:45+09:00"
         },
         {
             "source": "nikkansports",

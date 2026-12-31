@@ -1,5 +1,6 @@
 {
     "dates": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
@@ -897,7 +898,7 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2026-12-31T16:22:33+09:00",
+    "checkedAt": "2027-01-01T00:45:06+09:00",
     "failures": [
         {
             "source": "keirin.jp",
@@ -905,9 +906,9 @@
             "message": "PJ1001json was not found."
         },
         {
-            "source": "nagoya",
-            "sourceName": "名古屋競輪",
-            "message": "GET https://nagoyakeirin.com/feed/ failed: Idle timeout reached for \"https://nagoyakeirin.com/feed/\"."
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
         }
     ]
 }

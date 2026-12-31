@@ -1,0 +1,77 @@
+{
+    "date": "2027-01-01",
+    "articles": [
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811449-20270101",
+            "title": "鈴木記者が連覇〝テッパングランプリ2026〟",
+            "url": "https://keirinsponichi.jp/keirin_news/%e9%88%b4%e6%9c%a8%e8%a8%98%e8%80%85%e3%81%8c%e9%80%a3%e8%a6%87%e3%80%9d%e3%83%86%e3%83%83%e3%83%91%e3%83%b3%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97%e3%83%aa2026%e3%80%9f/",
+            "categories": [],
+            "publishedAt": "2027-01-01T00:03:58+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811426-20270101",
+            "title": "【取手ＦⅠスポニチ杯初日12Ｒ】木村皆斗",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e5%8f%96%e6%89%8b%ef%bd%86%e2%85%b0%e3%82%b9%e3%83%9d%e3%83%8b%e3%83%81%e6%9d%af%e5%88%9d%e6%97%a512%ef%bd%92%e3%80%91%e6%9c%a8%e6%9d%91%e7%9a%86%e6%96%97/",
+            "categories": [],
+            "publishedAt": "2027-01-01T00:02:45+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310002463",
+            "title": "【競輪】佐藤魁皇が鮮やかなまくりで準決突破「踏み始めからかかっていました」／玉野ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202612310002463.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-01T00:02:24+09:00"
+        },
+        {
+            "source": "keirinsponichi",
+            "sourceName": "競輪スポニチ",
+            "id": "811443-20270101",
+            "title": "【静岡ＦⅠ２日目12Ｒ】特選ＶＴＲ",
+            "url": "https://keirinsponichi.jp/keirin_news/%e3%80%90%e9%9d%99%e5%b2%a1%ef%bd%86%e2%85%b0%ef%bc%92%e6%97%a5%e7%9b%ae12%ef%bd%92%e3%80%91%e7%89%b9%e9%81%b8%ef%bd%96%ef%bd%94%ef%bd%92/",
+            "categories": [],
+            "publishedAt": "2027-01-01T00:01:23+09:00"
+        },
+        {
+            "source": "komatsushima",
+            "sourceName": "小松島競輪",
+            "id": "62302-20270101",
+            "title": "新年のご挨拶",
+            "url": "https://www.komatsushimakeirin.com/2027/01/01/%e6%96%b0%e5%b9%b4%e3%81%ae%e3%81%94%e6%8c%a8%e6%8b%b6-2027/",
+            "categories": [
+                "INFO",
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-01T00:00:33+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "373",
+            "title": "謹賀新年",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/373",
+            "categories": [
+                "INFO"
+            ],
+            "publishedAt": "2027-01-01T00:00:00+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64723-20270101",
+            "title": "新年のご挨拶",
+            "url": "https://www.tamano-keirin.jp/2027/01/01/%e6%96%b0%e5%b9%b4%e3%81%ae%e3%81%94%e6%8c%a8%e6%8b%b6-2/",
+            "categories": [
+                "NEWS"
+            ],
+            "publishedAt": "2027-01-01T00:00:00+09:00"
+        }
+    ]
+}
