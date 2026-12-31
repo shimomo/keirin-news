@@ -2,6 +2,28 @@
     "date": "2027-01-01",
     "articles": [
         {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "14434-20270101",
+            "title": "選手コメント（2日目）を更新しました",
+            "url": "https://www.shonanbank.com/news/comment/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-01T01:26:12+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13661-20270101",
+            "title": "出走表PDF（最終日）を更新しました",
+            "url": "https://www.shonanbank.com/news/20260619-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-01T01:08:20+09:00"
+        },
+        {
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "id": "811449-20270101",
@@ -50,6 +72,17 @@
                 "お知らせ"
             ],
             "publishedAt": "2027-01-01T00:00:33+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202612310001858",
+            "title": "【競輪】児玉碧衣より年賀状が届きました！／敢闘門の向こう側",
+            "url": "https://www.nikkansports.com/public_race/keirin/kantoumon/news/202612310001858.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2027-01-01T00:00:00+09:00"
         },
         {
             "source": "takeo",
