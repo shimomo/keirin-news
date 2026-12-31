@@ -2,6 +2,17 @@
     "date": "2026-12-31",
     "articles": [
         {
+            "source": "hakodate",
+            "sourceName": "函館競輪",
+            "id": "/event/2026/12/20271-af91.html",
+            "title": "2027年1月函館競輪「イベント一覧」",
+            "url": "https://blog-hakodate-keirin.lekumo.biz/event/2026/12/20271-af91.html",
+            "categories": [
+                "場内イベント"
+            ],
+            "publishedAt": "2026-12-31T09:00:00+09:00"
+        },
+        {
             "source": "hiratsuka",
             "sourceName": "平塚競輪",
             "id": "13661-20261231",
