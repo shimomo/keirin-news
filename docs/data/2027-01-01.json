@@ -2,6 +2,83 @@
     "date": "2027-01-01",
     "articles": [
         {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12225-20270101",
+            "title": "１月２日　静岡競輪Ｆ１　レース数変更のお知らせ",
+            "url": "https://www.shizuoka38.jp/information/12225",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-01T18:12:15+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12226-20270101",
+            "title": "静岡競輪Ｆ１　ＣＴＣ杯出走表、レース結果及びライブ配信について",
+            "url": "https://www.shizuoka38.jp/information/12226",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-01T18:00:44+09:00"
+        },
+        {
+            "source": "komatsushima",
+            "sourceName": "小松島競輪",
+            "id": "62340-20270101",
+            "title": "スピードチャンネル・スカパー杯　出場予定選手一覧",
+            "url": "https://www.komatsushimakeirin.com/2027/01/01/racer_r8_15_1_f1/",
+            "categories": [
+                "INFO",
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-01T17:51:42+09:00"
+        },
+        {
+            "source": "takeo",
+            "sourceName": "武雄競輪",
+            "id": "374",
+            "title": "【1/6（水）～8（金）】武雄FⅠタケオマルナイトレース　日本名輪会カップ「第29回 井上茂徳杯」武雄競輪場内ファンサービス！",
+            "url": "https://www.keirin.city.takeo.lg.jp/news/archives/374",
+            "categories": [
+                "EVENT"
+            ],
+            "publishedAt": "2027-01-01T17:30:00+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "50574-20270101",
+            "title": "【2027年度】名古屋からプロの世界へ！名古屋けいりんサイクルクラブ「プロ育成コース」新規メンバー募集",
+            "url": "https://nagoyakeirin.com/50574/?utm_source=rss&utm_medium=rss&utm_campaign=50574",
+            "categories": [
+                "最新情報",
+                "サイクルクラブ"
+            ],
+            "publishedAt": "2027-01-01T17:10:00+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "511",
+            "title": "高松市営玉野競輪　ミッドナイトフィナーレ　年末年始はチャリロト杯（FⅡ）最終日予想情報　提供：競輪毎日",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-511.html",
+            "categories": [
+                "レース情報"
+            ],
+            "publishedAt": "2027-01-01T14:03:39+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51052",
+            "title": "【厳選ナイター&ミッド】平塚8R(23:00発走)は川上いちごが4連続完全V狙う！/「車券の軸しっかり」の4戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51052",
+            "categories": [],
+            "publishedAt": "2027-01-01T12:00:00+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "51051",
