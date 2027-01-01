@@ -2,6 +2,88 @@
     "date": "2027-01-01",
     "articles": [
         {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51051",
+            "title": "【立川G3】今節のレース展望！/鳳凰賞典レース",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51051",
+            "categories": [],
+            "publishedAt": "2027-01-01T10:46:00+09:00"
+        },
+        {
+            "source": "maebashi",
+            "sourceName": "前橋競輪",
+            "id": "14304-20270101",
+            "title": "前橋競輪ファン感謝祭のお知らせ！",
+            "url": "https://www.maebashi-keirin.jp/news/news-14304/",
+            "categories": [
+                "競輪",
+                "前橋競輪"
+            ],
+            "publishedAt": "2027-01-01T10:12:18+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51050",
+            "title": "【玉野競輪・ミッドナイト】A級決勝インタビュー！",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51050",
+            "categories": [],
+            "publishedAt": "2027-01-01T09:12:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51049",
+            "title": "【玉野競輪・ミッドナイト】A級チャレンジ決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51049",
+            "categories": [],
+            "publishedAt": "2027-01-01T09:01:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51034",
+            "title": "【競輪予想】取手競輪で新山響平が新年の白星発進狙う 本日のイチオシは本命党におススメの岸和田12R",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51034",
+            "categories": [],
+            "publishedAt": "2027-01-01T09:00:00+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "610",
+            "title": "高松競輪開設７６周年記念玉藻杯争覇戦in玉野競輪（GⅢ）バスツアーのお知らせ",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-610.html",
+            "categories": [
+                "イベント・キャンペーン"
+            ],
+            "publishedAt": "2027-01-01T09:00:00+09:00"
+        },
+        {
+            "source": "hakodate",
+            "sourceName": "函館競輪",
+            "id": "/announcer/2027/01/1-00fd.html",
+            "title": "函館けいりん「1月」休催中も道産ベジタリアン",
+            "url": "https://blog-hakodate-keirin.lekumo.biz/announcer/2027/01/1-00fd.html",
+            "categories": [],
+            "publishedAt": "2027-01-01T07:43:14+09:00"
+        },
+        {
+            "source": "morecadence",
+            "sourceName": "More CADENCE",
+            "id": "258938-20270101",
+            "title": "【2027年保存版】競輪＆自転車トラック競技主要大会カレンダー",
+            "url": "https://morecadence.jp/track/258938",
+            "categories": [
+                "トラック競技",
+                "競輪",
+                "全プロ",
+                "国スポ"
+            ],
+            "publishedAt": "2027-01-01T06:45:25+09:00"
+        },
+        {
             "source": "hiratsuka",
             "sourceName": "平塚競輪",
             "id": "14434-20270101",
