@@ -2,6 +2,17 @@
     "date": "2027-01-01",
     "articles": [
         {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "13725-20270101",
+            "title": "選手インタビュー（最終日）を更新しました。",
+            "url": "https://www.shonanbank.com/news/2024p1-3/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-01T19:47:45+09:00"
+        },
+        {
             "source": "shizuoka",
             "sourceName": "静岡競輪",
             "id": "12225-20270101",
