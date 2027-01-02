@@ -899,7 +899,7 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2027-01-02T09:11:33+09:00",
+    "checkedAt": "2027-01-02T16:08:38+09:00",
     "failures": [
         {
             "source": "keirin.jp",
@@ -910,11 +910,6 @@
             "source": "keirinsponichi",
             "sourceName": "競輪スポニチ",
             "message": "Response body is not valid JSON: Syntax error"
-        },
-        {
-            "source": "takamatsu",
-            "sourceName": "高松競輪",
-            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
         }
     ]
 }

@@ -2,6 +2,172 @@
     "date": "2027-01-02",
     "articles": [
         {
+            "source": "kumamoto",
+            "sourceName": "熊本競輪",
+            "id": "7202-20270102",
+            "title": "【熊本市営競輪】令和8年熊本地震復興事業「オッズパーク協賛矢村正杯争奪戦」（ＦⅠ・デイ）",
+            "url": "https://www.kumamotokeirin.jp/news/%e3%80%90%e7%86%8a%e6%9c%ac%e5%b8%82%e5%96%b6%e7%ab%b6%e8%bc%aa%e3%80%91%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e5%be%a9%e8%88%88%e4%ba%8b%e6%a5%ad%e3%80%8c%e3%82%aa%e3%83%83/",
+            "categories": [
+                "レース情報",
+                "ＣＳ放送",
+                "ミッドナイト",
+                "公式",
+                "熊本けいりん",
+                "熊本競輪",
+                "視聴者プレゼント"
+            ],
+            "publishedAt": "2027-01-02T14:49:02+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020000604",
+            "title": "【競輪】前田義和が小倉バンクで力走を誓う「自分らしいレースで結果を出したい」小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020000604.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T14:01:09+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020000591",
+            "title": "【競輪】五味田奈穂は昨年５度のＶと飛躍も「自分に負けてしまっているという感じ」／小倉ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020000591.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T13:59:33+09:00"
+        },
+        {
+            "source": "nagoya",
+            "sourceName": "名古屋競輪",
+            "id": "50987-20270102",
+            "title": "【NCC】第8回バンク走行初心者教室参加者の募集開始!！",
+            "url": "https://nagoyakeirin.com/50987/?utm_source=rss&utm_medium=rss&utm_campaign=50987",
+            "categories": [
+                "最新情報",
+                "サイクルクラブ"
+            ],
+            "publishedAt": "2027-01-02T13:40:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020000563",
+            "title": "【競輪】勝沼遼は優勝ゼロでも焦りなし「もっと自信の付くレースが出来れば」／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020000563.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T13:37:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020000566",
+            "title": "【競輪】永田吏玖は２度目の地元戦で結果を残したい「まずは決勝に乗れるように」／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020000566.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T13:31:06+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51056",
+            "title": "【厳選ミッド】3場開幕！ 大垣5Rの勝沼遼(22:27発走)ら強力ルーキー登場/「車券の軸しっかり」の3戦",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51056",
+            "categories": [],
+            "publishedAt": "2027-01-02T13:00:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020000501",
+            "title": "【競輪】森下龍之介がＶ宣言「特昇への足がかりができた。新春Ｖを狙います」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020000501.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T12:56:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020000498",
+            "title": "【競輪】今年初戦を地元で迎える武田和也「特に気負うこともないし平常心で」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020000498.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T12:53:00+09:00"
+        },
+        {
+            "source": "tamano",
+            "sourceName": "玉野競輪",
+            "id": "64741-20270102",
+            "title": "令和 8 年度 第 9 回玉野市営玉野競輪(FⅠナイター)「第 51 回桃太郎杯争奪戦＆チャリロト杯」",
+            "url": "https://www.tamano-keirin.jp/holding/%e4%bb%a4%e5%92%8c-8-%e5%b9%b4%e5%ba%a6-%e7%ac%ac-9-%e5%9b%9e%e7%8e%89%e9%87%8e%e5%b8%82%e5%96%b6%e7%8e%89%e9%87%8e%e7%ab%b6%e8%bc%aaf%e2%85%b0%e3%83%8a%e3%82%a4%e3%82%bf%e3%83%bc%e3%80%8c%e7%ac%ac/",
+            "categories": [
+                "開催情報"
+            ],
+            "publishedAt": "2027-01-02T12:13:30+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50941",
+            "title": "次世代の主役争いは大混戦！ 996票の期待を集めた若手10選手、競輪ファンが選んだ1位は？",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50941",
+            "categories": [],
+            "publishedAt": "2027-01-02T12:00:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "50945",
+            "title": "【ガールズケイリン】次世代の女王候補は誰だ!? 競輪ファンの約4割が支持した注目の新星",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50945",
+            "categories": [],
+            "publishedAt": "2027-01-02T12:00:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12226-20270102",
+            "title": "静岡競輪Ｆ１　ＣＴＣ杯出走表、レース結果及びライブ配信について",
+            "url": "https://www.shizuoka38.jp/information/12226",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-02T11:40:44+09:00"
+        },
+        {
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "id": "625",
+            "title": "高松競輪開設７６周年記念玉藻杯争覇戦in玉野【GⅢ】特設サイトがOPENしました！",
+            "url": "https://tkmtkeirin.blog.fc2.com/blog-entry-625.html",
+            "categories": [
+                "イベント・キャンペーン"
+            ],
+            "publishedAt": "2027-01-02T11:00:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12228-20270102",
+            "title": "【1月31日】SHIZUOKA KEIRIN　THANKS FESTA　～餃子まつり～同時開催",
+            "url": "https://www.shizuoka38.jp/eventinfo/12228",
+            "categories": [
+                "イベント"
+            ],
+            "publishedAt": "2027-01-02T10:46:11+09:00"
+        },
+        {
             "source": "netkeirin",
             "sourceName": "netkeirin",
             "id": "51054",
