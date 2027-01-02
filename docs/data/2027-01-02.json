@@ -2,6 +2,203 @@
     "date": "2027-01-02",
     "articles": [
         {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001849",
+            "title": "【競輪】中西将太郎はライン決着で逃げ切るも神妙「レースとしては50点」／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020001849.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T22:56:48+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001828",
+            "title": "【競輪】秋永昂人は半年ぶりの予選白星喜ぶ「期始めの1着は気分いいです」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020001828.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T22:17:02+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001824",
+            "title": "【競輪】児玉東次郎が突っ張って27年初戦飾る「いいスタートが切れました」／奈良ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020001824.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T22:00:26+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001818",
+            "title": "【競輪】江本博明が番手ちょい差しで開幕戦制す「練習の成果が出ています」／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020001818.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T21:55:25+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001744",
+            "title": "【競輪】阿部蒼大が当日欠場　予選1Rに４番車で出走予定も急病のため／大垣ミッド",
+            "url": "https://www.nikkansports.com/public_race/keirin/mid_cal/news/202701020001744.html",
+            "categories": [
+                "ミッドナイト競輪"
+            ],
+            "publishedAt": "2027-01-02T20:20:38+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51065",
+            "title": "【熊本競輪】ヤンググランプリ出場を目指す猿樂楓樹",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51065",
+            "categories": [],
+            "publishedAt": "2027-01-02T19:41:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001598",
+            "title": "【競輪】嘉永泰斗が反撃の１年へ、地元から好発進狙う「体の状態は大丈夫」／熊本",
+            "url": "https://www.nikkansports.com/public_race/news/202701020001598.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2027-01-02T19:39:30+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001411",
+            "title": "【競輪】後藤大輝が大カマシ決めて27年初笑い「いいスタートが切れた」／岸和田コム杯",
+            "url": "https://www.nikkansports.com/public_race/keirin/nikkan/2026/news/202701020001411.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2027-01-02T19:37:40+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001438",
+            "title": "【競輪】中村浩士は年末に愛息の雄姿を見守り強行軍、初日は絶好の番手戦／岐阜",
+            "url": "https://www.nikkansports.com/public_race/news/202701020001438.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2027-01-02T19:33:41+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51063",
+            "title": "【熊本競輪】S級初戦を迎える上杉有弘",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51063",
+            "categories": [],
+            "publishedAt": "2027-01-02T18:57:00+09:00"
+        },
+        {
+            "source": "nikkansports",
+            "sourceName": "日刊スポーツ",
+            "id": "202701020001348",
+            "title": "【競輪】須永優太はGP裏方で調整不足も走りで目立ち決勝進出「もうひと踏ん張り」／取手",
+            "url": "https://www.nikkansports.com/public_race/news/202701020001348.html",
+            "categories": [
+                "競輪"
+            ],
+            "publishedAt": "2027-01-02T18:49:54+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51062",
+            "title": "【熊本競輪】地元で新年初戦を走る嘉永泰斗",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51062",
+            "categories": [],
+            "publishedAt": "2027-01-02T18:34:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51061",
+            "title": "【取手競輪・ガールズ】ガールズ決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51061",
+            "categories": [],
+            "publishedAt": "2027-01-02T18:16:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51060",
+            "title": "【取手競輪】A級決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51060",
+            "categories": [],
+            "publishedAt": "2027-01-02T18:04:00+09:00"
+        },
+        {
+            "source": "netkeirin",
+            "sourceName": "netkeirin",
+            "id": "51057",
+            "title": "【取手競輪】S級決勝インタビュー",
+            "url": "https://keirin.netkeiba.com/news/news_detail.html?id=51057",
+            "categories": [],
+            "publishedAt": "2027-01-02T17:52:00+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "12243-20270102",
+            "title": "静岡競輪Ｆ１ ＣＴＣ杯 １２月３１日～１月２日　レース結果",
+            "url": "https://www.shizuoka38.jp/information/12243",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-02T17:16:07+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "20901-20270102",
+            "title": "湘南バンクレポート『ＭＮＦ前検日コメントならウィンチケット杯［FⅡ］』を終えてを更新しました",
+            "url": "https://www.shonanbank.com/news/20260606/",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-02T17:00:11+09:00"
+        },
+        {
+            "source": "hiratsuka",
+            "sourceName": "平塚競輪",
+            "id": "22153-20270102",
+            "title": "『ＭＮＦ前検日コメントならウィンチケット杯［FⅡ］』を終えて",
+            "url": "https://www.shonanbank.com/blog/20270102/",
+            "categories": [
+                "バンクレポート"
+            ],
+            "publishedAt": "2027-01-02T16:59:56+09:00"
+        },
+        {
+            "source": "shizuoka",
+            "sourceName": "静岡競輪",
+            "id": "11927-20270102",
+            "title": "１２月３１日（木）～１月２日（土）静岡競輪ＦⅠＣＴＣ杯 視聴者プレゼントのお知らせ♪",
+            "url": "https://www.shizuoka38.jp/information/11927",
+            "categories": [
+                "お知らせ"
+            ],
+            "publishedAt": "2027-01-02T16:10:24+09:00"
+        },
+        {
             "source": "kumamoto",
             "sourceName": "熊本競輪",
             "id": "7202-20270102",
