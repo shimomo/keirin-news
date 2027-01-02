@@ -899,7 +899,7 @@
         "2021-03-26",
         "2021-03-25"
     ],
-    "checkedAt": "2027-01-02T03:32:12+09:00",
+    "checkedAt": "2027-01-02T09:11:33+09:00",
     "failures": [
         {
             "source": "keirin.jp",
@@ -912,9 +912,9 @@
             "message": "Response body is not valid JSON: Syntax error"
         },
         {
-            "source": "keirin-fc",
-            "sourceName": "競輪選手会オフィシャルファンクラブ",
-            "message": "GET https://keirincyclist-fc.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-30T18%3A32%3A11%2B00%3A00 failed: Idle timeout reached for \"https://keirincyclist-fc.jp/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_embed=wp%3Afeaturedmedia%2Cwp%3Aterm&_fields=id%2Cdate_gmt%2Clink%2Ctitle%2Ccontent%2Cexcerpt%2C_links%2C_embedded&after=2026-12-30T18%3A32%3A11%2B00%3A00\"."
+            "source": "takamatsu",
+            "sourceName": "高松競輪",
+            "message": "GET https://tkmtkeirin.blog.fc2.com/?xml returned HTTP 403."
         }
     ]
 }
